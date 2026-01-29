@@ -158,3 +158,14 @@ In this section, 4 complete situations have been identified for each interview, 
 |  |  |  |  |
 </details>
 
+# 5. Journey maps
+
+Below are two journey maps created based on two of the conducted interviews.
+
+# 6. Brainstorming process
+
+The brainstorming process we followed...
+
+# 7. Solution prototype
+
+In [this video](url) we show a solution prototype we implemented for one of the previously selected and studied problems.
