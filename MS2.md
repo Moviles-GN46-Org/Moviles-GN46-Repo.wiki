@@ -1,6 +1,6 @@
 # 1. Selected problems
 
-The following are the 5 problems we selected from the Padlet:
+Listed below are the 5 problems we selected from the Padlet:
 
 1. [Los Andes parking app](https://padlet.com/uniandes/problems-202610-wq8afakyavg40457/wish/Ae2RavGVVmD9Qnz4)
 2. [Student housing trust bridge](https://padlet.com/uniandes/problems-202610-wq8afakyavg40457/wish/do3MQJPvpLPkW15w) 
@@ -43,7 +43,7 @@ Below there is the interview structure each of the team members used, such as th
 </details>
 
 <details>
-  <summary>University marketplace - Juan Camargo</summary>
+  <summary>University marketplace - David Camargo</summary>
 
 | Question | Purpose |
 |:--------:|:-------:|
@@ -86,3 +86,15 @@ Below there is the interview structure each of the team members used, such as th
 | What information would be most helpful to you when deciding where to eat around campus?                                                   | Gather insights on user needs and desired features (location, menu, prices, reviews, etc.)     |
 | On a scale of 1 to 5, how satisfied are you with how easy it is to discover new food places around campus?                                | Quantify the problem severity and validate if there's a significant pain point worth solving.  |
 </details>
+
+# 3. Interview summary
+
+The summary of all 5 interviews can be found here. This audio contains the most relevant audio segments of each interview.
+
+And the following are the complete audio files and transcripts for each interview:
+
+1. Los Andes parking app: [Full audio](url) - [Transcript](url)
+2. Student housing trust bridge (Bryan Orjuela): [Full audio](https://1drv.ms/u/c/a2178b40f0028b15/IQABr0TMzrbET7vDgKsaQGz9ASorqi6cX4w1dcxFP8-Ggo8?e=SDOvwF) - [Transcript](https://1drv.ms/u/c/a2178b40f0028b15/IQABr0TMzrbET7vDgKsaQGz9ASorqi6cX4w1dcxFP8-Ggo8?e=SDOvwF)
+3. University marketplace (David Camargo): [Full audio](https://1drv.ms/u/c/a2178b40f0028b15/IQDsW27puHTrQqxnfR7piCd4AcoYJoa88xfiuhZpzrbkTlg?e=wo2DRS) - [Transcript](https://1drv.ms/t/c/a2178b40f0028b15/IQBM_3puy4jURKaemc-Bsi8IASAujca7AAkbIwifN9V4Jns?e=clnK9f)
+4. Peer micro-learning app (Paul Paffen): [Full audio](url) - [Transcript](url)
+5. University gastronomic offer (María Alméciga): [Full audio](https://1drv.ms/u/c/a2178b40f0028b15/IQCyJnDzwWXsS6RzeNq3ufxJAfYmKORuiSHKHYGd0ZTizjI?e=nrrZxv) - [Transcript](https://1drv.ms/t/c/a2178b40f0028b15/IQACuT11WkmSRoZ4pOF1B01_ARz1Ryqo3Hjvjzo5IL-ctpM?e=kYwl6R)
