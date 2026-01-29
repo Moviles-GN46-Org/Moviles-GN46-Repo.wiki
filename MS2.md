@@ -89,7 +89,7 @@ Below there is the interview structure each of the team members used, such as th
 
 # 3. Interview summary
 
-The summary of all 5 interviews can be found here. This audio contains the most relevant audio segments of each interview.
+The summary of all 5 interviews can be found [here](url). This audio contains the most relevant audio segments of each interview.
 
 And the following are the complete audio files and transcripts for each interview:
 
@@ -98,3 +98,63 @@ And the following are the complete audio files and transcripts for each intervie
 3. University marketplace (David Camargo): [Full audio](https://1drv.ms/u/c/a2178b40f0028b15/IQDsW27puHTrQqxnfR7piCd4AcoYJoa88xfiuhZpzrbkTlg?e=wo2DRS) - [Transcript](https://1drv.ms/t/c/a2178b40f0028b15/IQBM_3puy4jURKaemc-Bsi8IASAujca7AAkbIwifN9V4Jns?e=clnK9f)
 4. Peer micro-learning app (Paul Paffen): [Full audio](url) - [Transcript](url)
 5. University gastronomic offer (María Alméciga): [Full audio](https://1drv.ms/u/c/a2178b40f0028b15/IQCyJnDzwWXsS6RzeNq3ufxJAfYmKORuiSHKHYGd0ZTizjI?e=nrrZxv) - [Transcript](https://1drv.ms/t/c/a2178b40f0028b15/IQACuT11WkmSRoZ4pOF1B01_ARz1Ryqo3Hjvjzo5IL-ctpM?e=kYwl6R)
+
+# 4. Interview situations
+
+In this section, 4 complete situations have been identified for each interview, using the "What", "How", "Why" methodology.
+
+<details>
+  <summary>Los Andes parking app - David Almanza</summary>
+
+| Situation | What | How | Why | Who |
+|---|---|---|---|---|
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+</details>
+
+<details>
+  <summary>Student housing trust bridge - Bryan Orjuela</summary>
+
+| Situation | What | How | Why | Who |
+|---|---|---|---|---|
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+</details>
+
+<details>
+  <summary>University marketplace - David Camargo</summary>
+
+| Situation | What | How | Why | Who |
+|---|---|---|---|---|
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+</details>
+
+<details>
+  <summary>Peer micro-learning app - Paul Paffen</summary>
+
+| Situation | What | How | Why | Who |
+|---|---|---|---|---|
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+</details>
+
+<details>
+  <summary>University gastronomic offer - María Alméciga</summary>
+
+| Situation | What | How | Why | Who |
+|---|---|---|---|---|
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+</details>
+
