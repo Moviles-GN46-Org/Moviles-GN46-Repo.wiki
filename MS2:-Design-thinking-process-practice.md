@@ -246,7 +246,7 @@ Below are the journey maps that synthesize the experience around two of the sele
 
 ***
 
-<img width="1440" height="700" alt="Journey map: Finding student housing in Bogotá" src="https://github.com/user-attachments/assets/def03f29-f5bf-4210-b73b-3fd701ce872c" />
+<img width="1440" height="auto" alt="Journey map: Finding student housing in Bogotá" src="https://github.com/user-attachments/assets/def03f29-f5bf-4210-b73b-3fd701ce872c" />
 
 - **Problem focus:** Trying to find a safe, affordable place to rent while avoiding scams, bad landlords, and hidden problems.
 - **Summary insight:** The user’s journey shows that housing search is not just about finding availability but also about managing risk. The biggest breakdown happens around trust: before paying, before moving in, and before committing long-term. Students are forced to rely on luck, intuition, and informal strategies instead of reliable signals. A strong solution would prioritize trust-building, peer-to-peer validation, and visibility into lived experiences.
@@ -258,7 +258,7 @@ Below are the journey maps that synthesize the experience around two of the sele
 
 ***
 
-<img width="1440" height="700" alt="Journey map: Discovering a place to eat near the university" src="https://github.com/user-attachments/assets/6ec7b84b-5bf4-4ec1-8293-499e2c44909c" />
+<img width="1440" height="auto" alt="Journey map: Discovering a place to eat near the university" src="https://github.com/user-attachments/assets/6ec7b84b-5bf4-4ec1-8293-499e2c44909c" />
 
 - **Problem focus:** Wanting something different but struggling to discover and compare nearby options quickly.
 - **Summary insight:** The user's journey shows that the main breakdown happens between desire and decision. She wants variety, but time pressure + unclear information push her back to familiar choices. Any solution should focus on speed, clarity, personalization, and trust.
