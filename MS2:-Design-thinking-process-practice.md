@@ -108,7 +108,7 @@ Additionally, the following are the complete audio files, transcripts, and text 
 
 - [Full audio](url)
 - [Transcript](url)
-- 
+- Sebastián is a 22-year-old Systems and Computer Engineering student in his final semester at Universidad de los Andes, originally from a middle-class family in Cali. He drives a Ford Fiesta 2017 that his parents helped him purchase, which he's grown quite attached to over the years. Sebastián deliberately chooses 8am classes to maximize his productivity and have afternoons free. However, this preference puts him right in the middle of the morning parking rush, when the limited university parking spots become a full of stressed students and staff. Being a computer engineering student, he's particularly frustrated by the lack of technological solutions for such a basic logistical problem, often thinking about how simple it would be to implement a real-time parking management system.
 
 </details>
 
