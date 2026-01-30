@@ -20,14 +20,10 @@ Below there is the interview structure each of the team members used, such as th
 
 | # | Question | Purpose |
 |---|----------|---------|
-| 1 |          |         |
-| 2 |          |         |
-| 3 |          |         |
-| 4 |          |         |
-| 5 |          |         |
-| 6 |          |         |
-| 7 |          |         |
-| 8 |          |         |
+| 1 |     ...¿podrías contarme cómo es un día típico cuando llegas a la universidad en tu carro?     |    Stablish the What. This will lead the interviewee to talk about the pain point it is to arrive to college everyday.     |
+| 2 |     ...¿Cómo te sientes durante esa experiencia? ¿Cómo reaccionas?      |     Stablish the How. The interviewee is expected to say how does this affect his day by day experience in college.   |
+| 3 |     ¿Por qué crees que siguen usando esos parqueaderos sabiendo que siempre están llenos?     |     Stablish the Why. In this specific case, the why is related to, why do students always use the same parking spots, being there others around the zone. If the interviewee responds "because of lack of information" we have an opportunity here. This problem would be solvable through software.     |
+| 4 |     ...¿quiénes son los más perjudicados con esto?     |     Stablish the Who. This will let us know the audience of our potential solution.    |
 </details>
 
 <details>
