@@ -267,7 +267,14 @@ Below are the journey maps that synthesize the experience around two of the sele
 
 # 6. Brainstorming process
 
-We followed a brainstorming process where, initially, we shared as many ideas as possible in a divergence stage, trying not to judge or limit our creative process. And then, in the convergence stage, we evaluated each proposed idea based on criteria like feasibility, usefulness, and attractiveness, with which we managed to categorize them into:
+We followed a brainstorming process where, initially, we shared as many ideas as possible in a divergence stage, trying not to judge or limit our creative process, with the purpose of fostering innovation. And then, in the convergence stage, we evaluated each proposed idea based on criteria like feasibility, usefulness, and attractiveness, with which we managed to select the best ideas and categorize them into:
+
+- Rational: Ideas that seem more feasible and/or are required for the core of the app.
+- Delight: Ideas we think are the most attractive to customers.
+- Darling: Ideas that we as a team would like to implement.
+- Long shot: Ideas we would like to implement but are less feasible due to cost, complexity, etc.
+
+<img width="2400" height="1350" alt="Brainstorming process evidence" src="https://github.com/user-attachments/assets/2a6b9fd5-a5f5-4460-97d2-3ddbfacb014c" />
 
 # 7. Solution prototype
 
