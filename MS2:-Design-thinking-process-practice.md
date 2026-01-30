@@ -59,21 +59,24 @@ Below there is the interview structure each of the team members used, such as th
 </details>
 
 <details>
-  <summary>4. Peer micro-learning app - Paul Paffen</summary>
+  <summary>2. Micro-Learning App – Paul Paffen</summary>
 
 ***
 
 | # | Question | Purpose |
-|---|----------|---------|
-| 1 |          |         |
-| 2 |          |         |
-| 3 |          |         |
-| 4 |          |         |
-| 5 |          |         |
-| 6 |          |         |
-| 7 |          |         |
-| 8 |          |         |
+|---|---|---|
+| 1 | "Cuéntame un poco de ti. ¿Qué estudias y cuál es tu rol dentro de la universidad?" | Establish the Who. Identify the interviewees academic background and role to validate that they are part of the target user group. |
+| 2 | "¿Qué tipo de habilidades prácticas has aprendido o utilizado fuera de tus clases formales?" | Establish the What. Understand which practical skills are being developed outside the formal curriculum and their relevance to the interviewees academic or extracurricular activities. |
+| 3 | "Desde tu experiencia, ¿cómo es enseñar o aprender estas habilidades de manera informal entre estudiantes?" | Establish the What. Explore how knowledge transfer currently happens and identify informal learning dynamics within the university community. |
+| 4 | "¿Qué tan fácil o difícil ha sido enseñar o aprender estas habilidades, y por qué?" | Establish the How. Identify difficulties, frustrations, and emotional responses associated with the current informal learning process. |
+| 5 | "¿Crees que el tiempo es una limitación importante para aprender o enseñar este tipo de habilidades? ¿Cómo te afecta?" | Deepen the How. Understand how time constraints impact motivation, learning effectiveness, and participation in informal workshops. |
+| 6 | "¿Por qué crees que la universidad no ofrece espacios formales para este tipo de aprendizajes prácticos y cortos?" | Establish the Why. Explore perceived institutional causes behind the lack of formal micro-learning opportunities. |
+| 7 | "¿Qué te motiva personalmente a enseñar este tipo de habilidades a otros estudiantes?" | Establish the Why. Identify intrinsic and extrinsic motivations that drive students to share knowledge despite the lack of institutional support. |
+| 8 | "Si existiera una aplicación para micro-talleres entre estudiantes, ¿qué características serían clave para que realmente la usaras?" | Validate the Solution. Check whether the proposed solution (short, guided, practical micro-learning sessions) aligns with real user needs. |
+| 9 | "¿Qué cosas te desmotivarían o harían que no usaras una aplicación de este tipo?" | Identify Risks. Detect potential barriers to adoption, such as long content, lack of guidance, or information overload. |
+
 </details>
+
 
 <details>
   <summary>5. University gastronomic offer - María Alméciga</summary>
