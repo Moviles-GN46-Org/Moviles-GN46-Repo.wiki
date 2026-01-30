@@ -107,8 +107,8 @@ Additionally, the following are the complete audio files, transcripts, and text 
 
 ***
 
-- [Full audio](url)
-- [Transcript](url)
+- [Full audio](https://1drv.ms/u/c/a2178b40f0028b15/IQCsfwjT2ZgdSpA1xSeGcUJuAVOno5hYDNyF6EbrQifJmgE?e=Yr4W5f)
+- [Transcript](https://1drv.ms/b/c/a2178b40f0028b15/IQB8QxvL3i_LQpyln_7D-k7SAQrVAJ3on7rALVSSunCY4tY?e=k2U0RT)
 - Sebastián is a 22-year-old Systems and Computer Engineering student in his final semester at Universidad de los Andes, originally from a middle-class family in Cali. He drives a Ford Fiesta 2017 that his parents helped him purchase, which he's grown quite attached to over the years. Sebastián deliberately chooses 8am classes to maximize his productivity and have afternoons free. However, this preference puts him right in the middle of the morning parking rush, when the limited university parking spots become a full of stressed students and staff. Being a computer engineering student, he's particularly frustrated by the lack of technological solutions for such a basic logistical problem, often thinking about how simple it would be to implement a real-time parking management system.
 
 </details>
@@ -267,7 +267,7 @@ Below are the journey maps that synthesize the experience around two of the sele
 
 # 6. Brainstorming process
 
-The brainstorming process we followed...
+We followed a brainstorming process where, initially, we shared as many ideas as possible in a divergence stage, trying not to judge or limit our creative process. And then, in the convergence stage, we evaluated each proposed idea based on criteria like feasibility, usefulness, and attractiveness, with which we managed to categorize them into:
 
 # 7. Solution prototype
 
