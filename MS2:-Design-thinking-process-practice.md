@@ -10,7 +10,8 @@ Listed below are the 5 problems we selected from the Padlet:
 
 # 2. Interview structure
 
-Below there is the interview structure each of the team members used, such as the questions asked and their specific purpose. Click each to expand or collapse its content.
+Below there is the interview structure each of the team members used, such as the questions asked and their specific purpose.
+> Click each to expand or collapse its content.
 
 <details>
   <summary>1. Los Andes parking app - David Almanza</summary>
@@ -101,7 +102,8 @@ Below there is the interview structure each of the team members used, such as th
 
 The audio summary of all 5 interviews can be found [here](url). This audio contains the most relevant audio segments of each interview.
 
-Additionally, the following are the complete audio files, transcripts, and text summaries for each interview. Click each to expand or collapse its content.
+Additionally, the following are the complete audio files, transcripts, and text summaries for each interview.
+> Click each to expand or collapse its content.
 
 <details>
   <summary>1. Los Andes parking app - David Almanza</summary>
@@ -160,7 +162,8 @@ Additionally, the following are the complete audio files, transcripts, and text 
 
 # 4. Interview situations
 
-In this section, 4 complete situations have been identified for each interview, using the "What", "How", "Why" methodology. Click each to expand or collapse its content.
+In this section, 4 complete situations have been identified for each interview, using the "What", "How", "Why" methodology.
+> Click each to expand or collapse its content.
 
 <details>
   <summary>1. Los Andes parking app - David Almanza</summary>
@@ -229,7 +232,8 @@ In this section, 4 complete situations have been identified for each interview, 
 
 # 5. Journey maps
 
-Below are the journey maps that synthesize the experience around two of the selected problems, based on the conducted interviews. Click each to expand or collapse its content.
+Below are the journey maps that synthesize the experience around two of the selected problems, based on the conducted interviews.
+> Click each to expand or collapse its content.
 
 <details>
   <summary>Journey map: Finding student housing in Bogotá</summary>
