@@ -89,9 +89,9 @@ Below there is the interview structure each of the team members used, such as th
 
 # 3. Interview summary
 
-The summary of all 5 interviews can be found [here](url). This audio contains the most relevant audio segments of each interview.
+The audio summary of all 5 interviews can be found [here](url). This audio contains the most relevant audio segments of each interview.
 
-Additionally, the following are the complete audio files, transcripts, and text summaries for each interview:
+Additionally, the following are the complete audio files, transcripts, and text summaries for each interview. Click each to expand or collapse its content.
 
 <details>
   <summary>1. Los Andes parking app - David Almanza</summary>
@@ -143,7 +143,7 @@ Additionally, the following are the complete audio files, transcripts, and text 
 In this section, 4 complete situations have been identified for each interview, using the "What", "How", "Why" methodology.
 
 <details>
-  <summary>Los Andes parking app - David Almanza</summary>
+  <summary>1. Los Andes parking app - David Almanza</summary>
 
 | Situation | What | How | Why | Who |
 |---|---|---|---|---|
@@ -154,7 +154,7 @@ In this section, 4 complete situations have been identified for each interview, 
 </details>
 
 <details>
-  <summary>Student housing trust bridge - Bryan Orjuela</summary>
+  <summary>2. Student housing trust bridge - Bryan Orjuela</summary>
 
 | Situation | What | How | Why | Who |
 |---|---|---|---|---|
@@ -165,7 +165,7 @@ In this section, 4 complete situations have been identified for each interview, 
 </details>
 
 <details>
-  <summary>University marketplace - David Camargo</summary>
+  <summary>3. University marketplace - David Camargo</summary>
 
 | Situation | What | How | Why | Who |
 |---|---|---|---|---|
@@ -176,7 +176,7 @@ In this section, 4 complete situations have been identified for each interview, 
 </details>
 
 <details>
-  <summary>Peer micro-learning app - Paul Paffen</summary>
+  <summary>4. Peer micro-learning app - Paul Paffen</summary>
 
 | Situation | What | How | Why | Who |
 |---|---|---|---|---|
@@ -187,7 +187,7 @@ In this section, 4 complete situations have been identified for each interview, 
 </details>
 
 <details>
-  <summary>University gastronomic offer - María Alméciga</summary>
+  <summary>5. University gastronomic offer - María Alméciga</summary>
 
 | Situation | What | How | Why | Who |
 |---|---|---|---|---|
@@ -199,7 +199,7 @@ In this section, 4 complete situations have been identified for each interview, 
 
 # 5. Journey maps
 
-Below are two journey maps created based on two of the conducted interviews.
+Below are the journey maps created based on two of the selected problems.
 
 # 6. Brainstorming process
 
