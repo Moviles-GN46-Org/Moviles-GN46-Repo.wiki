@@ -32,15 +32,13 @@ Below there is the interview structure each of the team members used, such as th
 ***
 
 | # | Question | Purpose |
-|---|----------|---------|
-| 1 |          |         |
-| 2 |          |         |
-| 3 |          |         |
-| 4 |          |         |
-| 5 |          |         |
-| 6 |          |         |
-| 7 |          |         |
-| 8 |          |         |
+|---|---|---|
+| 1 | "Cuéntame un poco de ti: ¿Qué estudias y de dónde vienes? ¿Hace cuánto vives en Bogotá?" | Establish the Who. We need to validate if the interviewee fits the target Persona (a student from outside Bogotá or new to the city) to ensure our data comes from the right segment. |
+| 2 | "Describe paso a paso: ¿Cómo fue la última vez que buscaste apartamento o habitación? ¿Qué herramientas usaste?" | Establish the What. We want to map the current Customer Journey. This forces the user to describe the specific tools (Facebook, WhatsApp) and the chaotic process they currently undergo. |
+| 3 | "¿Qué es lo que más te frustra o te da miedo al buscar vivienda por esos medios?" | Establish the How. This question aims to uncover the emotional reaction ("How do they feel?"). We expect to identify high-stress points related to scams or uncertainty. |
+| 4 | "¿Alguna vez has tenido problemas con un arrendador o con el estado del inmueble después de mudarte? Cuéntame esa historia." | Establish the Why. We need to understand the root cause of the problem. This validates the hypothesis that photos in ads hide real issues like noise, bad maintenance, or abusive landlords. |
+| 5 | "Hoy en día, ¿cómo verificas que un arrendador o un sitio es confiable antes de firmar o pagar?" | Identify the Gap. We expect the user to reveal that they have no reliable way to verify information, which confirms the opportunity for our software solution. |
+| 6 | "Si pudieras tener una 'varita mágica' para saber algo específico sobre un apartamento o su dueño antes de mudarte, ¿qué sería?" | Validate the Solution. This is to check if our proposed value proposition (reviews and identity verification) matches what the user actually desires. |
 </details>
 
 <details>
