@@ -169,10 +169,10 @@ In this section, 4 complete situations have been identified for each interview, 
 
 | Situation | What | How | Why | Who |
 |---|---|---|---|---|
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| Daily Parking Hunt | Students and professors are desperately driving in circles around campus searching for any available parking space. | They exhibit visible frustration, hitting the steering wheel and anxiously checking their watches as precious time slips away. | They operate without real-time information about parking availability, forcing them to gamble with their time daily. | Students with tight schedules, professors, and anyone who drives to campus and cannot afford to lose 30 minutes daily. |
+| Queue Uncertainty | Drivers sit trapped in long parking lines for up to 30 minutes, craning their necks to see if the queue is moving. | They feel helpless and stressed, trying to calm themselves with deep breaths while their day gets ruined before classes even begin. | They have no visibility into actual wait times or queue status, making it impossible to make informed decisions about whether to stay or leave. | Students and faculty with back-to-back commitments who cannot predict or control their arrival time to campus. |
+| Location Dilemma | People face the impossible choice between familiar crowded lots near their destination versus unknown distant parking options. | They experience analysis paralysis and fear, preferring known discomfort over the risk of walking several blocks from remote locations. | They lack information about alternative parking areas and prioritize convenience and proximity over efficiency due to uncertainty. | Students and professors who value being close to their classrooms and have mobility or time constraints that make long walks problematic. |
+| Schedule Disruption | Students consistently arrive late to classes, meetings, and work commitments due to unpredictable parking delays. | They feel anxious and defeated knowing their tardiness isn't their fault, yet they're powerless to prevent it from happening repeatedly. | Their tight academic and work schedules cannot accommodate the daily parking lottery, but they have no alternative transportation options. | Students juggling multiple responsibilities including classes, jobs, and projects with inflexible deadlines who depend on personal vehicles for transportation. |
 </details>
 
 <details>
