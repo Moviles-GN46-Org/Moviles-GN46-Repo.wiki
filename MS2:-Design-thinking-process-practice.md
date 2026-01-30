@@ -13,91 +13,130 @@ Listed below are the 5 problems we selected from the Padlet:
 Below there is the interview structure each of the team members used, such as the questions asked and their specific purpose. Click each to expand or collapse its content.
 
 <details>
-  <summary>Los Andes parking app - David Almanza</summary>
+  <summary>1. Los Andes parking app - David Almanza</summary>
 
-| Question | Purpose |
-|:--------:|:-------:|
-|          |         |
-|          |         |
-|          |         |
-|          |         |
-|          |         |
-|          |         |
-|          |         |
-|          |         |
+| # | Question | Purpose |
+|---|----------|---------|
+| 1 |          |         |
+| 2 |          |         |
+| 3 |          |         |
+| 4 |          |         |
+| 5 |          |         |
+| 6 |          |         |
+| 7 |          |         |
+| 8 |          |         |
 </details>
 
 <details>
-  <summary>Student housing trust bridge - Bryan Orjuela</summary>
+  <summary>2. Student housing trust bridge - Bryan Orjuela</summary>
 
-| Question | Purpose |
-|:--------:|:-------:|
-|          |         |
-|          |         |
-|          |         |
-|          |         |
-|          |         |
-|          |         |
-|          |         |
-|          |         |
+| # | Question | Purpose |
+|---|----------|---------|
+| 1 |          |         |
+| 2 |          |         |
+| 3 |          |         |
+| 4 |          |         |
+| 5 |          |         |
+| 6 |          |         |
+| 7 |          |         |
+| 8 |          |         |
 </details>
 
 <details>
-  <summary>University marketplace - David Camargo</summary>
+  <summary>3. University marketplace - David Camargo</summary>
 
-| Question | Purpose |
-|:--------:|:-------:|
-|          |         |
-|          |         |
-|          |         |
-|          |         |
-|          |         |
-|          |         |
-|          |         |
-|          |         |
+| # | Question | Purpose |
+|---|----------|---------|
+| 1 |          |         |
+| 2 |          |         |
+| 3 |          |         |
+| 4 |          |         |
+| 5 |          |         |
+| 6 |          |         |
+| 7 |          |         |
+| 8 |          |         |
 </details>
 
 <details>
-  <summary>Peer micro-learning app - Paul Paffen</summary>
+  <summary>4. Peer micro-learning app - Paul Paffen</summary>
 
-| Question | Purpose |
-|:--------:|:-------:|
-|          |         |
-|          |         |
-|          |         |
-|          |         |
-|          |         |
-|          |         |
-|          |         |
-|          |         |
+| # | Question | Purpose |
+|---|----------|---------|
+| 1 |          |         |
+| 2 |          |         |
+| 3 |          |         |
+| 4 |          |         |
+| 5 |          |         |
+| 6 |          |         |
+| 7 |          |         |
+| 8 |          |         |
 </details>
 
 <details>
-  <summary>University gastronomic offer - María Alméciga</summary>
+  <summary>5. University gastronomic offer - María Alméciga</summary>
 
-|                                                                  Question                                                                 |                                             Purpose                                            |
-|:-----------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------:|
-| Can you tell me a little bit about you?                                                                                                   | Get to know the interviewee.                                                                   |
-| Can you walk me through the last time you looked for a place to eat or drink around the university?                                       | Build rapport and maximize curiosity without bias. Understand their natural discovery process. |
-| What are some of the places you currently go to for food or coffee near campus?                                                           | Identify their current awareness level of available options and their usual patterns.          |
-| How did you first discover those places?                                                                                                  | Validate/refute hypothesis about discovery methods (word-of-mouth, location, advertisements).  |
-| Have there been times when you wanted to try something different but didn't know what options were available? Can you tell me about that? | Explore the pain point of limited information about diverse gastronomic offerings.             |
-| When that happened, what did you do to find new options?                                                                                  | Understand current problem-solving alternatives and identify gaps in existing solutions.       |
-| What information would be most helpful to you when deciding where to eat around campus?                                                   | Gather insights on user needs and desired features (location, menu, prices, reviews, etc.)     |
-| On a scale of 1 to 5, how satisfied are you with how easy it is to discover new food places around campus?                                | Quantify the problem severity and validate if there's a significant pain point worth solving.  |
+| # |                                                                  Question                                                                 |                                             Purpose                                            |
+|---|-------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
+| 1 | Can you tell me a little bit about you?                                                                                                   | Get to know the interviewee.                                                                   |
+| 2 | Can you walk me through the last time you looked for a place to eat or drink around the university?                                       | Build rapport and maximize curiosity without bias. Understand their natural discovery process. |
+| 3 | What are some of the places you currently go to for food or coffee near campus?                                                           | Identify their current awareness level of available options and their usual patterns.          |
+| 4 | How did you first discover those places?                                                                                                  | Validate/refute hypothesis about discovery methods (word-of-mouth, location, advertisements).  |
+| 5 | Have there been times when you wanted to try something different but didn't know what options were available? Can you tell me about that? | Explore the pain point of limited information about diverse gastronomic offerings.             |
+| 6 | When that happened, what did you do to find new options?                                                                                  | Understand current problem-solving alternatives and identify gaps in existing solutions.       |
+| 7 | What information would be most helpful to you when deciding where to eat around campus?                                                   | Gather insights on user needs and desired features (location, menu, prices, reviews, etc.)     |
+| 8 | On a scale of 1 to 5, how satisfied are you with how easy it is to discover new food places around campus?                                | Quantify the problem severity and validate if there's a significant pain point worth solving.  |
 </details>
 
 # 3. Interview summary
 
 The summary of all 5 interviews can be found [here](url). This audio contains the most relevant audio segments of each interview.
 
-And the following are the complete audio files and transcripts for each interview:
+Additionally, the following are the complete audio files, transcripts, and text summaries for each interview:
 
-1. Los Andes parking app - David Almanza: [Full audio](url) - [Transcript](url)
-2. Student housing trust bridge - Bryan Orjuela: [Full audio](https://1drv.ms/u/c/a2178b40f0028b15/IQABr0TMzrbET7vDgKsaQGz9ASorqi6cX4w1dcxFP8-Ggo8?e=SDOvwF) - [Transcript](https://1drv.ms/t/c/a2178b40f0028b15/IQApB7bUL3IjQ6AsbhHOrUqVAZd7--bz60tjA8N8I2PaW9g?e=vHjpJD)
-3. University marketplace - David Camargo: [Full audio](https://1drv.ms/u/c/a2178b40f0028b15/IQDsW27puHTrQqxnfR7piCd4AcoYJoa88xfiuhZpzrbkTlg?e=wo2DRS) - [Transcript](https://1drv.ms/t/c/a2178b40f0028b15/IQBM_3puy4jURKaemc-Bsi8IASAujca7AAkbIwifN9V4Jns?e=clnK9f)
-4. Peer micro-learning app - Paul Paffen: [Full audio](url) - [Transcript](url)
-5. University gastronomic offer - María Alméciga: [Full audio](https://1drv.ms/u/c/a2178b40f0028b15/IQCyJnDzwWXsS6RzeNq3ufxJAfYmKORuiSHKHYGd0ZTizjI?e=nrrZxv) - [Transcript](https://1drv.ms/t/c/a2178b40f0028b15/IQACuT11WkmSRoZ4pOF1B01_ARz1Ryqo3Hjvjzo5IL-ctpM?e=kYwl6R)
+<details>
+  <summary>1. Los Andes parking app - David Almanza</summary>
+
+- [Full audio](url)
+- [Transcript](url)
+- 
+
+</details>
+
+<details>
+  <summary>2. Student housing trust bridge - Bryan Orjuela</summary>
+
+- [Full audio](https://1drv.ms/u/c/a2178b40f0028b15/IQABr0TMzrbET7vDgKsaQGz9ASorqi6cX4w1dcxFP8-Ggo8?e=SDOvwF)
+- [Transcript](https://1drv.ms/b/c/a2178b40f0028b15/IQAasZOwwFC1QJZ1ezc7Zjf3ARGtJW8XlD-PyU7zG8R-Jkc?e=0EjQMk)
+- Valentina is an Industrial Engineering student from Ibagué who has lived in Bogotá for four years and has struggled to settle into the city, particularly when searching for housing. She describes the rental process as difficult and unreliable, relying on Facebook groups, Marketplace, university housing pages, and phone calls, many of which led to no response, places already rented, or prices beyond her budget. Her main concerns are the risk of scams and the lack of trust in landlords, reinforced by a near-scam involving a fake apartment and a negative experience with a landlord who violated her privacy and concealed humidity problems that affected her health. Currently, she feels there is no reliable way to verify landlords or properties beyond personal caution and luck, and she believes the most valuable information would come from previous tenants, including insights into the landlord’s behavior, living conditions, internet quality, included services, and neighborhood safety.
+
+</details>
+
+<details>
+  <summary>3. University marketplace - David Camargo</summary>
+
+- [Full audio](https://1drv.ms/u/c/a2178b40f0028b15/IQDsW27puHTrQqxnfR7piCd4AcoYJoa88xfiuhZpzrbkTlg?e=wo2DRS)
+- [Transcript](https://1drv.ms/b/c/a2178b40f0028b15/IQB9txOQC1NcQaHGux2HlR6qAS6CjrEgfzAKqe3QrR-Ktcc?e=cjwvdf)
+- Carlos is a sixth-semester Systems Engineering student at Universidad de los Andes who has had limited need for specialized physical materials beyond early coursework, such as basic Arduino components that he later stored and did not reuse or sell. He notes that students mainly rely on Facebook Marketplace to buy or sell such items, finding it relatively easy to use but often lacking trust in sellers, which is critical to ensure products are functional, authentic, and actually delivered. Carlos believes a university-specific marketplace would significantly improve trust and convenience by leveraging a shared student community and allowing exchanges to occur safely on campus. He would be most interested in buying or exchanging materials needed only temporarily and sees clear potential for such an app to save students money and reduce waste, especially if it prioritizes quality, trust, and time efficiency through simple, virtual coordination of pickup details.
+
+</details>
+
+<details>
+  <summary>4. Peer micro-learning app - Paul Paffen</summary>
+
+- [Full audio](https://1drv.ms/u/c/a2178b40f0028b15/IQCb0i76JDZsS6cC-MapG5yDAaoMK4Egv0Aqra5oDMst-_8?e=iUL2MD)
+- [Transcript](https://1drv.ms/b/c/a2178b40f0028b15/IQAE9CEF1nqgRL34t-SecSXyASxm5wNo8CfFp2RSZvtL_b8?e=qYre6b)
+- David Cuevas is a master’s student in Systems Engineering and leader of a student robotics initiative, where he and other students develop practical robotics and software skills largely outside formal coursework. Because the university lacks structured support for teaching these hands-on skills, knowledge is passed informally in a student-to-student cycle, which is challenging due to limited time, lack of teaching training, and scarce resources. David believes the university’s academic focus on theory over practice contributes to this gap, and he argues that students would strongly benefit from short, guided, and highly practical micro-workshops led by trained instructors or well-designed tools. He emphasizes that effective learning solutions should be concise, accessible, step-by-step, and problem-focused, avoiding long documentation or videos, so students can quickly learn what works, revisit specific sections, and apply skills efficiently in extracurricular initiatives or self-taught projects.
+
+</details>
+
+<details>
+  <summary>5. University gastronomic offer - María Alméciga</summary>
+
+- [Full audio](https://1drv.ms/u/c/a2178b40f0028b15/IQCyJnDzwWXsS6RzeNq3ufxJAfYmKORuiSHKHYGd0ZTizjI?e=nrrZxv)
+- [Transcript](https://1drv.ms/b/c/a2178b40f0028b15/IQAzjDcG9XewSYvnyDq2oiB2ATUddNVi-I1qnUT2AhjgLwU?e=uPeeht)
+- Camila is a 20-year-old sixth-semester Electronic Engineering student at Universidad de los Andes who typically eats near campus at familiar, convenient places. She usually discovers these options through friends’ recommendations, visibility while walking by, and occasionally Instagram or Google Maps, but she feels it is difficult to find new or different places, especially when looking for vegetarian or healthier options. When searching, she relies on Google Maps or word of mouth, yet if information is unclear or time is limited, she defaults to her usual spots. Camila values clear information such as price range, walking distance, speed of service, menus, real photos, and student recommendations, and she rates the ease of discovering new places near campus as moderate, noting that while options exist, they are not easy to compare or assess quickly.
+
+</details>
 
 # 4. Interview situations
 
