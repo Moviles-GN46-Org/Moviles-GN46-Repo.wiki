@@ -202,17 +202,19 @@ In this section, 4 complete situations have been identified for each interview, 
 </details>
 
 <details>
-  <summary>4. Peer micro-learning app - Paul Paffen</summary>
+  <summary>4. Peer micro-learning app – Paul Paffen</summary>
 
 ***
 
 | Situation | What | How | Why | Who |
 |---|---|---|---|---|
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| Learning technical skills outside formal courses | The student learns practical technical skills (programming, robotics frameworks, communication systems) outside the formal curriculum, mainly through peers and online resources. | The process feels improvised and inefficient; learning happens through trial and error, asking others, or searching long documentation and videos. | These skills are not formally taught by the university, as they are considered more practical than academic, forcing students to self-organize their learning. | Graduate student in Systems Engineering, involved in a robotics student initiative. |
+| Teaching peers in an informal cycle | The student teaches other students practical skills informally within a student initiative, continuing a cycle where each generation teaches the next. | Teaching is challenging and time-consuming; the student feels unprepared to teach and lacks pedagogical tools and structured material. | There are no formal spaces or institutional support for teaching these skills, so students assume the teaching role out of necessity. | Student leader responsible for onboarding and training new members of a robotics initiative. |
+| Managing time constraints while learning and teaching | The student balances academic responsibilities with extracurricular learning and teaching activities. | The experience is stressful and frustrating due to limited time; long workshops and extensive documentation are perceived as unmanageable. | As a student, time is scarce, and existing learning resources are too long or dense to fit into tight schedules. | Busy graduate student with academic workload and leadership responsibilities. |
+| Searching for effective learning resources | The student looks for ways to quickly learn or teach specific technical tasks needed to make projects work. | The student feels demotivated by overly long workshops or large documentation sets and prefers short, guided, practical explanations. | The primary goal is functionality and problem-solving rather than deep theoretical understanding, making micro-learning more appealing. | Practical-oriented student focused on implementing solutions in robotics projects. |
+
 </details>
+
 
 <details>
   <summary>5. University gastronomic offer - María Alméciga</summary>
