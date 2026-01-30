@@ -59,7 +59,7 @@ Below there is the interview structure each of the team members used, such as th
 </details>
 
 <details>
-  <summary>2. Micro-Learning App – Paul Paffen</summary>
+  <summary>4. Micro-Learning App – Paul Paffen</summary>
 
 ***
 
@@ -273,8 +273,6 @@ We followed a brainstorming process where, initially, we shared as many ideas as
 - Delight: Ideas we think are the most attractive to customers.
 - Darling: Ideas that we as a team would like to implement.
 - Long shot: Ideas we would like to implement but are less feasible due to cost, complexity, etc.
-
-<img width="2400" height="1350" alt="Brainstorming process evidence" src="https://github.com/user-attachments/assets/2a6b9fd5-a5f5-4460-97d2-3ddbfacb014c" />
 
 # 7. Solution prototype
 
