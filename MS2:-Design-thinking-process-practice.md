@@ -172,10 +172,10 @@ In this section, 4 complete situations have been identified for each interview, 
 
 | Situation | What | How | Why | Who |
 |---|---|---|---|---|
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
 </details>
 
 <details>
@@ -185,10 +185,10 @@ In this section, 4 complete situations have been identified for each interview, 
 
 | Situation | What | How | Why | Who |
 |---|---|---|---|---|
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
 </details>
 
 <details>
@@ -198,10 +198,10 @@ In this section, 4 complete situations have been identified for each interview, 
 
 | Situation | What | How | Why | Who |
 |---|---|---|---|---|
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
 </details>
 
 <details>
@@ -211,10 +211,10 @@ In this section, 4 complete situations have been identified for each interview, 
 
 | Situation | What | How | Why | Who |
 |---|---|---|---|---|
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
 </details>
 
 <details>
@@ -224,10 +224,17 @@ In this section, 4 complete situations have been identified for each interview, 
 
 | Situation | What | How | Why | Who |
 |---|---|---|---|---|
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| Choosing food between classes | Camila is looking for something to eat during a short break between classes, after a long afternoon lecture. | She seems mentally tired and time-constrained. She wants something quick and convenient, but also different from her routine. She avoids exploring too much and makes a fast decision. | She wants to save time and energy, avoid stress, and ensure she doesn’t arrive late to her next class. The risk of wasting time searching outweighs the desire to try something new. | 20-year-old university student, engineering major, busy academic schedule, values efficiency and predictability. |
+| Defaulting to familiar places | Camila goes to restaurants she already knows (Randy’s, Subway, CityU, food court). | She chooses confidently and quickly, with little hesitation. Her behavior shows comfort and habit, even if the choice isn’t exciting. | Familiar places reduce uncertainty about price, speed, and taste. She trusts these options and doesn’t need extra information to decide. | Regular campus user, routine-driven student, accustomed to the university surroundings. |
+| Wanting healthier or vegetarian options | Camila wants something healthier or vegetarian but doesn’t know what options are nearby. | She feels uncertain and slightly frustrated. She hesitates and doubts whether it’s worth walking farther. Her motivation drops when information is unclear. | Lack of visibility and clear information about alternative food options makes her fall back on привычные (usual) choices. | Health-conscious student, open to dietary variety, but limited by information and time. |
+| Searching for new places | Camila searches for nearby restaurants using Google Maps, Instagram, or by asking friends. | She browses reviews and photos but finds the information confusing or insufficient. If results are not quick or clear, she abandons the search. | Existing tools don’t allow fast comparison (distance, price, speed). Cognitive overload and time pressure push her back to known places. | Digitally savvy student, relies on peer recommendations, values student-specific opinions. |
+
+Insights:
+- Time pressure is the dominant decision factor. Even when Camila wants variety, speed and convenience override curiosity. Any solution must work within very short decision windows.
+- Familiarity beats novelty when information is unclear. Students prefer known places not because they’re ideal, but because they minimize risk (price, waiting time, taste).
+- Current discovery tools are inefficient for fast decisions. Platforms like Google Maps and Instagram provide too much scattered information and don’t support quick comparison tailored to student needs.
+- Peer validation is highly trusted, recommendations from other students feel more reliable than generic reviews especially when time is limited.
+- Discovery fails when it requires too much effort. If finding a new place is not immediate and simple, students default to routine, reinforcing repetitive eating habits.
 </details>
 
 # 5. Journey maps
