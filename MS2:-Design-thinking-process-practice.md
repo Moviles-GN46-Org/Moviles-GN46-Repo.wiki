@@ -274,6 +274,8 @@ We followed a brainstorming process where, initially, we shared as many ideas as
 - Darling: Ideas that we as a team would like to implement.
 - Long shot: Ideas we would like to implement but are less feasible due to cost, complexity, etc.
 
+<img width="1000" height="auto" alt="Brainstorming process evidence" src="https://github.com/user-attachments/assets/56680684-c8ad-495a-b433-a3f4127c69fd" />
+
 # 7. Solution prototype
 
 In [this video](url) we show a solution prototype we implemented for one of the previously selected and studied problems.
