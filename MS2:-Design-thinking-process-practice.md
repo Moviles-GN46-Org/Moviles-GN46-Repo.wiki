@@ -15,6 +15,8 @@ Below there is the interview structure each of the team members used, such as th
 <details>
   <summary>1. Los Andes parking app - David Almanza</summary>
 
+***
+
 | # | Question | Purpose |
 |---|----------|---------|
 | 1 |          |         |
@@ -29,6 +31,8 @@ Below there is the interview structure each of the team members used, such as th
 
 <details>
   <summary>2. Student housing trust bridge - Bryan Orjuela</summary>
+
+***
 
 | # | Question | Purpose |
 |---|----------|---------|
@@ -45,6 +49,8 @@ Below there is the interview structure each of the team members used, such as th
 <details>
   <summary>3. University marketplace - David Camargo</summary>
 
+***
+
 | # | Question | Purpose |
 |---|----------|---------|
 | 1 |          |         |
@@ -60,6 +66,8 @@ Below there is the interview structure each of the team members used, such as th
 <details>
   <summary>4. Peer micro-learning app - Paul Paffen</summary>
 
+***
+
 | # | Question | Purpose |
 |---|----------|---------|
 | 1 |          |         |
@@ -74,6 +82,8 @@ Below there is the interview structure each of the team members used, such as th
 
 <details>
   <summary>5. University gastronomic offer - María Alméciga</summary>
+
+***
 
 | # |                                                                  Question                                                                 |                                             Purpose                                            |
 |---|-------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
@@ -96,6 +106,8 @@ Additionally, the following are the complete audio files, transcripts, and text 
 <details>
   <summary>1. Los Andes parking app - David Almanza</summary>
 
+***
+
 - [Full audio](url)
 - [Transcript](url)
 - 
@@ -104,6 +116,8 @@ Additionally, the following are the complete audio files, transcripts, and text 
 
 <details>
   <summary>2. Student housing trust bridge - Bryan Orjuela</summary>
+
+***
 
 - [Full audio](https://1drv.ms/u/c/a2178b40f0028b15/IQABr0TMzrbET7vDgKsaQGz9ASorqi6cX4w1dcxFP8-Ggo8?e=SDOvwF)
 - [Transcript](https://1drv.ms/b/c/a2178b40f0028b15/IQAasZOwwFC1QJZ1ezc7Zjf3ARGtJW8XlD-PyU7zG8R-Jkc?e=0EjQMk)
@@ -114,6 +128,8 @@ Additionally, the following are the complete audio files, transcripts, and text 
 <details>
   <summary>3. University marketplace - David Camargo</summary>
 
+***
+
 - [Full audio](https://1drv.ms/u/c/a2178b40f0028b15/IQDsW27puHTrQqxnfR7piCd4AcoYJoa88xfiuhZpzrbkTlg?e=wo2DRS)
 - [Transcript](https://1drv.ms/b/c/a2178b40f0028b15/IQB9txOQC1NcQaHGux2HlR6qAS6CjrEgfzAKqe3QrR-Ktcc?e=cjwvdf)
 - Carlos is a sixth-semester Systems Engineering student at Universidad de los Andes who has had limited need for specialized physical materials beyond early coursework, such as basic Arduino components that he later stored and did not reuse or sell. He notes that students mainly rely on Facebook Marketplace to buy or sell such items, finding it relatively easy to use but often lacking trust in sellers, which is critical to ensure products are functional, authentic, and actually delivered. Carlos believes a university-specific marketplace would significantly improve trust and convenience by leveraging a shared student community and allowing exchanges to occur safely on campus. He would be most interested in buying or exchanging materials needed only temporarily and sees clear potential for such an app to save students money and reduce waste, especially if it prioritizes quality, trust, and time efficiency through simple, virtual coordination of pickup details.
@@ -122,6 +138,8 @@ Additionally, the following are the complete audio files, transcripts, and text 
 
 <details>
   <summary>4. Peer micro-learning app - Paul Paffen</summary>
+
+***
 
 - [Full audio](https://1drv.ms/u/c/a2178b40f0028b15/IQCb0i76JDZsS6cC-MapG5yDAaoMK4Egv0Aqra5oDMst-_8?e=iUL2MD)
 - [Transcript](https://1drv.ms/b/c/a2178b40f0028b15/IQAE9CEF1nqgRL34t-SecSXyASxm5wNo8CfFp2RSZvtL_b8?e=qYre6b)
@@ -132,6 +150,8 @@ Additionally, the following are the complete audio files, transcripts, and text 
 <details>
   <summary>5. University gastronomic offer - María Alméciga</summary>
 
+***
+
 - [Full audio](https://1drv.ms/u/c/a2178b40f0028b15/IQCyJnDzwWXsS6RzeNq3ufxJAfYmKORuiSHKHYGd0ZTizjI?e=nrrZxv)
 - [Transcript](https://1drv.ms/b/c/a2178b40f0028b15/IQAzjDcG9XewSYvnyDq2oiB2ATUddNVi-I1qnUT2AhjgLwU?e=uPeeht)
 - Camila is a 20-year-old sixth-semester Electronic Engineering student at Universidad de los Andes who typically eats near campus at familiar, convenient places. She usually discovers these options through friends’ recommendations, visibility while walking by, and occasionally Instagram or Google Maps, but she feels it is difficult to find new or different places, especially when looking for vegetarian or healthier options. When searching, she relies on Google Maps or word of mouth, yet if information is unclear or time is limited, she defaults to her usual spots. Camila values clear information such as price range, walking distance, speed of service, menus, real photos, and student recommendations, and she rates the ease of discovering new places near campus as moderate, noting that while options exist, they are not easy to compare or assess quickly.
@@ -140,10 +160,12 @@ Additionally, the following are the complete audio files, transcripts, and text 
 
 # 4. Interview situations
 
-In this section, 4 complete situations have been identified for each interview, using the "What", "How", "Why" methodology.
+In this section, 4 complete situations have been identified for each interview, using the "What", "How", "Why" methodology. Click each to expand or collapse its content.
 
 <details>
   <summary>1. Los Andes parking app - David Almanza</summary>
+
+***
 
 | Situation | What | How | Why | Who |
 |---|---|---|---|---|
@@ -156,6 +178,8 @@ In this section, 4 complete situations have been identified for each interview, 
 <details>
   <summary>2. Student housing trust bridge - Bryan Orjuela</summary>
 
+***
+
 | Situation | What | How | Why | Who |
 |---|---|---|---|---|
 |  |  |  |  |
@@ -166,6 +190,8 @@ In this section, 4 complete situations have been identified for each interview, 
 
 <details>
   <summary>3. University marketplace - David Camargo</summary>
+
+***
 
 | Situation | What | How | Why | Who |
 |---|---|---|---|---|
@@ -178,6 +204,8 @@ In this section, 4 complete situations have been identified for each interview, 
 <details>
   <summary>4. Peer micro-learning app - Paul Paffen</summary>
 
+***
+
 | Situation | What | How | Why | Who |
 |---|---|---|---|---|
 |  |  |  |  |
@@ -188,6 +216,8 @@ In this section, 4 complete situations have been identified for each interview, 
 
 <details>
   <summary>5. University gastronomic offer - María Alméciga</summary>
+
+***
 
 | Situation | What | How | Why | Who |
 |---|---|---|---|---|
@@ -199,7 +229,31 @@ In this section, 4 complete situations have been identified for each interview, 
 
 # 5. Journey maps
 
-Below are the journey maps created based on two of the selected problems.
+Below are the journey maps that synthesize the experience around two of the selected problems, based on the conducted interviews. Click each to expand or collapse its content.
+
+<details>
+  <summary>Journey map: Finding student housing in Bogotá</summary>
+
+***
+
+<img width="1440" height="700" alt="Journey map: Finding student housing in Bogotá" src="https://github.com/user-attachments/assets/def03f29-f5bf-4210-b73b-3fd701ce872c" />
+
+- **Problem focus:** Trying to find a safe, affordable place to rent while avoiding scams, bad landlords, and hidden problems.
+- **Summary insight:** The user’s journey shows that housing search is not just about finding availability but also about managing risk. The biggest breakdown happens around trust: before paying, before moving in, and before committing long-term. Students are forced to rely on luck, intuition, and informal strategies instead of reliable signals. A strong solution would prioritize trust-building, peer-to-peer validation, and visibility into lived experiences.
+
+</details>
+
+<details>
+  <summary>Journey Map: Discovering a place to eat near the university</summary>
+
+***
+
+<img width="1440" height="700" alt="Journey map: Discovering a place to eat near the university" src="https://github.com/user-attachments/assets/6ec7b84b-5bf4-4ec1-8293-499e2c44909c" />
+
+- **Problem focus:** Wanting something different but struggling to discover and compare nearby options quickly.
+- **Summary insight:** The user's journey shows that the main breakdown happens between desire and decision. She wants variety, but time pressure + unclear information push her back to familiar choices. Any solution should focus on speed, clarity, personalization, and trust.
+
+</details>
 
 # 6. Brainstorming process
 
