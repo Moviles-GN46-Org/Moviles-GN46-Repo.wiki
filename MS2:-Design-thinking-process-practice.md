@@ -47,15 +47,21 @@ Below there is the interview structure each of the team members used, such as th
 ***
 
 | # | Question | Purpose |
-|---|----------|---------|
-| 1 |          |         |
-| 2 |          |         |
-| 3 |          |         |
-| 4 |          |         |
-| 5 |          |         |
-| 6 |          |         |
-| 7 |          |         |
-| 8 |          |         |
+|----|----------|---------|
+| 1 | Can you briefly tell me what program you study and what semester you are currently in? | Get to know the interviewee and understand their academic context |
+| 2 | What kind of academic materials have you had to buy during your studies (e.g., books, lab equipment, licenses, calculators)? | Identify the types of resources commonly required |
+| 3 | What usually happens to those materials once the course is over? | Understand resource waste and reuse behavior |
+| 4 | Have you ever tried to buy or sell second-hand academic materials? Why or why not? | Explore prior experience with reuse or bartering |
+| 5 | What platforms or methods have you used to find these materials (e.g., social media groups, friends, online marketplaces)? | Identify current alternatives and competitors |
+| 6 | What problems or frustrations have you faced when using those platforms? | Detect pain points in existing solutions |
+| 7 | From 1 to 5, how easy do you think it is to find course-specific materials using current options? | Measure perceived effectiveness of existing solutions |
+| 8 | How important is trust for you when buying second-hand materials from another student? | Understand trust as a key factor in peer-to-peer exchanges |
+| 9 | What would make you trust a marketplace designed specifically for your university? | Identify trust-building features (verification, ratings, etc.) |
+| 10 | Imagine there was an app only for your university where students could buy, sell, or exchange course materials. What features would you expect it to have? | Gather feature expectations and user needs |
+| 11 | Would you be more interested in selling, buying, or exchanging materials? Why? | Understand user motivation and main use case |
+| 12 | What concerns would stop you from using a university marketplace app? | Identify adoption barriers and risks |
+| 13 | Do you think using such an app could help students save money or reduce waste? Why? | Validate the perceived value of the solution |
+| 14 | If you could change one thing about how academic materials are currently exchanged at the university, what would it be? | Encourage reflective insight and opportunity identification |
 </details>
 
 <details>
