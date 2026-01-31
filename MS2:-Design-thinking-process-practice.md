@@ -312,7 +312,7 @@ We followed a brainstorming process where, initially, we shared as many ideas as
 
 # 7. Solution prototype
 
-In [text](url) we show a solution prototype we implemented for one of the previously selected and studied problems.
+In [video](https://uniandes-my.sharepoint.com/:v:/g/personal/b_orjuelam_uniandes_edu_co/IQCryBqHQ6uNSplSmMPOg3DDAYl4yVBap1_rW5GYCdvSFX8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=qNwhWL) we show a solution prototype we implemented for one of the previously selected and studied problems.
 
 <details>
   <summary>Click here to expand and see images of the generated views.</summary>
