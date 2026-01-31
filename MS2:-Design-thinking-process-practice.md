@@ -97,7 +97,7 @@ Below there is the interview structure each of the team members used, such as th
 
 # 3. Interview summary
 
-The audio summary of all 5 interviews can be found [here](url). This audio contains the most relevant audio segments of each interview.
+The audio summary of all 5 interviews can be found [here](https://uniandes-my.sharepoint.com/:u:/g/personal/jd_camargop1_uniandes_edu_co/IQAclOgQiWCASJUl3cj8gu3LAf1kK28jT7y6AeaIdRIMpxg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=BNDcNW). This audio contains the most relevant audio segments of each interview.
 
 Additionally, the following are the complete audio files, transcripts, and text summaries for each interview.
 > Click each to expand or collapse its content.
