@@ -179,6 +179,13 @@ In this section, 4 complete situations have been identified for each interview, 
 | Queue Uncertainty | Drivers sit trapped in long parking lines for up to 30 minutes, craning their necks to see if the queue is moving. | They feel helpless and stressed, trying to calm themselves with deep breaths while their day gets ruined before classes even begin. | They have no visibility into actual wait times or queue status, making it impossible to make informed decisions about whether to stay or leave. | Students and faculty with back-to-back commitments who cannot predict or control their arrival time to campus. |
 | Location Dilemma | People face the impossible choice between familiar crowded lots near their destination versus unknown distant parking options. | They experience analysis paralysis and fear, preferring known discomfort over the risk of walking several blocks from remote locations. | They lack information about alternative parking areas and prioritize convenience and proximity over efficiency due to uncertainty. | Students and professors who value being close to their classrooms and have mobility or time constraints that make long walks problematic. |
 | Schedule Disruption | Students consistently arrive late to classes, meetings, and work commitments due to unpredictable parking delays. | They feel anxious and defeated knowing their tardiness isn't their fault, yet they're powerless to prevent it from happening repeatedly. | Their tight academic and work schedules cannot accommodate the daily parking lottery, but they have no alternative transportation options. | Students juggling multiple responsibilities including classes, jobs, and projects with inflexible deadlines who depend on personal vehicles for transportation. |
+
+Insights:
+- Lack of visibility turns parking into a daily gamble. Without real-time information, drivers waste time circling or waiting with no way to judge better options.
+- Uncertainty causes more stress than scarcity itself. Not knowing if a queue will move or a spot will open creates frustration and anxiety before the day even starts.
+- Familiar options feel safer, even when inefficient. Drivers choose crowded nearby lots because unknown alternatives feel riskier than guaranteed delays.
+- Parking issues directly disrupt academic performance. Late arrivals are not occasional but systemic, affecting classes, meetings, and work commitments.
+- Time loss has a compounding effect on busy schedules. Losing 20 to 30 minutes on parking creates cascading stress for students and faculty with tight, inflexible timelines.
 </details>
 
 <details>
@@ -192,6 +199,7 @@ In this section, 4 complete situations have been identified for each interview, 
 |  |  |  |  |  |
 |  |  |  |  |  |
 |  |  |  |  |  |
+
 </details>
 
 <details>
@@ -205,6 +213,13 @@ In this section, 4 complete situations have been identified for each interview, 
 | Searching for academic materials online | Carlos and his classmates look for academic materials needed for courses. | They mostly rely on Facebook Marketplace because it is familiar and easy to access. | It is a commonly used platform among students, reducing the learning curve and search effort. | Digitally active student, accustomed to mainstream platforms, influenced by peer behavior. |
 | Buying from unknown sellers | Carlos uses Facebook Marketplace but feels uncertain about sellers. | He is cautious and worries about product quality, delivery, and functionality. | Academic materials must work correctly, and the platform does not provide enough trust or guarantees. | Risk-aware student buyer who values reliability and transparency. |
 | Using a student-focused marketplace | Carlos imagines an app where Uniandes students buy, sell, or exchange materials. | He responds positively and highlights trust and on-campus exchanges during free time. | A shared university context increases trust and saves time by simplifying logistics. | Busy Uniandes student, efficiency-driven, values safety and convenience. |
+
+Insights:
+- Unused materials stay idle because the effort to resell or exchange feels higher than the reward. Low cost items create low motivation to act.
+- Familiar platforms win by default. Students use Facebook Marketplace not because it is ideal but because it is already part of their routine.
+- Trust is a major barrier in peer to peer buying. Uncertainty about sellers, quality, and delivery creates friction, especially for technical materials.
+- Academic materials require higher reliability than casual purchases. If items fail or are incomplete, they directly affect coursework and performance.
+- A student only marketplace increases confidence and efficiency. Shared affiliation and on campus exchanges reduce risk and make transactions feel worthwhile.
 </details>
 
 <details>
@@ -219,6 +234,12 @@ In this section, 4 complete situations have been identified for each interview, 
 | Managing time constraints while learning and teaching | The student balances academic responsibilities with extracurricular learning and teaching activities. | The experience is stressful and frustrating due to limited time; long workshops and extensive documentation are perceived as unmanageable. | As a student, time is scarce, and existing learning resources are too long or dense to fit into tight schedules. | Busy graduate student with academic workload and leadership responsibilities. |
 | Searching for effective learning resources | The student looks for ways to quickly learn or teach specific technical tasks needed to make projects work. | The student feels demotivated by overly long workshops or large documentation sets and prefers short, guided, practical explanations. | The primary goal is functionality and problem-solving rather than deep theoretical understanding, making micro-learning more appealing. | Practical-oriented student focused on implementing solutions in robotics projects. |
 
+Insights:
+- Learning happens out of necessity instead of choice. Students seek practical skills because projects require them, even when the university does not formally support this learning.
+- Time scarcity shapes how students learn and teach. Long workshops and dense documentation do not fit into busy schedules, creating stress and inefficiency.
+- Informal peer teaching fills an institutional gap. Knowledge transfer relies on students stepping into teaching roles without training, structure, or tools.
+- Trial and error is the default learning method. Without clear guidance, students spend extra time searching, experimenting, and asking others.
+- Short, task-focused resources are strongly preferred. Students value quick, practical explanations that help them make something work immediately.
 </details>
 
 
