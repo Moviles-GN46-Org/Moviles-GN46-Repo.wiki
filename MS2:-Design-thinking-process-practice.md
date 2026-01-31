@@ -195,10 +195,17 @@ Insights:
 
 | Situation | What | How | Why | Who |
 |---|---|---|---|---|
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| Browsing for housing on social media | The student scrolls through dozens of posts on Facebook groups and WhatsApp chats looking for a room. | They feel overwhelmed and anxious. They have to filter through spam, repetitive posts, and unavailable listings manually. They open multiple tabs and message random numbers without getting replies. | There is no centralized, filtered platform for students. The urgency to find a place forces them to use informal channels despite the chaos and inefficiency. | University student (18-22), likely from outside Bogota, high urgency, budget-constrained. |
+| Encountering a potential scam | The student finds a listing that looks perfect (good price, great photos) but is asked for an advance deposit to reserve it before visiting. | They feel suspicious and fearful but also tempted because the offer is good. They try to ask for proof of ownership or ID but hesitate to proceed, often walking away to avoid risk. | The lack of a verification system makes trust impossible. The fear of losing money outweighs the need for that specific apartment. They rely on gut feeling rather than data. | Vulnerable student, financially dependent on parents, terrified of losing semester funds. |
+| Discovering hidden issues after moving in | The student realizes the apartment has problems not shown in photos (mold, extreme noise, restrictive landlord rules) after signing the contract. | They feel cheated, frustrated, and powerless. They adapt with resignation because moving again is expensive and difficult, but they complain to friends privately. | Listings are one-sided (landlord's perspective). There is no peer review system to warn them about the reality of living there or the landlord's behavior. | Student who values quality of life and study environment, victim of information asymmetry. |
+| Trying to verify a Landlord | The student tries to check if the landlord is reliable using social media stalking or asking for personal references. | They feel insecure and awkward. The process is manual, intrusive, and often yields no real results. They end up making a blind trust decision. | There is no official digital bridge to verify identity (e.g., via university email) or past rental history. Trust is assumed rather than proven. | Student who wants a safe, professional rental relationship. |
+
+### Insights derived from interviews:
+* Trust is the primary currency, not just price. Students are willing to pay for certainty. The fear of scams or catfishing is the biggest friction point in the current journey.
+* The landlord is a black box. Students often feel they are entering a lottery with landlords. The lack of transparency regarding rules and personality is a major pain point that current platforms do not address.
+* Fragmentation creates desperation. The process is scattered across too many informal channels, which increases anxiety and cognitive load. A centralized student-only filter is a strong need.
+* Peer validation is the missing link. Students trust other students more than they trust landlords. A review system would be the most valuable feature for decision-making.
+* Verification needs to be two-way. Good landlords are also scared of bad tenants. A solution that verifies both parties creates a safe zone that motivates adoption from both sides.
 
 </details>
 
@@ -305,7 +312,7 @@ We followed a brainstorming process where, initially, we shared as many ideas as
 
 # 7. Solution prototype
 
-In [this video](url) we show a solution prototype we implemented for one of the previously selected and studied problems.
+In [text](url) we show a solution prototype we implemented for one of the previously selected and studied problems.
 
 <details>
   <summary>Click here to expand and see images of the generated views.</summary>
