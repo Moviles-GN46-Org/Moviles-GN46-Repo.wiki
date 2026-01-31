@@ -20,10 +20,10 @@ Below there is the interview structure each of the team members used, such as th
 
 | # | Question | Purpose |
 |---|----------|---------|
-| 1 |     ...¿podrías contarme cómo es un día típico cuando llegas a la universidad en tu carro?     |    Stablish the What. This will lead the interviewee to talk about the pain point it is to arrive to college everyday.     |
-| 2 |     ...¿Cómo te sientes durante esa experiencia? ¿Cómo reaccionas?      |     Stablish the How. The interviewee is expected to say how does this affect his day by day experience in college.   |
-| 3 |     ¿Por qué crees que siguen usando esos parqueaderos sabiendo que siempre están llenos?     |     Stablish the Why. In this specific case, the why is related to, why do students always use the same parking spots, being there others around the zone. If the interviewee responds "because of lack of information" we have an opportunity here. This problem would be solvable through software.     |
-| 4 |     ...¿quiénes son los más perjudicados con esto?     |     Stablish the Who. This will let us know the audience of our potential solution.    |
+| 1 |     Could you tell me what a typical day is like when you arrive at the university in your car?     |    Stablish the What. This will lead the interviewee to talk about the pain point it is to arrive to college everyday.     |
+| 2 |     How do you feel during that experience? How do you react?      |     Stablish the How. The interviewee is expected to say how does this affect his day by day experience in college.   |
+| 3 |     Why do you think they keep using those parking lots even though they are always full?     |     Stablish the Why. In this specific case, the why is related to, why do students always use the same parking spots, being there others around the zone. If the interviewee responds "because of lack of information" we have an opportunity here. This problem would be solvable through software.     |
+| 4 |     Who are the most affected by this?     |     Stablish the Who. This will let us know the audience of our potential solution.    |
 </details>
 
 <details>
@@ -33,12 +33,12 @@ Below there is the interview structure each of the team members used, such as th
 
 | # | Question | Purpose |
 |---|---|---|
-| 1 | "Cuéntame un poco de ti: ¿Qué estudias y de dónde vienes? ¿Hace cuánto vives en Bogotá?" | Establish the Who. We need to validate if the interviewee fits the target Persona (a student from outside Bogotá or new to the city) to ensure our data comes from the right segment. |
-| 2 | "Describe paso a paso: ¿Cómo fue la última vez que buscaste apartamento o habitación? ¿Qué herramientas usaste?" | Establish the What. We want to map the current Customer Journey. This forces the user to describe the specific tools (Facebook, WhatsApp) and the chaotic process they currently undergo. |
-| 3 | "¿Qué es lo que más te frustra o te da miedo al buscar vivienda por esos medios?" | Establish the How. This question aims to uncover the emotional reaction ("How do they feel?"). We expect to identify high-stress points related to scams or uncertainty. |
-| 4 | "¿Alguna vez has tenido problemas con un arrendador o con el estado del inmueble después de mudarte? Cuéntame esa historia." | Establish the Why. We need to understand the root cause of the problem. This validates the hypothesis that photos in ads hide real issues like noise, bad maintenance, or abusive landlords. |
-| 5 | "Hoy en día, ¿cómo verificas que un arrendador o un sitio es confiable antes de firmar o pagar?" | Identify the Gap. We expect the user to reveal that they have no reliable way to verify information, which confirms the opportunity for our software solution. |
-| 6 | "Si pudieras tener una 'varita mágica' para saber algo específico sobre un apartamento o su dueño antes de mudarte, ¿qué sería?" | Validate the Solution. This is to check if our proposed value proposition (reviews and identity verification) matches what the user actually desires. |
+| 1 | Tell me a little about yourself: What do you study and where are you from? How long have you been living in Bogotá? | Establish the Who. We need to validate if the interviewee fits the target Persona (a student from outside Bogotá or new to the city) to ensure our data comes from the right segment. |
+| 2 | Describe step by step: What was the last time you looked for an apartment or a room like? What tools did you use? | Establish the What. We want to map the current Customer Journey. This forces the user to describe the specific tools (Facebook, WhatsApp) and the chaotic process they currently undergo. |
+| 3 | What frustrates you the most or scares you the most when looking for housing through those channels? | Establish the How. This question aims to uncover the emotional reaction ("How do they feel?"). We expect to identify high-stress points related to scams or uncertainty. |
+| 4 | Have you ever had problems with a landlord or with the condition of the property after moving in? Tell me that story. | Establish the Why. We need to understand the root cause of the problem. This validates the hypothesis that photos in ads hide real issues like noise, bad maintenance, or abusive landlords. |
+| 5 | Nowadays, how do you verify that a landlord or a place is trustworthy before signing or paying? | Identify the Gap. We expect the user to reveal that they have no reliable way to verify information, which confirms the opportunity for our software solution. |
+| 6 | If you could have a ‘magic wand’ to know something specific about an apartment or its owner before moving in, what would it be? | Validate the Solution. This is to check if our proposed value proposition (reviews and identity verification) matches what the user actually desires. |
 </details>
 
 <details>
