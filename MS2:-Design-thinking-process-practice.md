@@ -285,3 +285,13 @@ We followed a brainstorming process where, initially, we shared as many ideas as
 # 7. Solution prototype
 
 In [this video](url) we show a solution prototype we implemented for one of the previously selected and studied problems.
+
+Here are the generated views as well:
+
+<img width="300" height="auto" alt="Screen 2" src="https://github.com/user-attachments/assets/0724b6e4-a852-47a2-86d3-3f6f50072c33" />
+<img width="300" height="auto" alt="Screen 3" src="https://github.com/user-attachments/assets/28c354b5-fab3-452d-bf21-d0858f124496" />
+<img width="300" height="auto" alt="Screen 5" src="https://github.com/user-attachments/assets/21c7f928-e210-46f2-ad62-824e422768d7" />
+<img width="300" height="auto" alt="Screen 6" src="https://github.com/user-attachments/assets/13aa1e6b-79a9-41f1-9700-31f243991a4b" />
+<img width="300" height="auto" alt="Screen 1" src="https://github.com/user-attachments/assets/24bcff6c-5202-47ec-9dbc-aa60c010663b" />
+<img width="300" height="auto" alt="Screen 4" src="https://github.com/user-attachments/assets/7f148a79-4b42-4b4e-b655-abd65c17fd7a" />
+
