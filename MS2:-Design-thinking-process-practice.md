@@ -201,10 +201,10 @@ In this section, 4 complete situations have been identified for each interview, 
 
 | Situation | What | How | Why | Who |
 |---|---|---|---|---|
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| Finishing a course and having unused materials | Carlos finishes a course that required specific materials (e.g., Arduino components) and no longer needs them. | He stores the materials instead of taking action. There is no urgency or motivation to reuse, sell, or exchange them. | The materials were inexpensive, and selling them does not feel worth the effort. The perceived benefit is too low compared to the time required. | 6th-semester Systems Engineering student at Universidad de los Andes, pragmatic, time-conscious, tech-savvy. |
+| Searching for academic materials online | Carlos and his classmates look for academic materials needed for courses. | They mostly rely on Facebook Marketplace because it is familiar and easy to access. | It is a commonly used platform among students, reducing the learning curve and search effort. | Digitally active student, accustomed to mainstream platforms, influenced by peer behavior. |
+| Buying from unknown sellers | Carlos uses Facebook Marketplace but feels uncertain about sellers. | He is cautious and worries about product quality, delivery, and functionality. | Academic materials must work correctly, and the platform does not provide enough trust or guarantees. | Risk-aware student buyer who values reliability and transparency. |
+| Using a student-focused marketplace | Carlos imagines an app where Uniandes students buy, sell, or exchange materials. | He responds positively and highlights trust and on-campus exchanges during free time. | A shared university context increases trust and saves time by simplifying logistics. | Busy Uniandes student, efficiency-driven, values safety and convenience. |
 </details>
 
 <details>
