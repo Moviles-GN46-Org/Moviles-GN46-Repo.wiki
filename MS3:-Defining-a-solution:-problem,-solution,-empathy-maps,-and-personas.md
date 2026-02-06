@@ -6,8 +6,8 @@
 
 ***
 
-<img width="80%" height="auto" alt="Brainstorming - Empathy map" src="https://github.com/user-attachments/assets/0cfc55a6-36e1-47eb-ae0a-87a7b34ad0ca" />
-<img width="80%" height="auto" alt="Brainstorming - Persona" src="https://github.com/user-attachments/assets/7580c91a-f1e4-496e-a951-67152a66a53c" />
+<img width="80%" height="80%" alt="Brainstorming - Empathy map" src="https://github.com/user-attachments/assets/0cfc55a6-36e1-47eb-ae0a-87a7b34ad0ca" />
+<img width="80%" height="80%" alt="Brainstorming - Persona" src="https://github.com/user-attachments/assets/7580c91a-f1e4-496e-a951-67152a66a53c" />
 
 
 </details>
