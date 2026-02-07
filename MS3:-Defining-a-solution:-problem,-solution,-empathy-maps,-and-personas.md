@@ -68,6 +68,16 @@ Andrés is a 19-year-old Systems Engineering student from Medellín who has seri
 
 </details>
 
+<details>
+  <summary>3.1. Daniella: exchange student from Europe arriving in Bogotá for a semester at Uniandes - Bryan Orjuela</summary>
+
+***
+
+<img width="564" height="706" alt="Screenshot 2026-02-06 232416" src="https://github.com/user-attachments/assets/eb30a35a-e597-45ab-a79f-76f7ae38aae9" />
+
+
+</details>
+
 # 4. Personas
 
 In this section, we introduce two personas derived from the empathy maps. Each persona represents a user archetype and is described following the guidelines provided in class.
