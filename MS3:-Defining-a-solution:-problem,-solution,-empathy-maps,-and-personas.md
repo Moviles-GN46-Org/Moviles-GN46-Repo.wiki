@@ -35,22 +35,38 @@ Below there is a screenshot as evidence of our process.
 
 # 3. Empathy maps
 
-### 3.1 Student outside Bogota looking for an apartment for the semester - Juan David Camargo</semester>
- <img width="100%" height="auto" alt="EM ms3_2026-02-07_00-12-06" src="https://github.com/user-attachments/assets/50ed438a-4ad7-4c66-ae16-9c4f9bfdba77" />
+We constructed multiple empathy maps for the specific problem we're seeking to work on, with the purpose of better understanding the point of view of real people facing this issue, by learning what they think about it (how the situation currently is and what their desires or motivations are), what they see or perceive in their environment that leads to those thoughts, how they feel due to the situation, and what they usually do as a way to identify patterns of behavior mainly regarding how the person interacts with their environment.
 
-### 3.2 The Safety-Concerned Male Student - David Almanza
+> For more comfortable navigation, the empathy map images and descriptions are collapsed by default. Click to expand each.
+
+<details>
+  <summary>3.1. Daniel: Student outside Bogotá looking for an apartment for the semester - Juan David Camargo</summary>
+
+***
+
+<img width="100%" height="auto" alt="EM ms3_2026-02-07_00-12-06" src="https://github.com/user-attachments/assets/50ed438a-4ad7-4c66-ae16-9c4f9bfdba77" />
+
+</details>
+
+<details>
+  <summary>3.2. Andrés: The safety-concerned male student - David Almanza</summary>
+
+***
 
 Andrés is a 19-year-old Systems Engineering student from Medellín who has serious concerns about neighborhood safety and commuting risks. He's been offered several affordable rooms in areas that locals later warned him were dangerous, especially for someone unfamiliar with the city. His main frustration is that online listings never mention security issues, and he has no way to assess neighborhood safety without physically visiting - which isn't always possible when searching from another city. Andrés was once robbed while viewing an apartment in an unsafe area that was advertised as "well-located." He needs reliable information about crime rates, lighting, police presence, and safe transportation options to campus, particularly for late-night study sessions or early morning classes.
 
 <img width="100%" height="auto" alt="Empathy map Template_2026-02-07_00-21-59" src="https://github.com/user-attachments/assets/667a17fd-89d5-4855-90f0-ab1e38141e77" />
 
-### 3.3 Student living in City U 
+</details>
+
+<details>
+  <summary>3.3. Mariana: Student currently living in City U - Paul Paffen</summary>
+
+***
 
 <img width="100%" height="auto" alt="EM paul" src="https://github.com/user-attachments/assets/e19c9cc2-d8cf-4907-b532-6af1f6a142ac" />
 
-
----
-
+</details>
 
 # 4. Personas
 
