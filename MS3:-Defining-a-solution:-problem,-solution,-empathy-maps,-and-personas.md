@@ -44,6 +44,8 @@ We constructed multiple empathy maps for the specific problem we're seeking to w
 
 ***
 
+Daniel is a 20-year-old graphic design student moving to Bogotá for the semester. He spends most of his search time in Facebook groups, WhatsApp threads, and general rental websites, where prices vary widely depending on the zone and how close a place claims to be to campus. Listings often feel incomplete or misleading, and the advice he gets about Bogotá’s neighborhoods is contradictory. Some people say an area is fine, others warn him off. He prioritizes safety over getting the cheapest room, compares locations by distance to the university and perceived safety, and refuses to send money without guarantees or prior verification. He feels more comfortable dealing with fellow students and wishes there were a student-focused housing platform he could trust, that verifies posts, shows reliable neighborhood information, and helps him confidently choose a safe, convenient place without risky transfers or unnecessary trips.
+
 <img width="100%" height="auto" alt="Empathy map 1" src="https://github.com/user-attachments/assets/50ed438a-4ad7-4c66-ae16-9c4f9bfdba77" />
 
 </details>
@@ -53,7 +55,7 @@ We constructed multiple empathy maps for the specific problem we're seeking to w
 
 ***
 
-Andrés is a 19-year-old Systems Engineering student from Medellín who has serious concerns about neighborhood safety and commuting risks. He's been offered several affordable rooms in areas that locals later warned him were dangerous, especially for someone unfamiliar with the city. His main frustration is that online listings never mention security issues, and he has no way to assess neighborhood safety without physically visiting - which isn't always possible when searching from another city. Andrés was once robbed while viewing an apartment in an unsafe area that was advertised as "well-located." He needs reliable information about crime rates, lighting, police presence, and safe transportation options to campus, particularly for late-night study sessions or early morning classes.
+Andrés is a 19-year-old Systems Engineering student from Medellín who has serious concerns about neighborhood safety and commuting risks. He's been offered several affordable rooms in areas that locals later warned him were dangerous, especially for someone unfamiliar with the city. His main frustration is that online listings never mention security issues, and he has no way to assess neighborhood safety without physically visiting, which isn't always possible when searching from another city. Andrés was once robbed while viewing an apartment in an unsafe area that was advertised as "well-located." He needs reliable information about crime rates, lighting, police presence, and safe transportation options to campus, particularly for late-night study sessions or early morning classes.
 
 <img width="100%" height="auto" alt="Empathy map 2" src="https://github.com/user-attachments/assets/667a17fd-89d5-4855-90f0-ab1e38141e77" />
 
@@ -64,6 +66,8 @@ Andrés is a 19-year-old Systems Engineering student from Medellín who has seri
 
 ***
 
+Mariana is a 21-year-old engineering student at City U who wants to move off campus because university housing feels overpriced for what it offers, yet she’s still paying for it and feels guilty about the cost. She hopes to find an affordable room closer to campus in a safe area, but she’s anxious about the renting process and how little transparency exists online. Listings rarely reveal much about landlords, some push for fast payments from unknown owners, and her friends keep sharing negative experiences with sketchy landlords or outright scams, which only heightens her fear of ending up in a bad place. She constantly wonders how to tell if a listing is real and what a landlord is like before committing. To reduce risk, Mariana asks friends how they found their apartments, searches student groups and forums, and compares prices to her current City U bill. What she needs most is a trustworthy way to verify listings and landlords, like clear reviews, identity checks, and secure payment options, plus simple guidance on the rental process so she can choose a safe and affordable home near campus with confidence.
+
 <img width="100%" height="auto" alt="Empathy map 3" src="https://github.com/user-attachments/assets/e19c9cc2-d8cf-4907-b532-6af1f6a142ac" />
 
 </details>
@@ -73,6 +77,8 @@ Andrés is a 19-year-old Systems Engineering student from Medellín who has seri
 
 ***
 
+Daniella is a 21-year-old exchange student arriving in Bogotá for a semester who feels like an easy target in the rental market. Many listings seem to quote “foreigner prices”, contracts are long and written in legal Spanish she struggles to understand, and nearly every landlord demands a local fiador she doesn’t have. She worries about sending money to people she’s only met on WhatsApp, finds Airbnb too expensive for months-long stays, and feels Facebook marketplace options are sketchy. Unsure how far neighborhoods like Chapinero really are from campus in rush-hour traffic, she fears ending up in an unsafe area and is anxious about arriving with nowhere secure to sleep. To cope, she translates everything with Google Translate, posts in “Expats in Bogotá” groups begging for verified options, relies on the university’s international office (though their options are limited), and insists on video calls with landlords to evaluate trust. She hopes potential roommates speak some English or are patient with her Spanish, and despite her frustration with cultural and linguistic barriers, she remains excited for the exchange experience, if only she could find transparent pricing, verified listings without fiador requirements, clear contract explanations, and trustworthy guidance on commute times and neighborhood safety.
+
 <img width="100%" height="auto" alt="Empathy map 4" src="https://github.com/user-attachments/assets/eb30a35a-e597-45ab-a79f-76f7ae38aae9" />
 
 </details>
@@ -81,6 +87,8 @@ Andrés is a 19-year-old Systems Engineering student from Medellín who has seri
   <summary>3.5. Nicolás: Student with previous negative experiences - María Alméciga</summary>
 
 ***
+
+Nicolás is a 22-year-old university student in Bogotá who is exhausted by a tedious, unreliable search for housing and the long commutes that drain his time and energy. He checks listings several times a day, messages landlords immediately, visits places between classes, and even studies on TransMilenio to keep up, but most “decent” options are either overpriced or overcrowded, many buildings look poorly maintained, and phone numbers posted on corkboards rarely get answered. Past negative experiences make him anxious about sharing an apartment and defensive when strict rules are discussed. He rejects rooms with curfews and is frustrated by places that forbid guests, overnight visitors, or even food deliveries. He’s also overwhelmed by inconsistent pricing (landlords charging different rates to different people), “female only” listings that shrink his options, and properties with mold or pest issue, often even with the landlord living in the same unit. To stay safe, he brings a friend to evening viewings and avoids nighttime social plans because he lives far away. Nicolás needs transparent, verifiable information about building conditions, fair pricing and policies, and trustworthy ways to assess safety and livability before committing, so he can move closer to campus and improve his academic performance.
 
 <img width="100%" height="auto" alt="Empathy map 5" src="https://github.com/user-attachments/assets/f8a8f5a3-7361-4e15-88b7-df2832fd1722" />
 
