@@ -19,6 +19,11 @@
 
 # 3. Empathy maps
 
+### 3.1 Student outside Bogota looking for an apartment for the semester - Juan David Camargo</semester>
+ <img width="800" height="1000" alt="EM ms3_2026-02-07_00-12-06" src="https://github.com/user-attachments/assets/50ed438a-4ad7-4c66-ae16-9c4f9bfdba77" />
+
+---
+
 # 4. Personas
 
 We created two distinct personas to represent the main actors
