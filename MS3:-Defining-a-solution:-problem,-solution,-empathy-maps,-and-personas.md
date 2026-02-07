@@ -28,8 +28,13 @@ Andrés is a 19-year-old Systems Engineering student from Medellín who has seri
 
 <img alt="Empathy map Template_2026-02-07_00-21-59" src="https://github.com/user-attachments/assets/667a17fd-89d5-4855-90f0-ab1e38141e77" />
 
+### 3.3 Student living in City U 
+
+<img width="626" height="822" alt="EM paul" src="https://github.com/user-attachments/assets/e19c9cc2-d8cf-4907-b532-6af1f6a142ac" />
+
 
 ---
+
 
 # 4. Personas
 
