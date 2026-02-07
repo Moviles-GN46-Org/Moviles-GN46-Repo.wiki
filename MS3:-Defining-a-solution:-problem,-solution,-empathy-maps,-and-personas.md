@@ -99,18 +99,28 @@ Nicolás is a 22-year-old university student in Bogotá who is exhausted by a te
 
 In this section, we introduce two personas derived from the empathy maps. Each persona represents a user archetype and is described following the guidelines provided in class.
 
-## 4.1. Persona 1: Santiago 
+> For more comfortable navigation, the persona profile images and descriptions are collapsed by default. Click to expand each.
+
+<details>
+  <summary>4.1. Santiago: Socially oriented, convenience‑first student</summary>
+
+***
+
+Santiago is a 21‑year‑old industrial engineering student moving to Bogotá who wants a shared apartment within walking distance of campus, fast internet for gaming/study, and roommates from the same university to maintain good vibes and an active social life; he’s annoyed by messy housemates, spammy listings, and being asked for deposits before viewing. This archetype represents users who optimize for proximity and social compatibility, prioritizing lifestyle fit and time savings.
 
 <img width="100%" height="auto" alt="Santiago drawio" src="https://github.com/user-attachments/assets/2b585e4b-439e-4811-bcc0-183183480723" />
 
----
+</details>
 
-## 4.2. Persona 2: Valentina
+<details>
+  <summary>4.2. Valentina: Trust and budget‑first student</summary>
+
+***
+
+Valentina is a 21‑year‑old engineering student seeking a safe, affordable room near Uniandes before the semester, preferring modern places with reliable Wi‑Fi and verifiable landlords; she worries about sending deposits, hates bait‑and‑switch photos, and wants to avoid wasting time on already‑rented units so she can focus on grades. This archetype represents users who prioritize security, authenticity, and cost predictability, valuing verification and low risk over social vibe.
 
 <img width="100%" height="auto" alt="Valentina drawio" src="https://github.com/user-attachments/assets/b1f3d140-1923-40e6-b07d-5dc75750ca22" />
 
-
-
-
+</details>
 
 # 5. Proposed solution
