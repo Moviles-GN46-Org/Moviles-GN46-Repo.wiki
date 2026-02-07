@@ -4,7 +4,7 @@
 We conducted a new brainstorming process where, based on the collective construction of an empathy map and a persona profile, we came up with multiple new ideas for the problem we'd like to work with, particularly now better understanding our potential users, initially by empathizing with a real person who has experienced the problem first hand.
 
 <details>
-  <summary>Click here to expand and see images of the brainstorm process conducted in class. Due to their high resolution, they might take a moment to load.</summary>
+  <summary>Click here to expand and see images of the brainstorming process conducted in class. Due to their high resolution, they might take a moment to load.</summary>
 
 ***
 
@@ -26,6 +26,12 @@ Some of the resulting insights and ideas from this process are:
 - Some interesting features we could consider to provide an innovative value proposition could be partnering with the university for rent payments, offering augmented reality tours, etc.
 
 # 2. Project idea selection
+
+In the previous section we identified lots of insights we could derive interesting ideas from. Again, we followed a process where initially we proposed as many ideas as possible in a divergence stage, trying not to limit our creative process by judging, and building upon each other's ideas by using the "yes, and" method. After, in a convergence stage, we categorized our new ideas with a more realistic mindset based on feasibility, usefulness and attractiveness, and also taking into account that we must build a context aware system to provide a better usability and user experience based on data. This process allowed us to consolidate the final idea we want to work on during the semester, by prioritizing the rational choices and some of the darling and delight ones as well.
+
+Below there is a screenshot as evidence of our process.
+
+<img width="100%" height="auto" alt="Brainstorm MS3" src="https://github.com/user-attachments/assets/3742979f-a449-460b-bd2f-31f5e0013600" />
 
 # 3. Empathy maps
 
