@@ -1,36 +1,46 @@
 
 # 1. Brainstorming process
 
+We conducted a new brainstorming process where, based on the collective construction of an empathy map and a persona profile, we came up with multiple new ideas for the problem we'd like to work with, particularly now better understanding our potential users, initially by empathizing with a real person who has experienced the problem first hand.
+
 <details>
-  <summary>Click here to expand and see images of the brainstorm process conducted in class.</summary>
+  <summary>Click here to expand and see images of the brainstorm process conducted in class. Due to their high resolution, they might take a moment to load.</summary>
 
 ***
 
-<img width="800" height="50%" alt="Brainstorming - Empathy map" src="https://github.com/user-attachments/assets/0cfc55a6-36e1-47eb-ae0a-87a7b34ad0ca" />
-<img alt="Brainstorming - Persona" src="https://github.com/user-attachments/assets/7580c91a-f1e4-496e-a951-67152a66a53c" />
-
+<img width="100%" height="auto" alt="Brainstorming - Empathy map" src="https://github.com/user-attachments/assets/0cfc55a6-36e1-47eb-ae0a-87a7b34ad0ca" />
+<img width="100%" height="auto" alt="Brainstorming - Persona" src="https://github.com/user-attachments/assets/7580c91a-f1e4-496e-a951-67152a66a53c" />
 
 </details>
 
+We specifically constructed these artifacts based on one of the interviews we conducted in the previous micro sprint. The team member who conducted it guided us since they had a better understanding of the interviewee personally, and her answers. We were able to identify many situations and pain points we wouldn't have been able to think of ourselves since none of us have faced similar problems. We also received input from classmates and our professor, which gave us new useful perspectives.
 
+Some of the resulting insights and ideas from this process are:
 
+- There is a lack of reliable sources of information, especially aimed towards university students.
+- Students looking for housing, mainly those that are new to the city, are at a very high risk of getting scammed.
+- It's hard to find reliable and credible opinions from peers. Often, students only find out about existing issues until they physically visit the place, or even move in.
+- Current platforms don't guarantee truthful listings.
+- Time is very limited especially for students, and the current alternatives for finding housing aren't efficient or useful enough.
+- A good solution should be efficient, allow for quick comparison, have mechanisms for improving safety and transparency, and cater specifically to young university students.
+- Some interesting features we could consider to provide an innovative value proposition could be partnering with the university for rent payments, offering augmented reality tours, etc.
 
 # 2. Project idea selection
 
 # 3. Empathy maps
 
 ### 3.1 Student outside Bogota looking for an apartment for the semester - Juan David Camargo</semester>
- <img width="800" height="1000" alt="EM ms3_2026-02-07_00-12-06" src="https://github.com/user-attachments/assets/50ed438a-4ad7-4c66-ae16-9c4f9bfdba77" />
+ <img width="100%" height="auto" alt="EM ms3_2026-02-07_00-12-06" src="https://github.com/user-attachments/assets/50ed438a-4ad7-4c66-ae16-9c4f9bfdba77" />
 
 ### 3.2 The Safety-Concerned Male Student - David Almanza
 
 Andrés is a 19-year-old Systems Engineering student from Medellín who has serious concerns about neighborhood safety and commuting risks. He's been offered several affordable rooms in areas that locals later warned him were dangerous, especially for someone unfamiliar with the city. His main frustration is that online listings never mention security issues, and he has no way to assess neighborhood safety without physically visiting - which isn't always possible when searching from another city. Andrés was once robbed while viewing an apartment in an unsafe area that was advertised as "well-located." He needs reliable information about crime rates, lighting, police presence, and safe transportation options to campus, particularly for late-night study sessions or early morning classes.
 
-<img alt="Empathy map Template_2026-02-07_00-21-59" src="https://github.com/user-attachments/assets/667a17fd-89d5-4855-90f0-ab1e38141e77" />
+<img width="100%" height="auto" alt="Empathy map Template_2026-02-07_00-21-59" src="https://github.com/user-attachments/assets/667a17fd-89d5-4855-90f0-ab1e38141e77" />
 
 ### 3.3 Student living in City U 
 
-<img width="626" height="822" alt="EM paul" src="https://github.com/user-attachments/assets/e19c9cc2-d8cf-4907-b532-6af1f6a142ac" />
+<img width="100%" height="auto" alt="EM paul" src="https://github.com/user-attachments/assets/e19c9cc2-d8cf-4907-b532-6af1f6a142ac" />
 
 
 ---
@@ -38,17 +48,17 @@ Andrés is a 19-year-old Systems Engineering student from Medellín who has seri
 
 # 4. Personas
 
-We created two distinct personas to represent the main actors
+In this section, we introduce two personas derived from the empathy maps. Each persona represents a user archetype and is described following the guidelines provided in class.
 
 ## 4.1. Persona 1: Santiago 
 
-<img width="1521" height="1636" alt="Santiago drawio" src="https://github.com/user-attachments/assets/2b585e4b-439e-4811-bcc0-183183480723" />
+<img width="100%" height="auto" alt="Santiago drawio" src="https://github.com/user-attachments/assets/2b585e4b-439e-4811-bcc0-183183480723" />
 
 ---
 
 ## 4.2. Persona 2: Valentina
 
-<img width="1522" height="1636" alt="Valentina drawio" src="https://github.com/user-attachments/assets/b1f3d140-1923-40e6-b07d-5dc75750ca22" />
+<img width="100%" height="auto" alt="Valentina drawio" src="https://github.com/user-attachments/assets/b1f3d140-1923-40e6-b07d-5dc75750ca22" />
 
 
 
