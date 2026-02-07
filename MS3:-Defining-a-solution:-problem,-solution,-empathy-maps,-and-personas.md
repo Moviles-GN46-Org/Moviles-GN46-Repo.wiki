@@ -126,7 +126,8 @@ Valentina is a 21‑year‑old engineering student seeking a safe, affordable ro
 # 5. Proposed solution
 
 For the chosen problem, our proposed solution is a mobile app where university students can mainly find centralized housing information based on personal preferences and comprehensive filters, contact landlords directly, leave and consult reviews of landlords and listings from previous tenants, and browse potential roomates they could be a match with. Our solution would be different from other existing alternatives due to:
-
 - Being specifically tailored for university students, both by implementing useful features like filters particularly appropriate for this audience, but also providing attractive experiences for this specific age segment such as the roomate matching system for example.
 - Being a Context Aware System that adjusts its behavior based on data, to improve usability, user experience and usefulness for our users based on their context.
 - Having a safety and transparency focus, initially through the reviews system from real peers, identity verification, & direct chat feature with sentiment analysis to identify possible scams or threatening situations; and later potentially through more difficult but solid approaches like partnerships with universities.
+
+This way, we could address many of the main pain points we have identified so far during the empahtizing phase of the project, such as fear of scams, lack of reliable information sources especially with testimonials of real peers, abundance of irrelevant options with no easy possibility to compare and filter them, among others.
