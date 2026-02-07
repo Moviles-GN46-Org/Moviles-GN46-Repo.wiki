@@ -44,7 +44,7 @@ We constructed multiple empathy maps for the specific problem we're seeking to w
 
 ***
 
-<img width="100%" height="auto" alt="EM ms3_2026-02-07_00-12-06" src="https://github.com/user-attachments/assets/50ed438a-4ad7-4c66-ae16-9c4f9bfdba77" />
+<img width="100%" height="auto" alt="Empathy map 1" src="https://github.com/user-attachments/assets/50ed438a-4ad7-4c66-ae16-9c4f9bfdba77" />
 
 </details>
 
@@ -55,7 +55,7 @@ We constructed multiple empathy maps for the specific problem we're seeking to w
 
 Andrés is a 19-year-old Systems Engineering student from Medellín who has serious concerns about neighborhood safety and commuting risks. He's been offered several affordable rooms in areas that locals later warned him were dangerous, especially for someone unfamiliar with the city. His main frustration is that online listings never mention security issues, and he has no way to assess neighborhood safety without physically visiting - which isn't always possible when searching from another city. Andrés was once robbed while viewing an apartment in an unsafe area that was advertised as "well-located." He needs reliable information about crime rates, lighting, police presence, and safe transportation options to campus, particularly for late-night study sessions or early morning classes.
 
-<img width="100%" height="auto" alt="Empathy map Template_2026-02-07_00-21-59" src="https://github.com/user-attachments/assets/667a17fd-89d5-4855-90f0-ab1e38141e77" />
+<img width="100%" height="auto" alt="Empathy map 2" src="https://github.com/user-attachments/assets/667a17fd-89d5-4855-90f0-ab1e38141e77" />
 
 </details>
 
@@ -64,16 +64,25 @@ Andrés is a 19-year-old Systems Engineering student from Medellín who has seri
 
 ***
 
-<img width="100%" height="auto" alt="EM paul" src="https://github.com/user-attachments/assets/e19c9cc2-d8cf-4907-b532-6af1f6a142ac" />
+<img width="100%" height="auto" alt="Empathy map 3" src="https://github.com/user-attachments/assets/e19c9cc2-d8cf-4907-b532-6af1f6a142ac" />
 
 </details>
 
 <details>
-  <summary>3.4. Daniella: exchange student from Europe arriving in Bogotá for a semester at Uniandes - Bryan Orjuela</summary>
+  <summary>3.4. Daniella: Exchange student from Europe arriving in Bogotá for a semester at Uniandes - Bryan Orjuela</summary>
 
 ***
 
-<img width="564" height="706" alt="Screenshot 2026-02-06 232416" src="https://github.com/user-attachments/assets/eb30a35a-e597-45ab-a79f-76f7ae38aae9" />
+<img width="100%" height="auto" alt="Empathy map 4" src="https://github.com/user-attachments/assets/eb30a35a-e597-45ab-a79f-76f7ae38aae9" />
+
+</details>
+
+<details>
+  <summary>3.5. Nicolás: Student with previous negative experiences - María Alméciga</summary>
+
+***
+
+<img width="100%" height="auto" alt="Empathy map 5" src="https://github.com/user-attachments/assets/f8a8f5a3-7361-4e15-88b7-df2832fd1722" />
 
 
 </details>
