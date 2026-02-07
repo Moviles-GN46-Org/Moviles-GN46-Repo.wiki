@@ -69,7 +69,7 @@ Andrés is a 19-year-old Systems Engineering student from Medellín who has seri
 </details>
 
 <details>
-  <summary>3.1. Daniella: exchange student from Europe arriving in Bogotá for a semester at Uniandes - Bryan Orjuela</summary>
+  <summary>3.4. Daniella: exchange student from Europe arriving in Bogotá for a semester at Uniandes - Bryan Orjuela</summary>
 
 ***
 
