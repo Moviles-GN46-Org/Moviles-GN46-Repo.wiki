@@ -1,5 +1,7 @@
-# 1. Problem description:
+# 1. Problem and Solution Descriptions
+
+Problem description:
 Currently, finding safe and affordable housing near the university is a fragmented, inefficient, and high-risk process. Students rely heavily on informal channels like Facebook groups or WhatsApp chats, where unverified listings are common. This lack of a centralized, trusted platform exposes students to financial scams (paying deposits for non-existent apartments), "catfishing" (photos that do not match reality), and compatibility issues with roommates, leading to high levels of stress and financial loss before the semester even begins.
 
-# 2. Solution description:
+Solution description:
 A centralized mobile application designed specifically for the university community that connects students with verified housing options and compatible roommates. The platform validates landlords and properties to eliminate scam risks, offers advanced filtering for student-specific needs (such as proximity to campus and budget), and includes a roommate matching system based on lifestyle and habits. Additionally, it provides inclusive features for international students and those with disabilities, ensuring a safe, transparent, and efficient housing search experience for everyone.
