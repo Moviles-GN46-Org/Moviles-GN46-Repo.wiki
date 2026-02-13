@@ -8,4 +8,7 @@ A centralized mobile application designed specifically for the university commun
 
 # 2. Extra Persona (Analytics Persona)
 
-In our previous MS we decided to have personas focused on the demand side (students). Considering what we learned during class, and considering the recommendations of our teacher, we consider the University Housing Coordinator as the Analytics persona, since all the value this persona can get from our solution involves data process and exposition (such as market trends, safety heatmaps, and price averages), rather than direct features. For this reason, we decided to update the description of this persona based on the previous specification made on MS3. 
+In our previous MS we decided to have personas focused on the demand side (students). Considering what we learned during class, and considering the recommendations of our teacher, we consider the University Housing Coordinator as the Analytics persona, since all the value this persona can get from our solution involves data process and exposition (such as market trends, safety heatmaps, and price averages), rather than direct features. For this reason, we decided to update the description of this persona based on the previous specification made on MS3.
+
+<img width="1522" height="1636" alt="Carlos" src="https://github.com/user-attachments/assets/1488e257-f40b-4208-837e-95404c98df5c" />
+ 
