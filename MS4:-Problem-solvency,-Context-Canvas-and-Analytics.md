@@ -14,6 +14,97 @@ In our previous MS we decided to have personas focused on the demand side (stude
 
 # 3. PAS Diagram
 
+---
+
+## 1. Who is it for:
+University students in Bogotá looking for safe and reliable housing near campus.
+
+**P:** Students rely on informal platforms like Facebook and WhatsApp groups where scams are common and listings are not verified.  
+**A:** They continue using informal listings, personal referrals, and manual searches across multiple platforms.  
+**S:** Create a verified student-only housing platform with identity confirmation for both students and landlords.
+
+---
+
+## 2. Who is it for:
+Students who want to evaluate landlord reliability before renting.
+
+**P:** There is no clear way to verify whether a landlord is trustworthy.  
+**A:** Students ask friends for opinions or trust random online reviews that may not be reliable.  
+**S:** Implement a two-way verified review system between students and landlords.
+
+---
+
+## 3. Who is it for:
+Students who fear being scammed or losing their deposit.
+
+**P:** Students feel anxious and insecure during the housing search process due to lack of trust and verification.  
+**A:** They either accept the risk or stay longer in expensive student residences for safety.  
+**S:** Offer a structured, student-focused housing ecosystem with verified profiles, listings, and transparent reviews.
+
+---
+
+## 4. Who is it for:
+Students unfamiliar with rental contracts and legal processes.
+
+**P:** Many students lack knowledge about rental agreements and do not fully understand contract terms.  
+**A:** They sign contracts without fully understanding them or rely on advice from parents or friends.  
+**S:** Provide educational resources and simplified contract guidance within the app.
+
+---
+
+## 5. Who is it for:
+Students searching within a limited budget.
+
+**P:** Students struggle to identify fair market prices and risk overpaying due to urgency.  
+**A:** They manually compare listings across different platforms and often accept overpriced rent.  
+**S:** Provide average price indicators by neighborhood and property type to improve transparency.
+
+---
+
+## 6. Who is it for:
+Students trying to compare multiple housing options efficiently.
+
+**P:** Students cannot easily compare different listings in terms of price, distance, and amenities.  
+**A:** They take screenshots, write notes, and manually track information.  
+**S:** Include built-in comparison tools within the platform.
+
+---
+
+## 7. Who is it for:
+Students communicating with landlords during the rental process.
+
+**P:** Communication between landlords and students lacks documentation and formal record-keeping.  
+**A:** They use WhatsApp or phone calls without structured records.  
+**S:** Integrate an in-app messaging system with stored conversations and timestamps.
+
+---
+
+## 8. Who is it for:
+Landlords seeking responsible and reliable student tenants.
+
+**P:** Landlords struggle to find trustworthy tenants who will respect the property and fulfill payment obligations.  
+**A:** They accept tenants without verification or request excessive deposits as protection.  
+**S:** Implement tenant verification through university email authentication and reliability ratings.
+
+---
+
+## 9. Who is it for:
+Students looking for compatible roommates.
+
+**P:** Students struggle to find roommates they can trust and who share similar lifestyles and expectations.  
+**A:** They live with strangers found through informal Facebook posts or mutual contacts.  
+**S:** Implement a roommate-matching system based on verified profiles and lifestyle preferences.
+
+---
+
+## 10. Who is it for:
+Students sharing apartments with others.
+
+**P:** Students cannot evaluate previous roommate behavior (cleanliness, payment reliability, respect for shared spaces).  
+**A:** They rely on first impressions or word-of-mouth recommendations.  
+**S:** Enable a peer review system where roommates can rate each other after living together.
+
+
 # 4. Context Canvas
 
 # 5. Business Questions
