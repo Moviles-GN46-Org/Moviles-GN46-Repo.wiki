@@ -10,6 +10,8 @@ A centralized mobile application designed specifically for the university commun
 
 In our previous MS we decided to have personas focused on the demand side (students). Considering what we learned during class, and considering the recommendations of our teacher, we consider the University Housing Coordinator as the Analytics persona, since all the value this persona can get from our solution involves data process and exposition (such as market trends, safety heatmaps, and price averages), rather than direct features. For this reason, we decided to update the description of this persona based on the previous specification made on MS3.
 
+Carlos Martinez, 45, the University Housing Coordinator (Director of Student Welfare) in Bogotá, is an analytics-driven stakeholder who relies on Excel, PowerBI, dashboards, and ERP tools on desktop/tablet. He seeks centralized, real-time data (market trends, safety heatmaps, price averages, automated risk reports, predictive alerts) to ensure off-campus student safety, improve retention, reduce dropout linked to housing stress, and justify aid budgets with evidence. He needs correlation metrics connecting housing conditions to academic outcomes but faces fragmented complaints, poor visibility into where most students live, delayed or anecdotal alerts about scams, and liability concerns when recommendations prove unsafe.
+
 <img width="100%" height="auto" alt="Carlos" src="https://github.com/user-attachments/assets/1488e257-f40b-4208-837e-95404c98df5c" />
 
 # 3. PAS Diagram
@@ -27,9 +29,11 @@ In our previous MS we decided to have personas focused on the demand side (stude
 | 9 | Students looking for compatible roommates | Students struggle to find roommates they can trust and who share similar lifestyles and expectations. | They live with strangers found through informal Facebook posts or mutual contacts. | Implement a roommate-matching system based on verified profiles and lifestyle preferences. |
 | 10 | Students sharing apartments with others | Students cannot evaluate previous roommate behavior (cleanliness, payment reliability, respect for shared spaces). | They rely on first impressions or word-of-mouth recommendations. | Enable a peer review system where roommates can rate each other after living together. |
 
-
-
 # 4. Context Canvas
+
+We built a context canvas to further understand the context in which personas will use the app, and identify quality/contextual scenarios and constraints for it:
+
+<img width="100%" height="auto" alt="Context canvas" src="https://github.com/user-attachments/assets/d920a936-7a08-4ea6-a3a5-cf17a93ec220" />
 
 # 5. Business Questions
 
