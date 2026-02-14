@@ -64,5 +64,5 @@ This predictive question helps identify high-demand areas. This information can 
 This prescriptive question helps identify performance regressions introduced in recent updates. This allows developers to prioritize fixes and optimize system performance. Ensuring reliable performance reinforces trust, which is essential in a platform designed to reduce scams and improve housing transparency.
 
 # 6. VD Map
- 
-![VD](https://github.com/user-attachments/assets/062829ae-825a-4db1-98cb-bbe8a54474cd)
+
+<img width="100%" height="auto" alt="Carlos" src="https://github.com/user-attachments/assets/062829ae-825a-4db1-98cb-bbe8a54474cd" />
