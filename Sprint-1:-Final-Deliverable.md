@@ -21,6 +21,13 @@ Our business model is a multi-layered B2B2C approach, keeping the core applicati
 # 4. Personas
 # 5. Empathy Maps
 # 6. Business Questions
+
+The following...
+
+### Type *: 
+1. How does implementing verified landlord profile impact user retention rate, succesful rentals, and overall platform growth?
+This question analyzes the app perfomance and also evaluate a feature, so it contain type 1 and 3 questions.
+
 # 7. Value-Data (VD) Map
 # 8. Functional Scenarios
 
