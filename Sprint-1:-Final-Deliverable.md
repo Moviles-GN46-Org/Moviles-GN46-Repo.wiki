@@ -114,25 +114,4 @@ The system temporarily blocks that time slot, generates a calendar invite for bo
 ##### Execution Context
 A student has narrowed down their options and wants to inspect the physical condition of the apartment before signing any lease agreement.
 
-### 9. Dynamic Map Navigation
-
-##### User Action
-A student zooms in and pans across a specific neighborhood on the interactive map view.
-
-##### System Response
-The system calculates the new geographical boundaries of the screen, fetches the relevant property pins from the server, and clusters them if there are too many in a small area.
-
-##### Execution Context
-A student is exploring housing options strictly within a five-block walking distance from their specific faculty building.
-
-### 10. Automated AI Guidance
-
-##### User Action
-An international student types what do I need to rent an apartment here? in the help chatbot.
-
-##### System Response
-The system analyzes the text and instantly replies with a standardized list of requirements for foreign students, including a link to a curated list of landlords who accept international guarantors.
-
-##### Execution Context
-An exchange student has just downloaded the app and is completely unfamiliar with the local real estate rules and required paperwork.
 # 9. Quality Scenarios
