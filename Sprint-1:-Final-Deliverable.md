@@ -128,10 +128,10 @@ An existing user opens the app to check for new messages or property updates aft
 ### 10. User Registration and Verification
 
 ##### User Action
-A user selects the sign-up option by linking a third-party account like Google or Facebook. They select the Student role, input their institutional email containing the university domain, and provide their mobile phone number.
+A user selects the sign-up option by linking a third-party account like Google or Facebook. They select the Student role and input their institutional email containing the university domain (@uniandes.edu.co).
 
 ##### System Response
-The system creates the base profile and sends an SMS message with a security code to verify the ownership of the provided university email. Once the user inputs the SMS code, the student account is fully activated. If the user selects the Landlord role instead, the system skips the university email requirement and the SMS verification entirely, taking them directly to the standard property listing flow.
+The system creates the base profile and sends an email with a security verification code directly to the provided university inbox. Once the user inputs the code from their email, the student account is fully activated. If the user selects the Landlord role instead, the system skips the university email requirement and the verification code entirely, taking them directly to the standard property listing flow.
 
 ##### Execution Context
 A new student is creating their profile for the first time and needs to prove their active university affiliation to access the trusted housing community, whereas a new landlord enters the platform solely to offer their property without needing academic filters.
