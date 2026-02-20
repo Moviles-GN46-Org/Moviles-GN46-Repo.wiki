@@ -190,3 +190,26 @@ Changes in the context: The student is browsing listings, attempting to compare 
 
 System reaction: The sistem detect the screen reader an activate an alternative text descriptions for images, also the sistem enable a voice navigation mode that need to be compatible with all the characteristics. 
 
+### 5. Malicious Review Attack
+
+Scenario name: Fake Review Flood Protection
+
+Quality Attributes: Security, Integrity
+
+App status and context: A landlord's property listing has legitimate reviews when a competitor attempts to damage their reputation.
+
+Changes in the context: Multiple fake accounts simultaneously submit negative reviews for the same property within a 10-minute window.
+
+System reaction: The system detects the suspicious review pattern, temporarily holds all new reviews for that property, flags the accounts for verification, and maintains the property's previous rating while the moderation team investigates within 24 hours.
+
+### 6. Rapid Location Changes During Search
+
+Scenario name: Dynamic Location Adaptation
+
+Quality Attributes: Performance, Usability
+
+App status and context: A student is using the map view to search for properties while riding public transportation across the city.
+
+Changes in the context: The user's GPS location changes rapidly as they move through different neighborhoods.
+
+System reaction: The app intelligently batches location updates to avoid constant map refreshing, maintains search results stability by not auto-updating the map center more than once every 30 seconds, and provides a manual "search this area" option when significant location changes are detected.
