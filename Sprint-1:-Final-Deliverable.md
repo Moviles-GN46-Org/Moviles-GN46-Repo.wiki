@@ -23,4 +23,53 @@ Our business model is a multi-layered B2B2C approach, keeping the core applicati
 # 6. Business Questions
 # 7. Value-Data (VD) Map
 # 8. Functional Scenarios
+### 1. Filtering Properties
+User Action: A student applies search filters setting a maximum budget and selecting the pet-friendly option.
+System Response: The application queries the database and dynamically updates the map and list views to display only the verified properties that match these exact criteria.
+Execution Context: A student is on the main search screen trying to find affordable housing options that accommodate their dog before the semester starts.
+
+### 2. Landlord Identity Verification
+User Action: A landlord uploads a picture of their national ID and a recent utility bill through the registration form.
+System Response: The system securely stores the documents, changes the profile status to pending verification, and alerts the administration team to manually review the submitted files.
+Execution Context: A new landlord is creating an account and wants to list an apartment, but must pass the security check first to obtain the verified badge.
+
+### 3. Roommate Matching
+User Action: A student swipes right on another user's profile in the roommate finder section to indicate interest in sharing an apartment.
+System Response: The system records the action, and if the other user has also swiped right, the system triggers a match notification for both users and automatically opens a new direct chat channel between them.
+Execution Context: A student already has an apartment in mind but needs to find a compatible peer to split the monthly rent.
+
+### 4. Submitting a Property Review
+User Action: A former tenant fills out a feedback form, selecting a 4-star rating and writing a short review about their experience living in a specific apartment.
+System Response: The system validates the tenant's previous lease history, publishes the review on the property's public listing, and recalculates the landlord's overall rating average.
+Execution Context: A student is moving out at the end of the academic year and wants to help future students by sharing their positive experience with the landlord.
+
+### 5. Reporting a Suspicious Listing
+User Action: A student taps the report flag icon on a listing and selects asks for money outside the app as the reason.
+System Response: The system immediately hides the property from public search results, flags the landlord's account, and sends a high-priority ticket to the moderation team for investigation.
+Execution Context: A student is interacting with a landlord who is pressuring them to transfer a deposit via an unverified third-party link.
+
+### 6. Sending a Direct Message
+User Action: A student types a message asking about the internet speed and taps the send button in the property detail view.
+System Response: The system delivers the message to the landlord's inbox, runs a quick background sentiment analysis to ensure no threatening language is used, and sends a push notification to the landlord.
+Execution Context: A student is highly interested in a listing but needs to confirm a specific detail for their remote classes before requesting a visit.
+
+### 7. Boosting a Listing
+User Action: A landlord selects the promote listing option and completes the payment process via the integrated payment gateway.
+System Response: The system processes the transaction, applies a promoted tag to the listing, and alters the search algorithm to pin this property at the top of relevant student searches for seven days.
+Execution Context: A verified landlord has a vacant room and wants to maximize visibility to secure a tenant quickly during the peak enrollment month.
+
+### 8. Scheduling a Property Visit
+User Action: A student selects an available date and time from the landlord's integrated calendar to see the apartment in person.
+System Response: The system temporarily blocks that time slot, generates a calendar invite for both the student and the landlord, and sends a confirmation email with the meeting details.
+Execution Context: A student has narrowed down their options and wants to inspect the physical condition of the apartment before signing any lease agreement.
+
+### 9. Dynamic Map Navigation
+User Action: A student zooms in and pans across a specific neighborhood on the interactive map view.
+System Response: The system calculates the new geographical boundaries of the screen, fetches the relevant property pins from the server, and clusters them if there are too many in a small area.
+Execution Context: A student is exploring housing options strictly within a five-block walking distance from their specific faculty building.
+
+### 10. Automated AI Guidance
+User Action: An international student types what do I need to rent an apartment here? in the help chatbot.
+System Response: The system analyzes the text and instantly replies with a standardized list of requirements for foreign students, including a link to a curated list of landlords who accept international guarantors.
+Execution Context: An exchange student has just downloaded the app and is completely unfamiliar with the local real estate rules and required paperwork.
 # 9. Quality Scenarios
