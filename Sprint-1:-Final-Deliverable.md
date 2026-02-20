@@ -137,3 +137,17 @@ The system creates the base profile and sends an email with a security verificat
 A new student is creating their profile for the first time and needs to prove their active university affiliation to access the trusted housing community, whereas a new landlord enters the platform solely to offer their property without needing academic filters.
 
 # 9. Quality Scenarios
+
+### 1. Offline Apartment Access
+Scenario name: Offline Apartment Access
+Quality Attributes: Reliability, Usability
+App status and context: A student is arriving at a scheduled apartment visit and checking the app for the exact unit number.
+Changes in the context: The student enters the basement of the building and completely loses cellular and internet connectivity.
+System reaction: The app does not crash. It automatically loads the locally cached version of the scheduled visit, displaying the landlord's name, apartment number, and phone number so the student can complete the visit.
+
+### 2. University Server Outage During Registration
+Scenario name: University Server Outage During Registration
+Quality Attributes: Fault Tolerance, Availability
+App status and context: A new student attempts to register for the first time using their institutional email.
+Changes in the context: The university's email servers are temporarily down, making it impossible to receive the verification code.
+System reaction: The system allows the user to create the account in a pending state. The student can browse the map and view properties, but the app restricts direct communication with landlords and roommate matching until the server is back online and the email is officially verified.
