@@ -160,7 +160,7 @@ Changes in the context: The university's email servers are temporarily down, mak
 
 System reaction: The system allows the user to create the account in a pending state. The student can browse the map and view properties, but the app restricts direct communication with landlords and roommate matching until the server is back online and the email is officially verified.
 
-### 3. University Server Outage During Registration
+### 3. Scam attempt during peak rental season
 Scenario name: Scam attempt during peak rental season
 
 Quality Attributes: security 
@@ -170,3 +170,15 @@ App status and context: Beginning of a new academic semester, high traffic due t
 Changes in the context: Malicious user creates multiple fake accounts with fake information, the attacker upload properties near campus at low prices, attempting to coller deposits quickly.
 
 System reaction: The system would detect unusal behavior, automatically temporarily block the suspicious accounts, until a manual review is completed
+
+### 4. Visually disable student searching for housing
+Scenario name: Visually disable student searching for housing
+
+Quality Attributes: Accessibility
+
+App status and context: The app is fully functional and available, a visually disable student want to use the app on their phone with a screen reader enable.
+
+Changes in the context: The student is browsing listings, attempting to compare some apartmentes and contact landlords using voice navigation.
+
+System reaction: The sistem detect the screen reader an activate an alternative text descriptions for images, also the sistem enable a voice navigation mode that need to be compatible with all the characteristics. 
+
