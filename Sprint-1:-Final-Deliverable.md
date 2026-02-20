@@ -17,6 +17,22 @@ Our business model is a multi-layered B2B2C approach, keeping the core applicati
 "The only centralized platform tailored for university students where you can find verified housing and compatible roommates, ensuring a safe, scam-free, and transparent rental experience."
 
 # 2. Problem-Alternative-Solution (PAS)
+
+We identified multiple problems, possible alternatives, and chosen solutions that provide more value to our prospective users.
+
+| #  | Who is it for | Problem (P) | Current Alternative (A) | Solution (S) |
+|----|--------------|------------|--------------------------|--------------|
+| 1 | University students in Bogotá looking for safe and reliable housing near campus | Students rely on informal platforms like Facebook and WhatsApp groups where scams are common and listings are not verified. | They continue using informal listings, personal referrals, and manual searches across multiple platforms. | Create a verified student-only housing platform with identity confirmation for both students and landlords. |
+| 2 | Students who want to evaluate landlord reliability before renting | There is no clear way to verify whether a landlord is trustworthy. | Students ask friends for opinions or trust random online reviews that may not be reliable. | Implement a two-way verified review system between students and landlords. |
+| 3 | Students who fear being scammed or losing their deposit | Students feel anxious and insecure during the housing search process due to lack of trust and verification. | They either accept the risk or stay longer in expensive student residences for safety. | Offer a structured, student-focused housing ecosystem with verified profiles, listings, and transparent reviews. |
+| 4 | Students unfamiliar with rental contracts and legal processes | Many students lack knowledge about rental agreements and do not fully understand contract terms. | They sign contracts without fully understanding them or rely on advice from parents or friends. | Provide educational resources and simplified contract guidance within the app. |
+| 5 | Students searching within a limited budget | Students struggle to identify fair market prices and risk overpaying due to urgency. | They manually compare listings across different platforms and often accept overpriced rent. | Provide average price indicators by neighborhood and property type to improve transparency. |
+| 6 | Students trying to compare multiple housing options efficiently | Students cannot easily compare different listings in terms of price, distance, and amenities. | They take screenshots, write notes, and manually track information. | Include built-in comparison tools within the platform. |
+| 7 | Students communicating with landlords during the rental process | Communication between landlords and students lacks documentation and formal record-keeping. | They use WhatsApp or phone calls without structured records. | Integrate an in-app messaging system with stored conversations and timestamps. |
+| 8 | Landlords seeking responsible and reliable student tenants | Landlords struggle to find trustworthy tenants who will respect the property and fulfill payment obligations. | They accept tenants without verification or request excessive deposits as protection. | Implement tenant verification through university email authentication and reliability ratings. |
+| 9 | Students looking for compatible roommates | Students struggle to find roommates they can trust and who share similar lifestyles and expectations. | They live with strangers found through informal Facebook posts or mutual contacts. | Implement a roommate-matching system based on verified profiles and lifestyle preferences. |
+| 10 | Students sharing apartments with others | Students cannot evaluate previous roommate behavior (cleanliness, payment reliability, respect for shared spaces). | They rely on first impressions or word-of-mouth recommendations. | Enable a peer review system where roommates can rate each other after living together. |
+
 # 3. Context Canvas
 # 4. Personas
 # 5. Empathy Maps
