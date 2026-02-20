@@ -114,4 +114,26 @@ The system temporarily blocks that time slot, generates a calendar invite for bo
 ##### Execution Context
 A student has narrowed down their options and wants to inspect the physical condition of the apartment before signing any lease agreement.
 
+### 9. User Login
+
+##### User Action
+A user opens the application, selects the login option, and authenticates using their preferred method, such as a third-party provider like Google or Facebook, or a standard email and password.
+
+##### System Response
+The system verifies the credentials in the database, generates a secure session token, and automatically redirects the user to the appropriate main dashboard depending on whether their profile is set as a Student or a Landlord.
+
+##### Execution Context
+An existing user opens the app to check for new messages or property updates after their previous session expired for security reasons.
+
+### 10. User Registration and Verification
+
+##### User Action
+A user selects the sign-up option by linking a third-party account like Google or Facebook. They select the Student role, input their institutional email containing the university domain, and provide their mobile phone number.
+
+##### System Response
+The system creates the base profile and sends an SMS message with a security code to verify the ownership of the provided university email. Once the user inputs the SMS code, the student account is fully activated. If the user selects the Landlord role instead, the system skips the university email requirement and the SMS verification entirely, taking them directly to the standard property listing flow.
+
+##### Execution Context
+A new student is creating their profile for the first time and needs to prove their active university affiliation to access the trusted housing community, whereas a new landlord enters the platform solely to offer their property without needing academic filters.
+
 # 9. Quality Scenarios
