@@ -55,7 +55,7 @@ We established 12 business questions across the 5 existing types, that we consid
 | 11 | Type 4 (Benefits from data) | Which zones are users searching for housing in the most? | This question helps identify high-demand areas. This information can be used to prioritize onboarding landlords in those zones, improve listing recommendations, and optimize supply-demand balance. It also helps the business expand strategically and focus marketing efforts in areas with the highest student demand. |
 | 12 | Type 4 (Benefits from data) | ? | This question... |
 | 13 | Type 5 (Telemetry + UX Improvement + Feature Analysis) | Which app functionality has the biggest delay in the last release? | This question helps identify performance regressions introduced in recent updates. This allows developers to prioritize fixes and optimize system performance. Ensuring reliable performance reinforces trust, which is essential in a platform designed to reduce scams and improve housing transparency. Eventually, it could even lead to partnerships with restaurants and other establishments in those areas. |
-| 14 | Type 5 (Telemetry + UX Improvement + Feature Analysis) | ? | This question... |
+| 14 | Type 5 (Telemetry + Feature Analysis) | How does implementing verified landlord profile impact user retention rate, successful rentals, and overall platform growth? | This question measures whether verified landlord profiles increase trust, improve retention, boost successful rentals, and support overall platform growth, helping determine the feature’s overall business value. |
 
 # 7. Value-Data (VD) Map
 # 8. Functional Scenarios
