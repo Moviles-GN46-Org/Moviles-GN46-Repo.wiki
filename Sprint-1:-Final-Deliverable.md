@@ -58,6 +58,10 @@ We established 12 business questions across the 5 existing types, that we consid
 | 14 | Type 5 (Telemetry + Feature Analysis) | How does implementing verified landlord profile impact user retention rate, successful rentals, and overall platform growth? | This question measures whether verified landlord profiles increase trust, improve retention, boost successful rentals, and support overall platform growth, helping determine the feature’s overall business value. |
 
 # 7. Value-Data (VD) Map
+
+![VDFinal](https://github.com/user-attachments/assets/2f5a40e4-e9c7-4736-ae8f-d14689ec2778)
+
+
 # 8. Functional Scenarios
 
 The following scenarios are described using the framework of user action, system response, and execution context.
