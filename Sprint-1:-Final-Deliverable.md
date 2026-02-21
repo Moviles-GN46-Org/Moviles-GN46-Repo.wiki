@@ -247,6 +247,30 @@ Changes in the context: The user's GPS location changes rapidly as they move thr
 
 System reaction: The app intelligently batches location updates to avoid constant map refreshing, maintains search results stability by not auto-updating the map center more than once every 30 seconds, and provides a manual "search this area" option when significant location changes are detected.
 
+### 7. Outdated Listing Detection
+
+Scenario name: Inactive Property Auto-Expiration
+
+Quality Attributes: Data Integrity, Usability
+
+App status and context: Several properties have been listed for over 60 days.
+
+Changes in the context: The landlord does not update the listing status after the property has already been rented.
+
+System reaction: The system automatically sends reminder notifications to the landlord. If no confirmation is received within a defined period, the listing is temporarily hidden to maintain marketplace accuracy and protect user trust.
+
+### 8. Incomplete Profile Abuse
+
+Scenario name: Restricted Access for Incomplete Profiles
+
+Quality Attributes: Security, Integrity
+
+App status and context: A new user registers but does not complete identity verification.
+
+Changes in the context: The user attempts to contact multiple landlords or publish listings without verified credentials.
+
+System reaction: The system restricts sensitive actions (messaging, listing publication) until verification requirements are met, reducing the risk of scams or misuse.
+
 # 10. Ethics video
 
 [Here](https://1drv.ms/v/c/a2178b40f0028b15/IQCCiXRmfp-uT6etpzjnkzXbAZwUH5BB9gvFvFFczCZNY7c?e=qKypzt) you can find a video in which, as a team, we evaluate some ethical considerations related to our work during this sprint.
