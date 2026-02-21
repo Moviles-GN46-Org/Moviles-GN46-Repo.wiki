@@ -1,19 +1,19 @@
 # 1. Problem and Solution Description
 
-### The Problem
+## The Problem
 Finding suitable housing is one of the most stressful challenges for university students. The primary pain point is the high risk of scams and fraudulent listings that target vulnerable students relocating for their studies. Beyond security concerns, students struggle with fragmented information scattered across informal social media groups, a lack of reliable reviews from previous tenants, the difficulty of finding compatible roommates, and the absence of search filters tailored specifically to student needs (such as proximity to campus, flexible leases, and strict budgets).
 
-### Proposed Solution
+## Proposed Solution
 The Housing App is a centralized mobile application designed specifically for the university community that connects students with verified housing options and compatible roommates. The platform directly tackles the fear of scams by validating landlords and properties, supported by a robust review system based on real peer experiences. It offers advanced filtering for student-specific needs and includes a roommate matching system based on lifestyle and habits. By leveraging context-aware features and a direct chat with safety alerts, the app provides a transparent, secure, and highly tailored housing search experience.
 
-### Revenue Model
+## Revenue Model
 Our business model is a multi-layered B2B2C approach, keeping the core application completely free for students to ensure mass adoption, while monetizing the supply side and third parties:
 * Verification Fee (Trust Factor): Landlords pay a one-time fee to have their property officially inspected by our team. In return, they receive a "Verified Housing" badge, allowing them to build trust and rent their properties faster.
 * Freemium & Visibility Boost: Landlords can post listings for free but can pay micro-transactions or a subscription to boost their properties to the top of the search results during peak enrollment seasons.
 * Targeted Advertisements: Monetization through relevant third-party ecosystem ads (e.g., moving companies, used furniture sales, internet providers).
 * B2B Data & Analytics: Selling aggregated, anonymized data reports regarding student housing trends, high-demand campus areas, and average budgets to real estate agencies and university administrations.
 
-### Value Proposition
+## Value Proposition
 "The only centralized platform tailored for university students where you can find verified housing and compatible roommates, ensuring a safe, scam-free, and transparent rental experience."
 
 # 2. Problem-Alternative-Solution (PAS)
@@ -59,8 +59,9 @@ We established 12 business questions across the 5 existing types, that we consid
 
 # 7. Value-Data (VD) Map
 
-![VDFinal](https://github.com/user-attachments/assets/2f5a40e4-e9c7-4736-ae8f-d14689ec2778)
+We built a Visualization-Data Map to map out how each business question can be realistically answered using accessible or designed data, specific aggregation mechanisms, and visualizations to present the obtained insights to its corresponding stakeholder.
 
+![VDFinal](https://github.com/user-attachments/assets/2f5a40e4-e9c7-4736-ae8f-d14689ec2778)
 
 # 8. Functional Scenarios
 
@@ -245,3 +246,7 @@ App status and context: A student is using the map view to search for properties
 Changes in the context: The user's GPS location changes rapidly as they move through different neighborhoods.
 
 System reaction: The app intelligently batches location updates to avoid constant map refreshing, maintains search results stability by not auto-updating the map center more than once every 30 seconds, and provides a manual "search this area" option when significant location changes are detected.
+
+# 10. Ethics video
+
+[Here](https://1drv.ms/v/c/a2178b40f0028b15/IQCCiXRmfp-uT6etpzjnkzXbAZwUH5BB9gvFvFFczCZNY7c?e=qKypzt) you can find a video in which, as a team, we evaluate some ethical considerations related to our work during this sprint.
