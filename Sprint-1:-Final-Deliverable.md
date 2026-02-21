@@ -34,11 +34,114 @@ We identified multiple problems, possible alternatives, and chosen solutions tha
 | 10 | Students sharing apartments with others | Students cannot evaluate previous roommate behavior (cleanliness, payment reliability, respect for shared spaces). | They rely on first impressions or word-of-mouth recommendations. | Enable a peer review system where roommates can rate each other after living together. |
 
 # 3. Context Canvas
+
+We built a context canvas to further understand the context in which personas will use the app, and identify quality/contextual scenarios and constraints for it.
+
+<img width="100%" height="auto" alt="Context canvas" src="https://github.com/user-attachments/assets/830ec62b-84ea-4b0a-99e5-d40e287b1326" />
+
 # 4. Personas
+
+> For more comfortable navigation, the persona profile images and descriptions are collapsed by default. Click to expand each.
+
+## Prospective personas
+
+<details>
+  <summary>Valentina - Trust and budget‑first student</summary>
+
+***
+
+Valentina is a 21‑year‑old engineering student seeking a safe, affordable room near Uniandes before the semester, preferring modern places with reliable Wi‑Fi and verifiable landlords; she worries about sending deposits, hates bait‑and‑switch photos, and wants to avoid wasting time on already‑rented units so she can focus on grades. This archetype represents users who prioritize security, authenticity, and cost predictability, valuing verification and low risk over social vibe.
+
+<img width="100%" height="auto" alt="Persona 1" src="https://github.com/user-attachments/assets/da1efb6a-6a73-45ec-8741-0e907dc36161" />
+
+</details>
+
+<details>
+  <summary>Santiago - Socially oriented, convenience‑first student</summary>
+
+***
+
+Santiago is a 21‑year‑old industrial engineering student moving to Bogotá who wants a shared apartment within walking distance of campus, fast internet for gaming/study, and roommates from the same university to maintain good vibes and an active social life; he’s annoyed by messy housemates, spammy listings, and being asked for deposits before viewing. This archetype represents users who optimize for proximity and social compatibility, prioritizing lifestyle fit and time savings.
+
+<img width="100%" height="auto" alt="Persona 2" src="https://github.com/user-attachments/assets/607753f6-7e9b-49f1-828c-fe412271e42b" />
+
+</details>
+
+## Analytic personas
+
+<details>
+  <summary>Carlos - Analytics/data stakeholder</summary>
+
+***
+
+Carlos Martinez, 45, the University Housing Coordinator (Director of Student Welfare) in Bogotá, is an analytics-driven stakeholder who relies on Excel, PowerBI, dashboards, and ERP tools on desktop/tablet. He seeks centralized, real-time data (market trends, safety heatmaps, price averages, automated risk reports, predictive alerts) to ensure off-campus student safety, improve retention, reduce dropout linked to housing stress, and justify aid budgets with evidence. He needs correlation metrics connecting housing conditions to academic outcomes but faces fragmented complaints, poor visibility into where most students live, delayed or anecdotal alerts about scams, and liability concerns when recommendations prove unsafe.
+
+<img width="100%" height="auto" alt="Carlos" src="https://github.com/user-attachments/assets/1488e257-f40b-4208-837e-95404c98df5c" />
+
+</details>
+
 # 5. Empathy Maps
+
+> For more comfortable navigation, the empathy map images and descriptions are collapsed by default. Click to expand each.
+
+<details>
+  <summary>Daniel - Student outside Bogotá looking for an apartment for the semester</summary>
+
+***
+
+Daniel is a 20-year-old graphic design student moving to Bogotá for the semester. He spends most of his search time in Facebook groups, WhatsApp threads, and general rental websites, where prices vary widely depending on the zone and how close a place claims to be to campus. Listings often feel incomplete or misleading, and the advice he gets about Bogotá’s neighborhoods is contradictory. Some people say an area is fine, others warn him off. He prioritizes safety over getting the cheapest room, compares locations by distance to the university and perceived safety, and refuses to send money without guarantees or prior verification. He feels more comfortable dealing with fellow students and wishes there were a student-focused housing platform he could trust, that verifies posts, shows reliable neighborhood information, and helps him confidently choose a safe, convenient place without risky transfers or unnecessary trips.
+
+<img width="100%" height="auto" alt="em1" src="https://github.com/user-attachments/assets/f8518099-98ba-4bb0-8b6b-d7787562c8ab" />
+
+</details>
+
+<details>
+  <summary>Andrés - The safety-concerned male student</summary>
+
+***
+
+Andrés is a 19-year-old Systems Engineering student from Medellín who has serious concerns about neighborhood safety and commuting risks. He's been offered several affordable rooms in areas that locals later warned him were dangerous, especially for someone unfamiliar with the city. His main frustration is that online listings never mention security issues, and he has no way to assess neighborhood safety without physically visiting, which isn't always possible when searching from another city. Andrés was once robbed while viewing an apartment in an unsafe area that was advertised as "well-located." He needs reliable information about crime rates, lighting, police presence, and safe transportation options to campus, particularly for late-night study sessions or early morning classes.
+
+<img width="100%" height="auto" alt="em2" src="https://github.com/user-attachments/assets/9e0d3bcf-c454-4ecc-a154-5a0380f5700c" />
+
+</details>
+
+<details>
+  <summary>Mariana - Student currently living in City U</summary>
+
+***
+
+Mariana is a 21-year-old engineering student at City U who wants to move off campus because university housing feels overpriced for what it offers, yet she’s still paying for it and feels guilty about the cost. She hopes to find an affordable room closer to campus in a safe area, but she’s anxious about the renting process and how little transparency exists online. Listings rarely reveal much about landlords, some push for fast payments from unknown owners, and her friends keep sharing negative experiences with sketchy landlords or outright scams, which only heightens her fear of ending up in a bad place. She constantly wonders how to tell if a listing is real and what a landlord is like before committing. To reduce risk, Mariana asks friends how they found their apartments, searches student groups and forums, and compares prices to her current City U bill. What she needs most is a trustworthy way to verify listings and landlords, like clear reviews, identity checks, and secure payment options, plus simple guidance on the rental process so she can choose a safe and affordable home near campus with confidence.
+
+<img width="100%" height="auto" alt="em3" src="https://github.com/user-attachments/assets/5c49254b-a1dd-4959-8269-7c29e5919a84" />
+
+</details>
+
+<details>
+  <summary>Daniella - Exchange student from Europe arriving in Bogotá for a semester at Uniandes</summary>
+
+***
+
+Daniella is a 21-year-old exchange student arriving in Bogotá for a semester who feels like an easy target in the rental market. Many listings seem to quote “foreigner prices”, contracts are long and written in legal Spanish she struggles to understand, and nearly every landlord demands a local fiador she doesn’t have. She worries about sending money to people she’s only met on WhatsApp, finds Airbnb too expensive for months-long stays, and feels Facebook marketplace options are sketchy. Unsure how far neighborhoods like Chapinero really are from campus in rush-hour traffic, she fears ending up in an unsafe area and is anxious about arriving with nowhere secure to sleep. To cope, she translates everything with Google Translate, posts in “Expats in Bogotá” groups begging for verified options, relies on the university’s international office (though their options are limited), and insists on video calls with landlords to evaluate trust. She hopes potential roommates speak some English or are patient with her Spanish, and despite her frustration with cultural and linguistic barriers, she remains excited for the exchange experience, if only she could find transparent pricing, verified listings without fiador requirements, clear contract explanations, and trustworthy guidance on commute times and neighborhood safety.
+
+<img width="100%" height="auto" alt="em4" src="https://github.com/user-attachments/assets/c43d79df-4ee4-4c18-9d6d-4d7360881646" />
+
+</details>
+
+<details>
+  <summary>Nicolás - Student with previous negative experiences</summary>
+
+***
+
+Nicolás is a 22-year-old university student in Bogotá who is exhausted by a tedious, unreliable search for housing and the long commutes that drain his time and energy. He checks listings several times a day, messages landlords immediately, visits places between classes, and even studies on TransMilenio to keep up, but most “decent” options are either overpriced or overcrowded, many buildings look poorly maintained, and phone numbers posted on corkboards rarely get answered. Past negative experiences make him anxious about sharing an apartment and defensive when strict rules are discussed. He rejects rooms with curfews and is frustrated by places that forbid guests, overnight visitors, or even food deliveries. He’s also overwhelmed by inconsistent pricing (landlords charging different rates to different people), “female only” listings that shrink his options, and properties with mold or pest issue, often even with the landlord living in the same unit. To stay safe, he brings a friend to evening viewings and avoids nighttime social plans because he lives far away. Nicolás needs transparent, verifiable information about building conditions, fair pricing and policies, and trustworthy ways to assess safety and livability before committing, so he can move closer to campus and improve his academic performance.
+
+<img width="100%" height="auto" alt="em5" src="https://github.com/user-attachments/assets/f7481207-954b-4307-9675-a67b6e87da69" />
+
+</details>
+
 # 6. Business Questions
 
-We established 12 business questions across the 5 existing types, that we consider could provide high value when answered. These help us define the analytical objectives of the solution.
+We established 14 business questions across the 5 existing types, that we consider could provide high value when answered. These help us define the analytical objectives of the solution.
 
 | # | Type | Business Question | Description / Purpose |
 |---|---|---|---|
@@ -61,216 +164,53 @@ We established 12 business questions across the 5 existing types, that we consid
 
 We built a Visualization-Data Map to map out how each business question can be realistically answered using accessible or designed data, specific aggregation mechanisms, and visualizations to present the obtained insights to its corresponding stakeholder.
 
-![VDFinal](https://github.com/user-attachments/assets/2f5a40e4-e9c7-4736-ae8f-d14689ec2778)
+<img width="80%" height="auto" alt="VD Map" src="https://github.com/user-attachments/assets/9c1f5b43-b17b-428e-8c95-dfd97ed6ff23" />
 
 # 8. Functional Scenarios
 
 The following scenarios are described using the framework of user action, system response, and execution context.
 
-### 1. Filtering Properties
-
-##### User Action
-A student applies search filters setting a maximum budget and selecting the pet-friendly option.
-
-##### System Response
-The application queries the database and dynamically updates the map and list views to display only the verified properties that match these exact criteria.
-
-##### Execution Context
-A student is on the main search screen trying to find affordable housing options that accommodate their dog before the semester starts.
-
-### 2. Landlord Identity Verification
-
-##### User Action
-A landlord uploads a picture of their national ID and a recent utility bill through the registration form.
-
-##### System Response
-The system securely stores the documents, changes the profile status to pending verification, and alerts the administration team to manually review the submitted files.
-
-##### Execution Context
-A new landlord is creating an account and wants to list an apartment, but must pass the security check first to obtain the verified badge.
-
-### 3. Roommate Matching
-
-##### User Action
-A student swipes right on another user's profile in the roommate finder section to indicate interest in sharing an apartment.
-
-##### System Response
-The system records the action, and if the other user has also swiped right, the system triggers a match notification for both users and automatically opens a new direct chat channel between them.
-
-##### Execution Context
-A student already has an apartment in mind but needs to find a compatible peer to split the monthly rent.
-
-### 4. Submitting a Property Review
-
-##### User Action
-A former tenant fills out a feedback form, selecting a 4-star rating and writing a short review about their experience living in a specific apartment.
-
-##### System Response
-The system validates the tenant's previous lease history, publishes the review on the property's public listing, and recalculates the landlord's overall rating average.
-
-##### Execution Context
-A student is moving out at the end of the academic year and wants to help future students by sharing their positive experience with the landlord.
-
-### 5. Reporting a Suspicious Listing
-
-##### User Action
-A student taps the report flag icon on a listing and selects asks for money outside the app as the reason.
-
-##### System Response
-The system immediately hides the property from public search results, flags the landlord's account, and sends a high-priority ticket to the moderation team for investigation.
-
-##### Execution Context
-A student is interacting with a landlord who is pressuring them to transfer a deposit via an unverified third-party link.
-
-### 6. Sending a Direct Message
-
-##### User Action
-A student types a message asking about the internet speed and taps the send button in the property detail view.
-
-##### System Response
-The system delivers the message to the landlord's inbox, runs a quick background sentiment analysis to ensure no threatening language is used, and sends a push notification to the landlord.
-
-##### Execution Context
-A student is highly interested in a listing but needs to confirm a specific detail for their remote classes before requesting a visit.
-
-### 7. Boosting a Listing
-
-##### User Action
-A landlord selects the promote listing option and completes the payment process via the integrated payment gateway.
-
-##### System Response
-The system processes the transaction, applies a promoted tag to the listing, and alters the search algorithm to pin this property at the top of relevant student searches for seven days.
-
-##### Execution Context
-A verified landlord has a vacant room and wants to maximize visibility to secure a tenant quickly during the peak enrollment month.
-
-### 8. Scheduling a Property Visit
-
-##### User Action
-A student selects an available date and time from the landlord's integrated calendar to see the apartment in person.
-
-##### System Response
-The system temporarily blocks that time slot, generates a calendar invite for both the student and the landlord, and sends a confirmation email with the meeting details.
-
-##### Execution Context
-A student has narrowed down their options and wants to inspect the physical condition of the apartment before signing any lease agreement.
-
-### 9. User Login
-
-##### User Action
-A user opens the application, selects the login option, and authenticates using their preferred method, such as a third-party provider like Google or Facebook, or a standard email and password.
-
-##### System Response
-The system verifies the credentials in the database, generates a secure session token, and automatically redirects the user to the appropriate main dashboard depending on whether their profile is set as a Student or a Landlord.
-
-##### Execution Context
-An existing user opens the app to check for new messages or property updates after their previous session expired for security reasons.
-
-### 10. User Registration and Verification
-
-##### User Action
-A user selects the sign-up option by linking a third-party account like Google or Facebook. They select the Student role and input their institutional email containing the university domain (@uniandes.edu.co).
-
-##### System Response
-The system creates the base profile and sends an email with a security verification code directly to the provided university inbox. Once the user inputs the code from their email, the student account is fully activated. If the user selects the Landlord role instead, the system skips the university email requirement and the verification code entirely, taking them directly to the standard property listing flow.
-
-##### Execution Context
-A new student is creating their profile for the first time and needs to prove their active university affiliation to access the trusted housing community, whereas a new landlord enters the platform solely to offer their property without needing academic filters.
+| #  | Feature                            | User Action                                                                                                                                                                                                       | System Response                                                                                                                                                                                                                                                                                                                                                                                                              | Execution Context                                                                                                                                                                                                                                                      |
+| -- | ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1  | Filtering Properties               | A student applies search filters setting a maximum budget and selecting the pet-friendly option.                                                                                                                  | The application queries the database and dynamically updates the map and list views to display only the verified properties that match these exact criteria.                                                                                                                                                                                                                                                                 | A student is on the main search screen trying to find affordable housing options that accommodate their dog before the semester starts.                                                                                                                                |
+| 2  | Landlord Identity Verification     | A landlord uploads a picture of their national ID and a recent utility bill through the registration form.                                                                                                        | The system securely stores the documents, changes the profile status to pending verification, and alerts the administration team to manually review the submitted files.                                                                                                                                                                                                                                                     | A new landlord is creating an account and wants to list an apartment, but must pass the security check first to obtain the verified badge.                                                                                                                             |
+| 3  | Roommate Matching                  | A student swipes right on another user's profile in the roommate finder section to indicate interest in sharing an apartment.                                                                                     | The system records the action, and if the other user has also swiped right, the system triggers a match notification for both users and automatically opens a new direct chat channel between them.                                                                                                                                                                                                                          | A student already has an apartment in mind but needs to find a compatible peer to split the monthly rent.                                                                                                                                                              |
+| 4  | Submitting a Property Review       | A former tenant fills out a feedback form, selecting a 4-star rating and writing a short review about their experience living in a specific apartment.                                                            | The system validates the tenant's previous lease history, publishes the review on the property's public listing, and recalculates the landlord's overall rating average.                                                                                                                                                                                                                                                     | A student is moving out at the end of the academic year and wants to help future students by sharing their positive experience with the landlord.                                                                                                                      |
+| 5  | Reporting a Suspicious Listing     | A student taps the report flag icon on a listing and selects asks for money outside the app as the reason.                                                                                                        | The system immediately hides the property from public search results, flags the landlord's account, and sends a high-priority ticket to the moderation team for investigation.                                                                                                                                                                                                                                               | A student is interacting with a landlord who is pressuring them to transfer a deposit via an unverified third-party link.                                                                                                                                              |
+| 6  | Sending a Direct Message           | A student types a message asking about the internet speed and taps the send button in the property detail view.                                                                                                   | The system delivers the message to the landlord's inbox, runs a quick background sentiment analysis to ensure no threatening language is used, and sends a push notification to the landlord.                                                                                                                                                                                                                                | A student is highly interested in a listing but needs to confirm a specific detail for their remote classes before requesting a visit.                                                                                                                                 |
+| 7  | Boosting a Listing                 | A landlord selects the promote listing option and completes the payment process via the integrated payment gateway.                                                                                               | The system processes the transaction, applies a promoted tag to the listing, and alters the search algorithm to pin this property at the top of relevant student searches for seven days.                                                                                                                                                                                                                                    | A verified landlord has a vacant room and wants to maximize visibility to secure a tenant quickly during the peak enrollment month.                                                                                                                                    |
+| 8  | Scheduling a Property Visit        | A student selects an available date and time from the landlord's integrated calendar to see the apartment in person.                                                                                              | The system temporarily blocks that time slot, generates a calendar invite for both the student and the landlord, and sends a confirmation email with the meeting details.                                                                                                                                                                                                                                                    | A student has narrowed down their options and wants to inspect the physical condition of the apartment before signing any lease agreement.                                                                                                                             |
+| 9  | User Login                         | A user opens the application, selects the login option, and authenticates using their preferred method, such as a third-party provider like Google or Facebook, or a standard email and password.                 | The system verifies the credentials in the database, generates a secure session token, and automatically redirects the user to the appropriate main dashboard depending on whether their profile is set as a Student or a Landlord.                                                                                                                                                                                          | An existing user opens the app to check for new messages or property updates after their previous session expired for security reasons.                                                                                                                                |
+| 10 | User Registration and Verification | A user selects the sign-up option by linking a third-party account like Google or Facebook. They select the Student role and input their institutional email containing the university domain (@uniandes.edu.co). | The system creates the base profile and sends an email with a security verification code directly to the provided university inbox. Once the user inputs the code from their email, the student account is fully activated. If the user selects the Landlord role instead, the system skips the university email requirement and the verification code entirely, taking them directly to the standard property listing flow. | A new student is creating their profile for the first time and needs to prove their active university affiliation to access the trusted housing community, whereas a new landlord enters the platform solely to offer their property without needing academic filters. |
 
 # 9. Quality Scenarios
 
-### 1. Offline Apartment Access
-Scenario name: Offline Apartment Access
+| # | Scenario name                                  | Quality Attributes            | App status and context                                                                                                                | Changes in the context                                                                                                                                                | System reaction                                                                                                                                                                                                                                                                          |
+| - | ---------------------------------------------- | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1 | Offline Apartment Access                       | Reliability, Usability        | A student is arriving at a scheduled apartment visit and checking the app for the exact unit number.                                  | The student enters the basement of the building and completely loses cellular and internet connectivity.                                                              | The app does not crash. It automatically loads the locally cached version of the scheduled visit, displaying the landlord's name, apartment number, and phone number so the student can complete the visit.                                                                              |
+| 2 | University Server Outage During Registration   | Fault Tolerance, Availability | A new student attempts to register for the first time using their institutional email.                                                | The university's email servers are temporarily down, making it impossible to receive the verification code.                                                           | The system allows the user to create the account in a pending state. The student can browse the map and view properties, but the app restricts direct communication with landlords and roommate matching until the server is back online and the email is officially verified.           |
+| 3 | Scam attempt during peak rental season         | security                      | Beginning of a new academic semester, high traffic due to many new students searching for housing.                                    | Malicious user creates multiple fake accounts with fake information, the attacker upload properties near campus at low prices, attempting to coller deposits quickly. | The system would detect unusal behavior, automatically temporarily block the suspicious accounts, until a manual review is completed                                                                                                                                                     |
+| 4 | Visually disable student searching for housing | Accessibility                 | The app is fully functional and available, a visually disable student want to use the app on their phone with a screen reader enable. | The student is browsing listings, attempting to compare some apartmentes and contact landlords using voice navigation.                                                | The sistem detect the screen reader an activate an alternative text descriptions for images, also the sistem enable a voice navigation mode that need to be compatible with all the characteristics.                                                                                     |
+| 5 | Fake Review Flood Protection                   | Security, Integrity           | A landlord's property listing has legitimate reviews when a competitor attempts to damage their reputation.                           | Multiple fake accounts simultaneously submit negative reviews for the same property within a 10-minute window.                                                        | The system detects the suspicious review pattern, temporarily holds all new reviews for that property, flags the accounts for verification, and maintains the property's previous rating while the moderation team investigates within 24 hours.                                         |
+| 6 | Dynamic Location Adaptation                    | Performance, Usability        | A student is using the map view to search for properties while riding public transportation across the city.                          | The user's GPS location changes rapidly as they move through different neighborhoods.                                                                                 | The app intelligently batches location updates to avoid constant map refreshing, maintains search results stability by not auto-updating the map center more than once every 30 seconds, and provides a manual "search this area" option when significant location changes are detected. |
+| 7 | Inactive Property Auto-Expiration              | Data Integrity, Usability     | Several properties have been listed for over 60 days.                                                                                 | The landlord does not update the listing status after the property has already been rented.                                                                           | The system automatically sends reminder notifications to the landlord. If no confirmation is received within a defined period, the listing is temporarily hidden to maintain marketplace accuracy and protect user trust.                                                                |
+| 8 | Restricted Access for Incomplete Profiles      | Security, Integrity           | A new user registers but does not complete identity verification.                                                                     | The user attempts to contact multiple landlords or publish listings without verified credentials.                                                                     | The system restricts sensitive actions (messaging, listing publication) until verification requirements are met, reducing the risk of scams or misuse.                                                                                                                                   |
+| 9 | Peak Load Performance Handling      | Performance, Scalability           | It is the week before the academic semester begins, and thousands of students are actively searching for housing simultaneously.                                                                     | A sudden spike in concurrent users causes a dramatic increase in search queries, map loads, and messaging requests within a short time window.                                                                     | The system automatically scales backend resources using cloud-based auto-scaling. Search responses remain under 2 seconds, the map loads progressively, and non-critical background tasks (such as analytics logging) are temporarily deprioritized to maintain smooth user experience.                                                                                                                                   |
+| 10 | Automated Disaster Recovery      | Reliability, Availability           | The platform is operating normally with active listings, user profiles, and ongoing conversations.                                                                     | A critical database server fails unexpectedly due to a hardware malfunction                                                                     | The system automatically switches to a replicated backup database located in a separate availability zone. No user data is lost beyond the last 5 minutes (due to near real-time replication), and full service is restored within minutes without requiring user intervention.                                                                                                                                   |
 
-Quality Attributes: Reliability, Usability
+# 10. Ethics Video
 
-App status and context: A student is arriving at a scheduled apartment visit and checking the app for the exact unit number.
+[Here](https://1drv.ms/v/c/a2178b40f0028b15/IQCCiXRmfp-uT6etpzjnkzXbAZwUH5BB9gvFvFFczCZNY7c?e=qKypzt) you can find a video in which, as a team, we discuss some ethical considerations related to our work during this sprint.
 
-Changes in the context: The student enters the basement of the building and completely loses cellular and internet connectivity.
+# 11. UI Feedback
 
-System reaction: The app does not crash. It automatically loads the locally cached version of the scheduled visit, displaying the landlord's name, apartment number, and phone number so the student can complete the visit.
+During this week's C3 session, we conducted an activity where our peers provided feedback regarding our initial interface design, in terms of both UI and UX. As requested, below are the activity results.
 
-### 2. University Server Outage During Registration
-Scenario name: University Server Outage During Registration
+<img width="100%" height="auto" alt="UI" src="https://github.com/user-attachments/assets/e7878ff5-b6b5-47a6-8cf1-29e59536b031" />
 
-Quality Attributes: Fault Tolerance, Availability
+We gathered the following feedback:
+- Due to being generated with AI, the visual identity of the UI is too generic. It would probably become more appealing if at least the color palette was changed.
+- The user experience could be improved greatly by adding more filters in the main browsing view.
+- There's some important information missing from listings, such as estimated price of utilities, socioeconomic stratum of the property, etc.
 
-App status and context: A new student attempts to register for the first time using their institutional email.
-
-Changes in the context: The university's email servers are temporarily down, making it impossible to receive the verification code.
-
-System reaction: The system allows the user to create the account in a pending state. The student can browse the map and view properties, but the app restricts direct communication with landlords and roommate matching until the server is back online and the email is officially verified.
-
-### 3. Scam attempt during peak rental season
-Scenario name: Scam attempt during peak rental season
-
-Quality Attributes: security 
-
-App status and context: Beginning of a new academic semester, high traffic due to many new students searching for housing.
-
-Changes in the context: Malicious user creates multiple fake accounts with fake information, the attacker upload properties near campus at low prices, attempting to coller deposits quickly.
-
-System reaction: The system would detect unusal behavior, automatically temporarily block the suspicious accounts, until a manual review is completed
-
-### 4. Visually disable student searching for housing
-Scenario name: Visually disable student searching for housing
-
-Quality Attributes: Accessibility
-
-App status and context: The app is fully functional and available, a visually disable student want to use the app on their phone with a screen reader enable.
-
-Changes in the context: The student is browsing listings, attempting to compare some apartmentes and contact landlords using voice navigation.
-
-System reaction: The sistem detect the screen reader an activate an alternative text descriptions for images, also the sistem enable a voice navigation mode that need to be compatible with all the characteristics. 
-
-### 5. Malicious Review Attack
-
-Scenario name: Fake Review Flood Protection
-
-Quality Attributes: Security, Integrity
-
-App status and context: A landlord's property listing has legitimate reviews when a competitor attempts to damage their reputation.
-
-Changes in the context: Multiple fake accounts simultaneously submit negative reviews for the same property within a 10-minute window.
-
-System reaction: The system detects the suspicious review pattern, temporarily holds all new reviews for that property, flags the accounts for verification, and maintains the property's previous rating while the moderation team investigates within 24 hours.
-
-### 6. Rapid Location Changes During Search
-
-Scenario name: Dynamic Location Adaptation
-
-Quality Attributes: Performance, Usability
-
-App status and context: A student is using the map view to search for properties while riding public transportation across the city.
-
-Changes in the context: The user's GPS location changes rapidly as they move through different neighborhoods.
-
-System reaction: The app intelligently batches location updates to avoid constant map refreshing, maintains search results stability by not auto-updating the map center more than once every 30 seconds, and provides a manual "search this area" option when significant location changes are detected.
-
-### 7. Outdated Listing Detection
-
-Scenario name: Inactive Property Auto-Expiration
-
-Quality Attributes: Data Integrity, Usability
-
-App status and context: Several properties have been listed for over 60 days.
-
-Changes in the context: The landlord does not update the listing status after the property has already been rented.
-
-System reaction: The system automatically sends reminder notifications to the landlord. If no confirmation is received within a defined period, the listing is temporarily hidden to maintain marketplace accuracy and protect user trust.
-
-### 8. Incomplete Profile Abuse
-
-Scenario name: Restricted Access for Incomplete Profiles
-
-Quality Attributes: Security, Integrity
-
-App status and context: A new user registers but does not complete identity verification.
-
-Changes in the context: The user attempts to contact multiple landlords or publish listings without verified credentials.
-
-System reaction: The system restricts sensitive actions (messaging, listing publication) until verification requirements are met, reducing the risk of scams or misuse.
-
-# 10. Ethics video
-
-[Here](https://1drv.ms/v/c/a2178b40f0028b15/IQCCiXRmfp-uT6etpzjnkzXbAZwUH5BB9gvFvFFczCZNY7c?e=qKypzt) you can find a video in which, as a team, we evaluate some ethical considerations related to our work during this sprint.
+These insights will allow us to iterate and consolidate the final interface design to begin its implementation in the upcoming sprint 2.
