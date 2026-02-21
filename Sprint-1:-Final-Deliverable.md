@@ -160,7 +160,7 @@ We established 14 business questions across the 5 existing types, that we consid
 | 13 | Type 5 (Telemetry + UX Improvement + Feature Analysis) | Which app functionality has the biggest delay in the last release? | This question helps identify performance regressions introduced in recent updates. This allows developers to prioritize fixes and optimize system performance. Ensuring reliable performance reinforces trust, which is essential in a platform designed to reduce scams and improve housing transparency. Eventually, it could even lead to partnerships with restaurants and other establishments in those areas. |
 | 14 | Type 5 (Telemetry + Feature Analysis) | How does implementing verified landlord profile impact user retention rate, successful rentals, and overall platform growth? | This question measures whether verified landlord profiles increase trust, improve retention, boost successful rentals, and support overall platform growth, helping determine the feature’s overall business value. |
 
-# 7. Value-Data (VD) Map
+# 7. Visualization-Data (VD) Map
 
 We built a Visualization-Data Map to map out how each business question can be realistically answered using accessible or designed data, specific aggregation mechanisms, and visualizations to present the obtained insights to its corresponding stakeholder.
 
