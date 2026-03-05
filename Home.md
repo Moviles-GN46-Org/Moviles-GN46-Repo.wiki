@@ -8,3 +8,4 @@
 # Sprint 2
 
 - [MS6](https://github.com/Almanza33/Moviles-GN46/wiki/MS6:-Optional-deliverable): Optional deliverable - Value proposition and UI/UX design
+- [MS7](https://github.com/Almanza33/Moviles-GN46/wiki/MS7:-Mandatory-deliverable): Value proposition complemented and UI/UX mockups
