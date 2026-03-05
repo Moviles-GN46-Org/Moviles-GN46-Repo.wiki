@@ -1,5 +1,4 @@
 # Complemented Value Proposition
-# Complemented Value Proposition
 
 Our main value proposition is to offer students a centralized, safe, and efficient platform to find housing near campus and connect with compatible roommates.
 
