@@ -137,7 +137,7 @@ View where users can modify some settings mainly regarding their information and
 
 </details>
 
-## Video
+## Prototype showcase video
 
 Below, you can also find a video showcasing all of the previously mentioned views interactively, to provide an idea of how navigation, animations, and interactions will be within the final app.
 
