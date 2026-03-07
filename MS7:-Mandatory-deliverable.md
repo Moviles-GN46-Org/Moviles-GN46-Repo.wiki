@@ -17,6 +17,8 @@ Our main value proposition is to offer students a centralized, safe, and efficie
 
 # 2. UI/UX Prototype Mockups
 
+## Mockups
+
 On this first stage we focused mainly on the flow related to students who are looking for housing. Expand each of the following components to see pictures of their respective Figma mockups.
 
 <details>
@@ -135,8 +137,9 @@ View where users can modify some settings mainly regarding their information and
 
 </details>
 
-Below, you can also find a video showcasing all of the views interactively, to provide an idea of how animations, interactions and navigations will be within the final app.
+## Video
 
+Below, you can also find a video showcasing all of the previously mentioned views interactively, to provide an idea of how navigation, animations, and interactions will be within the final app.
 
 https://github.com/user-attachments/assets/631e69bc-4ce5-4672-8afb-e43c4fbd64f6
 
