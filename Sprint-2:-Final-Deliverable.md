@@ -2,35 +2,32 @@
 
 Within the scope of this sprint we implemented the following business questions:
 
-[List here the specific business or analytics questions your app solves for the users this sprint]
+* What is the completion rate of the student registration flow?
+* Which areas or neighborhoods are the most frequently searched by students looking for housing?
 
 # Analytics Pipeline
 
 Below you can find a diagram detailing the design of our analytics stack/pipeline:
 
-[Insert diagram image here]
+Our pipeline starts with the client applications (Flutter and Kotlin) emitting custom events using Firebase Analytics. These events are batched and sent to the Firebase console. From there, the raw data is exported daily to Google BigQuery for data warehousing and complex SQL querying. Finally, we connect BigQuery to Looker Studio to create dynamic dashboards that answer our type 2 business questions.
 
 # Architectural Design
 
 The following diagram shows the architecture design, architecture, and design patterns and tactics we have decided to use in order to implement the identified functional requirements and quality attributes for our app:
 
-[Insert architecture diagram image here]
+For both the Flutter and Kotlin subteams, we selected the Model-View-ViewModel (MVVM) architectural pattern. This decision was made to ensure a strict separation of concerns, keeping the business rules and remote API calls completely isolated from the user interface code. 
 
-For the CasAndes application, we selected the Model-View-ViewModel (MVVM) architectural pattern combined with the Observer design pattern. This decision allows us to decouple the user interface from the business logic and the external backend services, ensuring a scalable and testable codebase.
+In the Flutter application, we implemented MVVM using the Provider package for state management, allowing the Views to reactively rebuild when the ViewModel notifies changes in the state. In the Kotlin native application, we utilized Android Architecture Components, specifically Jetpack ViewModels and StateFlow, to achieve the exact same reactive and lifecycle-aware behavior.
 
-Views: Built with Flutter widgets, they are exclusively responsible for rendering the UI and capturing user input. Examples include the LoginView and SignUpView.
-
-ViewModels: These act as the bridge between the UI and the data layer. For instance, the AuthViewModel handles specific business rules, such as restricting registration exclusively to @uniandes.edu.co email domains. It also manages the state of the application using the ChangeNotifier class, applying the Observer pattern to notify the Views of any changes (like loading states or error messages) without tightly coupling the components.
-
-Model and External Services: We rely on external services to handle complex infrastructure securely. We integrated Firebase Authentication as our Backend-as-a-Service to manage user identities.
+We chose this pattern because it highly increases our code testability. It allows both subteams to unit test the business rules (such as the uniandes.edu.co email domain validation) without needing a UI emulator. Furthermore, it establishes a common technical language and project structure between both subteams, despite working with different mobile frameworks.
 
 # Implemented Features
 
 During this sprint, we implemented (in each of the two platforms we're developing on) the features below:
 
 1. Uses at least one sensor: Sign up flow, where the user can use the phone's camera to take a profile picture
-2. Answers a type 2 question: [Brief description of the analytics implementation]
-3. Context aware: [Brief description of the GPS/Location feature your team is building]
-4. Smart feature: [Brief description of the ML/AI feature]
-5. User authentication: Log in and Sign up flows implemented using Firebase Authentication, including domain-specific validation to ensure only university students can register.
-6. Uses external services: Integration with Firebase Authentication for secure user credential management and session handling.
+2. Answers a type 2 question: Dashboard view displaying the average rental prices in the university's surrounding areas
+3. Context aware: Map view that uses the device GPS location to query and display nearby available housing
+4. Smart feature: Personalized housing recommendations based on the user's saved preferences
+5. User authentication: Log in flow and Sign up flow restricting access to university domains
+6. Uses external services: Integration with Firebase Authentication for identity management and remote database services
