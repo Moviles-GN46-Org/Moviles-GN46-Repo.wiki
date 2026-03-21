@@ -9,7 +9,7 @@ Within the scope of this sprint we mainly implemented features that answer the f
 
 ## Type 1: At which specific screen or process does the application experience the highest crash rate?
 
-- Implemented by: 
+- Implemented by: David Almanza
 - This telemetry question helps the development team identify and isolate stability issues within the app. For instance, if crashes frequently occur during the image upload process for property verification, the team can prioritize debugging this module to prevent landlord drop-off and ensure a smooth registration flow.
 
 ## Type 2: What is the average housing price paid by users per zone?
@@ -19,12 +19,12 @@ Within the scope of this sprint we mainly implemented features that answer the f
 
 ## Type 3: Which is the least used feature by users?
 
-- Implemented by: 
+- Implemented by: Bryan Orjuela
 - This question helps identify features that may not be providing value or may be difficult to use. This allows product teams to decide whether to improve, redesign, promote, or remove underused features. In a housing platform, ensuring that critical features such as property verification or roommate matching are actually used is essential to delivering the app’s core value proposition.
 
 ## Type 4: Which zones are users searching for housing in the most?
 
-- Implemented by: 
+- Implemented by: Paul Paffen
 - This question helps identify high-demand areas. This information can be used to prioritize onboarding landlords in those zones, improve listing recommendations, and optimize supply-demand balance. It also helps the business expand strategically and focus marketing efforts in areas with the highest student demand.
 
 # 2. Analytics Pipeline
@@ -185,4 +185,4 @@ We worked in the repositories [within this organization](https://github.com/Movi
 
 # 5. Ethics Video
 
-Our ethics reflection video regarding our work during this sprint can be found [here](link).
+[Here](https://youtu.be/BLyTxZGhDhQ) you can find a video in which, as a team, we discuss some ethical considerations related to our work during this second sprint.
