@@ -1,10 +1,31 @@
 # 1. Business Questions
 
-Within the scope of this sprint we mainly implemented features that answer the following business questions:
+Within the scope of this sprint we mainly implemented features that answer the following 5 business questions:
+
+## Type 1: How much time does a session take on average?
+
+- Implemented by: María Alméciga
+- This question helps measure overall user engagement with the application. A longer average session duration may indicate that users are actively exploring listings, using filters, and interacting with features such as roommate matching. Conversely, very short sessions may indicate usability issues, lack of relevant listings, or poor user experience.
+
+## Type 1: At which specific screen or process does the application experience the highest crash rate?
+
+- Implemented by: 
+- This telemetry question helps the development team identify and isolate stability issues within the app. For instance, if crashes frequently occur during the image upload process for property verification, the team can prioritize debugging this module to prevent landlord drop-off and ensure a smooth registration flow.
 
 ## Type 2: What is the average housing price paid by users per zone?
 
-This question helps understand housing affordability patterns across different areas. This information can help users make informed decisions and help the platform provide realistic recommendations based on budget, which is why it is displayed in-app within the map view.
+- Implemented by: Juan David Camargo
+- This question helps understand housing affordability patterns across different areas. This information can help users make informed decisions and help the platform provide realistic recommendations based on budget, which is why it is displayed in-app within the map view.
+
+## Type 3: Which is the least used feature by users?
+
+- Implemented by: 
+- This question helps identify features that may not be providing value or may be difficult to use. This allows product teams to decide whether to improve, redesign, promote, or remove underused features. In a housing platform, ensuring that critical features such as property verification or roommate matching are actually used is essential to delivering the app’s core value proposition.
+
+## Type 4: Which zones are users searching for housing in the most?
+
+- Implemented by: 
+- This question helps identify high-demand areas. This information can be used to prioritize onboarding landlords in those zones, improve listing recommendations, and optimize supply-demand balance. It also helps the business expand strategically and focus marketing efforts in areas with the highest student demand.
 
 # 2. Analytics Pipeline
 
@@ -157,3 +178,11 @@ During this sprint, we implemented (in each of the two platforms we're developin
 4. **Smart feature:** In-app alert for when a property that matches the user's preferences is created
 5. **User authentication:** Log in and Sign up flows through the implemented backend
 6. **Uses external services:** Integration with external mailing service (Nodemailer) for email verification during the sign up process
+
+Moreover, we implemented some other supporting features such as basic listing browsing, alert system, map view, detail listing browsing, user settings and preferences, among others. While these were not specifically required, they were implemented in order to support the previously mentioned mandatory ones and overall the core usage of the application.
+
+We worked in the repositories [within this organization](https://github.com/Moviles-GN46-Org), where you can review our activity contributing to each repository.
+
+# 5. Ethics Video
+
+Our ethics reflection video regarding our work during this sprint can be found [here](link).
