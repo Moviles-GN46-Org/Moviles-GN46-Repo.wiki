@@ -177,7 +177,7 @@ During this sprint, we implemented (in each of the two platforms we're developin
 3. **Context aware:** In-app alert of the nearest property
 4. **Smart feature:** In-app alert for when a property that matches the user's preferences is created
 5. **User authentication:** Log in and Sign up flows through the implemented backend
-6. **Uses external services:** Integration with external mailing service (Nodemailer) for email verification during the sign up process
+6. **Uses external services:** Integration with external mailing service for email verification during the sign up process
 
 Moreover, we implemented some other supporting features such as basic listing browsing, alert system, map view, detail listing browsing, user settings and preferences, among others. While these were not specifically required, they were implemented in order to support the previously mentioned mandatory ones and overall the core usage of the application.
 
