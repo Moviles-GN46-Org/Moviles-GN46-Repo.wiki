@@ -1,15 +1,74 @@
 # 1. Business Questions
 
-Within the scope of this sprint we implemented the following business questions:
+Within the scope of this sprint we mainly implemented features that answer the following business questions:
 
-* What is the completion rate of the student registration flow?
-* Which areas or neighborhoods are the most frequently searched by students looking for housing?
+## Type 2: What is the average housing price paid by users per zone?
+
+This question helps understand housing affordability patterns across different areas. This information can help users make informed decisions and help the platform provide realistic recommendations based on budget, which is why it is displayed in-app within the map view.
 
 # 2. Analytics Pipeline
 
 Below you can find a diagram detailing the design of our analytics stack/pipeline:
 
-Our pipeline starts with the client applications (Flutter and Kotlin) emitting custom events using Firebase Analytics. These events are batched and sent to the Firebase console. From there, the raw data is exported daily to Google BigQuery for data warehousing and complex SQL querying. Finally, we connect BigQuery to Looker Studio to create dynamic dashboards that answer our type 2 business questions.
+<img width="60%" height="auto" alt="pipeline" src="https://github.com/user-attachments/assets/e925c310-5fe8-4c6d-bd03-f1c19405e3ce" />
+
+Our analytics pipeline is designed to be lightweight and self-contained. Below, you can find an explanation for each of its main components.
+
+> Click each component below to expand or collapse its details.
+
+<details>
+  <summary>Data sources</summary>
+
+***
+
+All analytics data originates from the mobile clients. Events capture user interactions such as searches, feature usage, screen navigation, and session boundaries, as well as app lifecycle events like crashes.
+
+</details>
+
+<details>
+  <summary>Collection</summary>
+
+***
+
+Data enters the pipeline through two complementary mechanisms. The first is **client-side**: the mobile app sends events explicitly via POST /api/analytics/events/batch, which batches multiple events in a single request to reduce network overhead. The second is **server-side**: the backend uses an Observer pattern so that business logic actions automatically trigger analytics writes without coupling the analytics concern to individual service methods. This separation keeps business logic clean and ensures that server-originated events are captured even if the client never fires an explicit event.
+
+</details>
+
+<details>
+  <summary>Ingestion</summary>
+
+***
+
+Both collection paths converge at the Express API layer (analyticsController.js → analyticsService.js), which validates incoming events and delegates persistence. This single entry point simplifies authentication (all requests pass through the existing JWT middleware) and keeps the ingestion logic centralized.
+
+</details>
+
+<details>
+  <summary>Processing</summary>
+
+***
+
+The analyticsService.js parses the event payload and uses analyticsRepository.js (wrapping Prisma) to write records to the database. Because the AnalyticsEvent table stores a flexible JSON payload column, no schema migrations are needed to support new event types, which is a deliberate design choice that keeps the pipeline extensible without infrastructure changes.
+
+</details>
+
+<details>
+  <summary>Analytical storage</summary>
+
+***
+
+All events land in the AnalyticsEvent table in Supabase PostgreSQL. The flexible payload structure means each event type can carry its own context (e.g., payload.filters.sizeRange for search events, payload.screen for crash events) while sharing the same table. This covers all 12 business questions defined in the VD map, from session duration and crash rates to neighborhood search volume and seasonal patterns.
+
+</details>
+
+<details>
+  <summary>Analysis and visualization</summary>
+
+***
+
+The final layer is exposed through GET /api/analytics/dashboard, an admin-only endpoint that runs SQL aggregations directly against the AnalyticsEvent table using Prisma. The SQL query strategy varies per question, some group by payload fields, others join with user interaction tables like Chat or RoommateProfile for cross-table metrics such as chat-user conversion rates.
+
+</details>
 
 # 3. Architectural Design
 
@@ -90,11 +149,11 @@ The **WebServiceBroker** is the single point through which all outbound HTTP cal
 
 # 4. Implemented Features
 
-During this sprint, we implemented (in each of the two platforms we're developing on) the features below:
+During this sprint, we implemented (in each of the two platforms we're developing on) the following required features:
 
-1. Uses at least one sensor: Sign up flow, where the user can use the phone's camera to take a profile picture
-2. Answers a type 2 question: Dashboard view displaying the average rental prices in the university's surrounding areas
-3. Context aware: Map view that uses the device GPS location to query and display nearby available housing
-4. Smart feature: Personalized housing recommendations based on the user's saved preferences
-5. User authentication: Log in flow and Sign up flow restricting access to university domains
-6. Uses external services: Integration with Firebase Authentication for identity management and remote database services
+1. **Uses at least one sensor:** Map view that uses the device GPS location to display the user's current position
+2. **Answers a type 2 question:** Map view displaying the average rental prices in the currently browsed area
+3. **Context aware:** In-app alert of the nearest property
+4. **Smart feature:** In-app alert for when a property that matches the user's preferences is created
+5. **User authentication:** Log in and Sign up flows through the implemented backend
+6. **Uses external services:** Integration with external mailing service (Nodemailer) for email verification during the sign up process
