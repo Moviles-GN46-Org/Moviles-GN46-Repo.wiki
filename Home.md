@@ -10,3 +10,7 @@
 - [MS6](https://github.com/Almanza33/Moviles-GN46/wiki/MS6:-Optional-deliverable): Optional deliverable - Value proposition and UI/UX design
 - [MS7](https://github.com/Almanza33/Moviles-GN46/wiki/MS7:-Mandatory-deliverable): Complemented value proposition and UI/UX mockups
 - [Final Deliverable](https://github.com/Almanza33/Moviles-GN46/wiki/Sprint-2:-Final-Deliverable): Sprint 2 Final Report
+
+# Sprint 3
+
+- [Technical Architecture & Analytics Pipeline](https://github.com/Almanza33/Moviles-GN46/wiki/MS8:-Technical-Architecture-&-Analytics-Pipeline): Documentation of the data collection, processing, and storage layers.
