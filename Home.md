@@ -13,4 +13,4 @@
 
 # Sprint 3
 
-- [Technical Architecture & Analytics Pipeline](https://github.com/Almanza33/Moviles-GN46/wiki/MS8:-Technical-Architecture-&-Analytics-Pipeline): Documentation of the data collection, processing, and storage layers.
+- [Technical Architecture & Analytics Pipeline](https://github.com/Almanza33/Moviles-GN46/wiki/Technical-Architecture-&-Analytics-Pipeline): Documentation of the data collection, processing, and storage layers.
