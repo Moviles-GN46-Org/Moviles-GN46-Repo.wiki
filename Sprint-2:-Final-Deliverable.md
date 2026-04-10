@@ -22,7 +22,7 @@ Within the scope of this sprint we mainly implemented features that answer the f
 - Implemented by: Bryan Orjuela
 - This question helps identify features that may not be providing value or may be difficult to use. This allows product teams to decide whether to improve, redesign, promote, or remove underused features. In a housing platform, ensuring that critical features such as property verification or roommate matching are actually used is essential to delivering the app’s core value proposition.
 
-## Type 3: What is the housing supply density within a * km radius relative to the user's location?
+## Type 2: What is the housing supply density within a * km radius relative to the user's location?
 
 - Implemented by: Bryan Orjuela
 - This question allows the system to identify housing "hotspots" in real-time. By analyzing the number of available properties within a * km radius of the user's GPS coordinates, the app provides an insight into market saturation. This helps students understand which areas have more options and helps the business identify zones where more landlords need to be onboarded.
