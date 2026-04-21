@@ -23,7 +23,7 @@ The following are the selected business questions for this sprint, including the
 
 # 3. Eventual Connectivity Strategies
 
-Below are the eventual connectivity strategies that were chosen to be implemented in each platform. As requested, an eventual connectivity strategy was implemented for each of the existing features.
+Below are the eventual connectivity strategies that were chosen to be implemented in each platform, including the scenario, and how the app behaves in said scenario. As requested, an eventual connectivity strategy was implemented for each of the existing features.
 
 ## Kotlin
 
