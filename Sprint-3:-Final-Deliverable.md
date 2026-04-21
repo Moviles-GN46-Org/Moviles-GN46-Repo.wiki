@@ -75,7 +75,7 @@ Below are the caching strategies that were chosen to be implemented in each plat
 * **Feature:** Strategy
 * **Feature:** Strategy
 
-# 5. Multi Threading/Concurrency Strategies
+# 6. Multi Threading/Concurrency Strategies
 
 Below are the concurrency strategies that were chosen to be implemented in each platform.
 
