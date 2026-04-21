@@ -15,10 +15,10 @@ The following are the selected business questions for this sprint, including the
 
 | Type | Business Question | Assignee |
 |---|---|---|
-| Type 2 (Direct UX improvement) | Which is the most popular apartment area size near the university? | Assignee |
-| Type 2 (Direct UX improvement) | What is the maximum distance to the university preferred by users? | Assignee |
-| Type 2 (Direct UX improvement) | How many users are looking for roommates in a specific zone? | Assignee |
-| Type 3 (Features analysis) | How much time does it take to load the 3 most used features? | Assignee |
+| Type 2 (Direct UX improvement) | Which is the most popular apartment area size near the university? | Juan David Camargo |
+| Type 2 (Direct UX improvement) | What is the maximum distance to the university preferred by users? | Paul Paffen |
+| Type 2 (Direct UX improvement) | How many users are looking for roommates in a specific zone? | Bryan Orjuela |
+| Type 3 (Features analysis) | How much time does it take to load the 3 most used features? | David Almanza |
 | Type 3 (Features analysis) | Which filters are most used when searching for housing? | María Alméciga |
 
 # 3. Eventual Connectivity Strategies
@@ -62,6 +62,22 @@ Below are the local storage strategies that were chosen to be implemented in eac
 # 5. Caching Strategies
 
 Below are the caching strategies that were chosen to be implemented in each platform.
+
+## Kotlin
+
+* **Feature:** Strategy
+* **Feature:** Strategy
+* **Feature:** Strategy
+
+## Flutter
+
+* **Feature:** Strategy
+* **Feature:** Strategy
+* **Feature:** Strategy
+
+# 5. Multi Threading/Concurrency Strategies
+
+Below are the concurrency strategies that were chosen to be implemented in each platform.
 
 ## Kotlin
 
