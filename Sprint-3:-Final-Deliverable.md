@@ -8,6 +8,7 @@ The features in the app so far, including the ones implemented in sprint 2, and 
 * Property QR code scanning
 * In-app alerts for new property matches
 * Detection of movement and nearby properties for in-app recommendations
+* Geospatial demand analysis for roommate searching
 
 # 2. Business Questions
 
@@ -39,7 +40,7 @@ Below are the eventual connectivity strategies that were chosen to be implemente
 * **In-app alerts for new property matches:** Strategy
 * **Detection of movement and nearby properties for in-app recommendations:** Strategy
 * **Property QR code scanning:** Strategy
-* **Feature:** Strategy
+* **Roommate searching:** When the user clicks the "Roomies" button, the event (including geospatial coordinates) is immediately persisted in a local Hive box. A background synchronization worker monitors connectivity; upon detecting a stable internet connection, it dispatches all queued events in a single JSON Batch to the /analytics/batch endpoint, ensuring zero data loss during offline usage.
 * **Feature:** Strategy
 * **Feature:** Strategy
 
@@ -55,9 +56,9 @@ Below are the local storage strategies that were chosen to be implemented in eac
 
 ## Flutter
 
-* **Feature:** Strategy
-* **Feature:** Strategy
-* **Feature:** Strategy
+* **Analytics Event Outbox:** Used as a high-performance NoSQL database to persist analytics events as custom objects (LocalEvent). This ensures that data survives app restarts or crashes before being synchronized.
+* **User Session & Preferences:** Used to store the JWT Authentication Token and user-specific UI settings, allowing for a persistent login state across sessions without redundant API calls.
+* **Synchronization Receipts:** The app generates and maintains a .txt log file in the local documents directory to store synchronization timestamps and "receipts" from the server, providing a physical audit trail of data transmissions.
 
 # 5. Caching Strategies
 
