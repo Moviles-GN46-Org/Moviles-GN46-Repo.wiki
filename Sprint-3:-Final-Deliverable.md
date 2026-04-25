@@ -42,7 +42,7 @@ Below are the eventual connectivity strategies that were chosen to be implemente
 * **Detection of movement and nearby properties for in-app recommendations:** Strategy
 * **Property QR code scanning:** Strategy
 * **Roommate searching:** When the user clicks the "Roomies" button, the event (including geospatial coordinates) is immediately persisted in a local Hive box. A background synchronization worker monitors connectivity; upon detecting a stable internet connection, it dispatches all queued events in a single JSON Batch to the /analytics/batch endpoint, ensuring zero data loss during offline usage.
-* **Feature:** Strategy
+* **Auth flow:** Logging in, of course, is a network only functionality. Although there are instances where an user's JWT access token may still have life time left, and the user may lose connectivity. In order to not lock him out of the application in these no connection + already logged in cases, we can decode the lifetime left from the JWT token, and check whether it still works. If it does, we allow him to use the application with no network.
 * **Feature:** Strategy
 
 # 4. Local Storage Strategies
