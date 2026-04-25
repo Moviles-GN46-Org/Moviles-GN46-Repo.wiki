@@ -34,7 +34,8 @@ Below are the eventual connectivity strategies that were chosen to be implemente
 
 ## Flutter
 
-* **Main feed:** Strategy
+* **Main feed:** Implemented the Cache then network Strategy. In this specific case, when the user first opens the application with a connection (he must have connection at least the first time, to login) we fetch the information, based on paging, of the first 10 properties. These correspond to the most recently published 10 properties. We then use flutter_cache_manager + cached_network_image to cache both the 10 listings' information in a JSON, and their image. When the user opens the application again with connection, we show these stored properties while we update the listings feed by fetching from the backend. Once the new listings are received, we update the view, and once again, store the new properties in cache. This is done by replacement, we hold at maximum 10 properties in cache. When the user enters the application with no connectivity, he is shown a warning that he has no connection, and the cached applications are shown.
+
 * **Property searching:** Strategy
 * **Property filtering:** Strategy
 * **In-app alerts for new property matches:** Strategy
