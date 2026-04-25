@@ -28,9 +28,12 @@ Below are the eventual connectivity strategies that were chosen to be implemente
 
 ## Kotlin
 
-* **Feature:** Strategy
-* **Feature:** Strategy
-* **Feature:** Strategy
+* **Map:** Implemented a **Network-first with offline fallback screen and automatic retry** strategy. When no internet connection is detected, the map is fully replaced with an offline screen that informs the user and waits for connectivity restoration. A reactive `NetworkMonitor` based on `ConnectivityManager` exposes connectivity as a `StateFlow`, allowing the ViewModel to automatically retry loading apartments when the connection is restored. Additionally, to avoid unnecessary requests, data is only re-fetched if the user moves more than 120 meters.
+
+* **Home (property listing):** Implemented a **Network-first with visited-page cache fallback** strategy. When connectivity is lost, the UI displays a banner indicating offline mode while keeping already loaded content visible. Pagination is restricted to previously visited pages stored locally. Once connectivity is restored, normal fetching resumes automatically and the UI updates accordingly.
+
+* **House Detail:** Implemented a **Network-first with offline fallback and automatic retry using side-effects** strategy. If the user accesses a property without connectivity, an offline screen is displayed. A `LaunchedEffect` listens for connectivity changes and automatically triggers the data fetch when the connection is restored, without requiring user interaction.
+
 
 ## Flutter
 
@@ -52,10 +55,11 @@ First, we'd like to mention that we implemented a network guard at the service a
 Below are the local storage strategies that were chosen to be implemented in each platform.
 
 ## Kotlin
+* **Auth:** Uses **SharedPreferences** to store JWT access and refresh tokens via a custom `SharedPrefsTokenStorage`. Supports both persistent sessions (stored on disk) and volatile sessions (in-memory only). Token state is exposed through a `StateFlow` for reactive updates across the app.
 
-* **Feature:** Strategy
-* **Feature:** Strategy
-* **Feature:** Strategy
+* **Favorites:** Implemented using **SharedPreferences as a JSON store**, where all favorites are serialized and keyed per user. An in-memory `StateFlow` mirrors this data, enabling instant UI updates. This feature works fully offline and automatically reloads when the authenticated user changes.
+
+* **Home (page cache):** Uses **SharedPreferences-based page caching**, storing visited pages as serialized objects. The cache is bounded to 5 pages using a FIFO eviction strategy, ensuring controlled storage usage while allowing offline navigation through previously visited content.
 
 ## Flutter
 
@@ -69,9 +73,12 @@ Below are the caching strategies that were chosen to be implemented in each plat
 
 ## Kotlin
 
-* **Feature:** Strategy
-* **Feature:** Strategy
-* **Feature:** Strategy
+* **Auth:** JWT tokens are cached locally and validated without requiring network calls. This allows restoring user sessions offline as long as the token is still valid. The cache is updated on login and token refresh, and cleared on logout.
+
+* **Favorites:** Full offline cache. Every change to the favorites collection is written synchronously to SharedPreferences and reflected in memory. On app restart, favorites are restored before the UI is rendered. There is no expiration; data persists until explicitly removed or the user logs out.
+
+* **Home (property listing):** Uses a bounded visited-page cache. Each successfully fetched page is stored locally, up to a maximum of 5 pages. When the limit is exceeded, the oldest page is evicted (FIFO). When offline, only cached pages are available and the UI reflects this limitation.
+
 
 ## Flutter
 
@@ -85,9 +92,17 @@ Below are the concurrency strategies that were chosen to be implemented in each 
 
 ## Kotlin
 
-* **Feature:** Strategy
-* **Feature:** Strategy
-* **Feature:** Strategy
+* **General:** The app uses **Kotlin Coroutines** with `viewModelScope` to ensure lifecycle-aware execution. Background operations are dispatched on `Dispatchers.IO`, preventing UI blocking.
+
+* **Map:** Uses **parallel network calls** with `async` inside `coroutineScope` to fetch nearby properties and analytics simultaneously. Results are awaited together before updating the UI. Analytics tracking runs in a fire-and-forget coroutine, and location tracking is handled via a dedicated cancellable `Job`.
+
+* **Home:** Implements a **coroutine-per-concern pattern**, where property fetching, analytics insights, and favorites loading run concurrently in separate coroutines. Secondary analytics events are dispatched in child coroutines to avoid blocking the main data flow.
+
+* **Favorites:** Uses a **dedicated background CoroutineScope (IO + SupervisorJob)** independent from the ViewModel lifecycle, ensuring operations like toggling favorites are not interrupted by navigation events. Disk writes are performed with `withContext(Dispatchers.IO)`.
+
+* **Auth:** All SharedPreferences operations are executed on `Dispatchers.IO`. Authentication state is exposed via `StateFlow`, allowing reactive updates across the app without polling.
+
+* **NetworkMonitor:** The `ConnectivityManager` callback API is adapted to coroutines using `callbackFlow`. It registers/unregisters automatically and uses `distinctUntilChanged` to avoid redundant updates, ensuring efficient and reactive connectivity handling.
 
 ## Flutter
 
