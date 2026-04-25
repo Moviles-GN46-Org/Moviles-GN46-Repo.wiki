@@ -1,3 +1,7 @@
+# 0. Issues and Milestones Disclaimer
+
+All of our issues for the Sprint 3 milestone regarding tasks across both platforms, the backend, and the wiki, were managed [in this same repository](https://github.com/Moviles-GN46-Org/Moviles-GN46-Repo/milestone/5).
+
 # 1. Implemented features
 
 The features in the app so far, including the ones implemented in sprint 2, and the ones defined to be implemented in the current sprint, are:
