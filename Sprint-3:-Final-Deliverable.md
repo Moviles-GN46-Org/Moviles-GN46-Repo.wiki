@@ -110,3 +110,6 @@ Below are the concurrency strategies that were chosen to be implemented in each 
 * **Feature:** Strategy
 * **Feature:** Strategy
 
+# 7. Ethics Video
+
+[Here](https://youtu.be/JoEMBv349Jg) you can find a video in which, as a team, we discuss some ethical considerations related to our work during this third sprint.
