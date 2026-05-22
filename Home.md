@@ -17,4 +17,4 @@
 - [Final Deliverable](https://github.com/Moviles-GN46-Org/Moviles-GN46-Repo/wiki/Sprint-3:-Final-Deliverable): Sprint 3 Final Report
 
 # Sprint 4
-- [Final Deliverable](https://github.com/Moviles-GN46-Org/Moviles-GN46-Repo/wiki/Sprint-4:-Final-Deliverable)
+- [Final Deliverable](https://github.com/Moviles-GN46-Org/Moviles-GN46-Repo/wiki/Sprint-4:-Final-Deliverable): Sprint 4 Final Report
