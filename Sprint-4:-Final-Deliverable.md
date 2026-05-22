@@ -1,1 +1,167 @@
 # Sprint 4
+
+# 0. Issues and Milestones Disclaimer
+
+All of our issues for the Sprint 4 milestone regarding tasks across both platforms, the backend, and the wiki, were managed [in this same repository](https://github.com/Moviles-GN46-Org/Moviles-GN46-Repo/milestone/6).
+
+# 1. Implemented Features
+
+The features in the app so far, including the ones implemented in sprints 2 and 3, and the ones defined to be implemented in the current sprint, are listed below.
+
+## Sprint 2
+- Registration / Log in flow
+- Main feed of properties with searching, filtering and favorites
+- Map view
+- In-app alerts for new property matches
+- Detection of movement and nearby properties for in-app recommendations
+
+## Sprint 3
+- Property QR code scanning
+- Geospatial demand analysis for roommate searching
+
+## Sprint 4
+- **Property reviews:** Students can view all reviews for a property directly from the detail screen, and submit their own review (rating 1–5 and a comment). The average rating is displayed on every property card in the main feed. A student may only submit one review per property.
+
+# 2. Business Questions
+
+The following table lists all business questions across all sprints. BQs for Sprint 4 are left blank pending definition for this sprint.
+
+| Sprint | Type | Business Question | Assignee |
+|--------|------|-------------------|----------|
+| Sprint 2 | Type 1 | How much time does a session take on average? | María Alméciga |
+| Sprint 2 | Type 1 | At which specific screen or process does the application experience the highest crash rate? | David Almanza |
+| Sprint 2 | Type 2 | What is the average housing price paid by users per zone? | Juan David Camargo |
+| Sprint 2 | Type 3 | Which is the least used feature by users? | Bryan Orjuela |
+| Sprint 2 | Type 2 | What is the housing supply density within a \* km radius relative to the user's location? | Bryan Orjuela |
+| Sprint 2 | Type 4 | Which zones are users searching for housing in the most? | Paul Paffen |
+| Sprint 3 | Type 2 | Which is the most popular apartment area size near the university? | Juan David Camargo |
+| Sprint 3 | Type 2 | What is the maximum distance to the university preferred by users? | Paul Paffen |
+| Sprint 3 | Type 2 | How many users are looking for roommates in a specific zone? | Bryan Orjuela |
+| Sprint 3 | Type 3 | How much time does it take to load the 3 most used features? | David Almanza |
+| Sprint 3 | Type 3 | Which filters are most used when searching for housing? | María Alméciga |
+| Sprint 4 | — | *(pending)* | María Alméciga |
+| Sprint 4 | — | *(pending)* | David Almanza |
+| Sprint 4 | — | *(pending)* | Juan David Camargo |
+| Sprint 4 | — | *(pending)* | Bryan Orjuela |
+| Sprint 4 | — | *(pending)* | Paul Paffen |
+
+# 3. Eventual Connectivity Strategies
+
+Below are the eventual connectivity strategies implemented in each platform, broken down by sprint.
+
+## Kotlin
+
+### Sprint 3
+- **Map:** Network-first with offline fallback screen and automatic retry. When no internet connection is detected, the map is replaced with an offline screen. A reactive `NetworkMonitor` based on `ConnectivityManager` exposes connectivity as a `StateFlow`, and data is only re-fetched if the user moves more than 120 meters.
+- **Home (property listing):** Network-first with visited-page cache fallback. When connectivity is lost, a banner indicates offline mode while already-loaded content remains visible. Pagination is restricted to previously visited pages stored locally and resumes normally on reconnect.
+- **House Detail:** Network-first with offline fallback and automatic retry using side-effects. If the user accesses a property without connectivity, an offline screen is shown. A `LaunchedEffect` listens for connectivity changes and triggers the data fetch automatically when the connection is restored.
+
+### Sprint 4
+
+*(pending)*
+
+## Flutter
+
+As an underlying piece supporting all strategies, every request that leaves the application goes through a single connectivity check before being sent. If there is no network, the request is rejected immediately with the same error shape a real network failure would produce, so offline behavior is consistent across the entire application.
+
+### Sprint 3
+- **Main feed:** Cache-then-network. On first launch with connectivity, the first 10 properties are fetched and cached (listing JSON via `flutter_cache_manager`, images via `cached_network_image`). On subsequent launches, cached listings are rendered immediately while the network fetch runs in the background. On offline launch, cached listings are shown with a warning banner. Additional pages loaded by infinite scroll are network-only.
+- **In-app alerts for new property matches:** `HomeViewModel.startNotificationsPolling()` polls `GET /notifications` every 30 seconds. When offline, errors are silently caught and the last in-memory notification list remains visible.
+- **Movement and nearby property detection:** `MainPageViewModel` evaluates movement and proximity entirely in device memory using a GPS position stream. No network call is made during monitoring. If the property list was never loaded due to connectivity loss, proximity suggestions do not fire.
+- **Property QR code scanning:** After a QR code is detected, `homeVM.fetchPropertyById(id)` is called. If offline, the request fails before sending and the scan result dialog presents an error state.
+- **Roommate searching:** Location events are immediately persisted in a local Hive box. A background worker monitors connectivity and dispatches all queued events to `/analytics/batch` once a stable connection is available.
+- **Auth flow:** JWT access token lifetime is decoded locally from the stored token without a network call. If the token is still valid and the device is offline, the user is allowed into the app. The user's profile is served from a `flutter_cache_manager`-backed user cache so the session can be hydrated without reaching the backend.
+
+### Sprint 4
+
+- **Property reviews — submission (David Almanza):** When a review POST fails due to a connectivity error (identified by `DioExceptionType.connectionError`, `connectionTimeout`, or `SocketException`), the action is serialized as an `OfflineAction` and persisted to a dedicated `flutter_cache_manager` store keyed `offlineActionQueue`. A manifest file tracks all pending action UUIDs. `OfflineQueueService` subscribes to `connectivity_plus` and flushes the queue on every online transition and on app startup. During replay: a 201 dequeues the action; a 409 ("You have already reviewed this property") also dequeues it, treating it as an "already done" signal; a persistent offline error aborts the current flush round; any other HTTP error increments an attempt counter and drops the action after 5 failures. The property detail screen immediately shows a "Review pending sync" pill, preventing duplicate submissions while the action is queued.
+- **Favorites — toggling (David Almanza):** Same `OfflineQueueService` queue. When a toggle fails due to connectivity, the optimistic UI state is preserved (not reverted) and the action is enqueued. A double-toggle while offline cancels itself out — the second enqueue call detects an existing pending toggle for the same property and removes it instead of adding a second entry, correctly modeling the net no-op.
+
+# 4. Local Storage Strategies
+
+## Kotlin
+
+### Sprint 3
+- **Auth:** Uses SharedPreferences to store JWT access and refresh tokens via a custom `SharedPrefsTokenStorage`. Supports both persistent sessions (stored on disk) and volatile sessions (in-memory only). Token state is exposed through a `StateFlow` for reactive updates across the app.
+- **Favorites:** Implemented using SharedPreferences as a JSON store, where all favorites are serialized and keyed per user. An in-memory `StateFlow` mirrors this data, enabling instant UI updates. Works fully offline and automatically reloads when the authenticated user changes.
+- **Home (page cache):** SharedPreferences-based page caching, storing visited pages as serialized objects. Bounded to 5 pages using a FIFO eviction strategy.
+
+### Sprint 4
+
+*(pending)*
+
+## Flutter
+
+### Sprint 3
+- **Analytics Event Outbox:** Used as a high-performance NoSQL database to persist analytics events as custom objects (`LocalEvent`). This ensures that data survives app restarts or crashes before being synchronized.
+- **User Session & Preferences:** Used to store the JWT Authentication Token and user-specific UI settings, allowing for a persistent login state across sessions without redundant API calls.
+- **Synchronization Receipts:** The app generates and maintains a `.txt` log file in the local documents directory to store synchronization timestamps and "receipts" from the server, providing a physical audit trail of data transmissions.
+
+### Sprint 4
+
+*(pending)*
+
+# 5. Multi-Threading / Concurrency Strategies
+
+## Kotlin
+
+### Sprint 3
+- **General:** Kotlin Coroutines with `viewModelScope` for lifecycle-aware execution. Background operations on `Dispatchers.IO`.
+- **Map:** Parallel network calls with `async` inside `coroutineScope` for nearby properties and analytics simultaneously. Analytics tracking fire-and-forget; location tracking via cancellable `Job`.
+- **Home:** Coroutine-per-concern pattern — property fetching, analytics, and favorites load concurrently.
+- **Favorites:** Dedicated background `CoroutineScope` (IO + `SupervisorJob`) independent from the ViewModel lifecycle. Disk writes with `withContext(Dispatchers.IO)`.
+- **Auth:** SharedPreferences operations on `Dispatchers.IO`. Auth state exposed via `StateFlow`.
+- **NetworkMonitor:** `ConnectivityManager` callback API adapted to coroutines with `callbackFlow`, `distinctUntilChanged`.
+
+### Sprint 4
+
+*(pending)*
+
+## Flutter
+
+### Sprint 3
+- **Parallel API calls with `Future.wait`:** `fetchProperties()` and `retryProperties()` in `HomeViewModel` await two independent API calls sequentially. Same in `MapViewModel.initializeMap()` (position + properties). Both can run in parallel using futures.
+- **Isolates for proximity scan and distance filtering:** `RadiusFavoriteProximityStrategy.findClosestFavorite()` and `_filterPropertiesByDistance()` in `MapViewModel` iterate potentially large property lists on the main isolate, triggered by GPS events and map initialization respectively. Both are pure functions making them ideal for isolates.
+
+### Sprint 4
+
+*(pending)*
+
+# 6. Caching Strategies
+
+## Kotlin
+
+### Sprint 3
+- **Auth:** JWT tokens cached locally and validated without network calls. Cache updated on login and token refresh, cleared on logout.
+- **Favorites:** Full offline cache. Every change written synchronously to `SharedPreferences` and reflected in memory. No expiration; persists until logout.
+- **Home (property listing):** Bounded visited-page cache, up to 5 pages, FIFO eviction.
+
+### Sprint 4
+
+*(pending)*
+
+## Flutter
+
+### Sprint 3
+- **Auth flow:** The JWT access token's expiry (`exp` claim) is decoded locally from its base64url payload — no signature verification needed, as we only need the timestamp. This lets the app check session validity without a network call. The user's profile (name, email, role, verification status) is cached separately via `flutter_cache_manager` (key `me`, 7-day TTL) so the session can be fully hydrated offline. Cache is written on login, register, email verification, and successful `getMe()`, and cleared on logout.
+- **Main feed:** The first page of 10 properties is cached as a JSON blob via `flutter_cache_manager` (key `home_first_page_v1`). Property images are cached by `cached_network_image`, which sits on top of `flutter_cache_manager`. On launch, the cached page is rendered immediately while a background fetch replaces it. On offline launch, the cached page is the only content available. Subsequent pages are network-only and are not cached.
+
+### Sprint 4
+
+- **Offline action queue (David Almanza):** `OfflineQueueService` uses a dedicated `flutter_cache_manager` instance (key `offlineActionQueue`, 30-day TTL, 200-object cap). Each pending action is stored as an individual JSON file keyed by a UUID, and a separate manifest file holds the ordered list of UUIDs. This split avoids read-modify-write races and keeps individual dequeue operations atomic. The cache is written on enqueue, updated on retry-count increment, and the relevant entries are removed on successful replay or after exceeding the maximum attempt threshold.
+
+# 7. Value Proposition
+
+CasAndes addresses a well-defined and high-friction problem: university students near large campuses — in this case, Universidad de Los Andes — face a housing search process that is fragmented across informal channels, opaque in terms of landlord trustworthiness, and entirely disconnected from the specific constraints of student life (proximity to campus, flexible lease terms, compatible roommates, strict budgets).
+
+The platform's value proposition rests on four reinforcing pillars:
+
+**Trust infrastructure.** Landlord identity verification and a review system anchored to real prior contact — a student can only review a property they have actually messaged the landlord about — mean that every rating on the platform reflects a genuine interaction. This directly attacks the core fear that drives students away from informal channels: the risk of scams. The analytics pipeline adds a further trust signal to the team, because crash rates, session health, and feature adoption are instrumented and visible in the dashboard, allowing the team to respond to reliability issues before they erode user confidence.
+
+**Student-specific discovery.** The map view overlays average zone prices, supply density, and the user's GPS position simultaneously — none of which are available in general-purpose rental platforms. Combined with filters built around student criteria and in-app proximity alerts that fire when the user is near a saved property, the discovery experience is meaningfully differentiated from generic alternatives.
+
+**Operational resilience.** The offline-first design — cache-then-network for the main feed, local JWT validation for auth, and an offline action queue for reviews and favorites — means the app remains usable in the connectivity conditions common to a student's daily routine (lecture halls, transit, areas with poor signal). Actions taken offline are not lost; they are replayed transparently when connectivity returns. This is not a minor quality-of-life improvement: for a student who has fifteen minutes between classes to browse listings, an app that degrades gracefully under poor connectivity is meaningfully more useful than one that simply shows an error screen.
+
+**Data flywheel.** The analytics pipeline collects behavioral data — session duration, crash location, feature load times, search filter usage, zone demand, roommate search coordinates — that compounds in value over time. This data directly informs product decisions (which features to invest in, which zones to prioritize for landlord onboarding) and opens a future revenue path: landlords who can see data-backed evidence that their zone has high student demand have a clear incentive to pay for promoted listings or priority visibility. The business question instrumentation was designed with this in mind — type 2 and type 4 questions in particular produce zone-level demand signals that are commercially valuable.
+
+**Revenue model.** The most natural monetization path, consistent with the implemented features, is a freemium model with a landlord-facing paid tier. Free access covers the full student experience. Landlords on the free tier can list properties and receive messages. A paid tier would unlock promoted placement in search results, access to zone-level demand analytics, and priority badge visibility. This model is coherent with the data already being collected — the platform already knows which zones have the most search volume and which landlords have the most verified reviews — and avoids monetizing the student side, which is important for adoption in a trust-sensitive market.
