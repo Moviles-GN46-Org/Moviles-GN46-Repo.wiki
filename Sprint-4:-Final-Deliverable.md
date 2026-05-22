@@ -20,7 +20,10 @@ The features in the app so far, including the ones implemented in sprints 2 and 
 - Geospatial demand analysis for roommate searching
 
 ## Sprint 4
-- **Property reviews:** Students can view all reviews for a property directly from the detail screen, and submit their own review (rating 1–5 and a comment). The average rating is displayed on every property card in the main feed. A student may only submit one review per property.
+- (David Almanza) **Property reviews:** Students can view all reviews for a property directly from the detail screen, and submit their own review (rating 1–5 and a comment). The average rating is displayed on every property card in the main feed. A student may only submit one review per property.
+- ...
+- ...
+- ...
 
 # 2. Business Questions
 
