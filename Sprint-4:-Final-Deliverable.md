@@ -2,7 +2,7 @@
 
 # 0. Issues and Milestones Disclaimer
 
-All of our issues for the Sprint 4 milestone regarding tasks across both platforms, the backend, and the wiki, were managed [in this same repository](https://github.com/Moviles-GN46-Org/Moviles-GN46-Repo/milestone/6).
+All of our issues for the Sprint 4 milestone regarding tasks across both platforms, the backend, and the wiki, were managed [in this same repository](https://github.com/Moviles-GN46-Org/Moviles-GN46-Repo/milestones).
 
 # 1. Implemented Features
 
