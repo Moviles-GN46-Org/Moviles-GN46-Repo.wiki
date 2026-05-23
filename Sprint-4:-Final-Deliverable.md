@@ -175,3 +175,8 @@ The platform's value proposition rests on four reinforcing pillars:
 **Data flywheel.** The analytics pipeline collects behavioral data — session duration, crash location, feature load times, search filter usage, zone demand, roommate search coordinates — that compounds in value over time. This data directly informs product decisions (which features to invest in, which zones to prioritize for landlord onboarding) and opens a future revenue path: landlords who can see data-backed evidence that their zone has high student demand have a clear incentive to pay for promoted listings or priority visibility. The business question instrumentation was designed with this in mind — type 2 and type 4 questions in particular produce zone-level demand signals that are commercially valuable.
 
 **Revenue model.** The most natural monetization path, consistent with the implemented features, is a freemium model with a landlord-facing paid tier. Free access covers the full student experience. Landlords on the free tier can list properties and receive messages. A paid tier would unlock promoted placement in search results, access to zone-level demand analytics, and priority badge visibility. This model is coherent with the data already being collected — the platform already knows which zones have the most search volume and which landlords have the most verified reviews — and avoids monetizing the student side, which is important for adoption in a trust-sensitive market.
+
+# 8. Ethics Video
+
+[Here]() you can find a video in which, as a team, we discuss some ethical considerations related to our work during this fourth sprint.
+
