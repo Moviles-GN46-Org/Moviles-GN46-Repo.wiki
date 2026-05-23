@@ -41,9 +41,8 @@ The features in the app so far, including the ones implemented in sprints 2 and 
 
 ## Sprint 4
 - **Property reviews:** Students can view all reviews for a property directly from the detail screen, and submit their own review (rating 1-5 and a comment). The average rating is displayed on every property card in the main feed. A student may only submit one review per property.
-- ...
-- ...
-- ...
+- **Roomie Discovery & Offline Recovery**: Implemented a roomie recommendation flow with like/pass/undo actions, optimistic UI updates, and automatic recovery of pending actions when connectivity is restored.
+- **Offline-Ready Real-Time Chat**: Developed a chat module with local caching, offline support, real-time polling, and automatic synchronization once the device reconnects.
 
 # 3. Business Questions
 
@@ -64,13 +63,14 @@ The following table lists all business questions across all sprints. BQs for Spr
 | Sprint 3 | Type 3 | Which filters are most used when searching for housing? | María Alméciga |
 | Sprint 4 | Type 4 | In which months does the highest concentration of housing search occur? | María Alméciga |
 | Sprint 4 | Type 2 | What are the top-rated properties near an user? | David Almanza |
-| Sprint 4 | — | *(pending)* | Juan David Camargo |
+| Sprint 4 | Type 4 | Which user preferences and profile features are most repeated or popular? | Juan David Camargo |
 | Sprint 4 | — | *(pending)* | Bryan Orjuela |
-| Sprint 4 | — | *(pending)* | Paul Paffen |
+| Sprint 4 | Type 2 | What is the average response time of landlords to students inquiries? | Paul Paffen |
 
 # 4. Micro-optimization Strategies
 
-*(pending)*
+## Kotlin
+Initially we 
 
 # 5. Eventual Connectivity Strategies
 
@@ -84,8 +84,8 @@ Below are the eventual connectivity strategies implemented in each platform, bro
 - **House Detail:** Network-first with offline fallback and automatic retry using side-effects. If the user accesses a property without connectivity, an offline screen is shown. A `LaunchedEffect` listens for connectivity changes and triggers the data fetch automatically when the connection is restored.
 
 ### Sprint 4
-
-*(pending)*
+- **Roomie**: Implemented a network-first approach with automatic recovery mechanisms to handle unstable connectivity. Swipe actions (like/pass) are applied optimistically in the UI and, if the request fails due to connectivity issues, they are stored in a temporary pending queue. Once the device reconnects, queued actions are replayed automatically in FIFO order, ensuring eventual consistency between the client state and backend data. The feature also includes automatic retry for failed roomie recommendations loading and dedicated offline/error states to improve user experience.
+- **Chat**: Implemented an offline-aware communication flow with connectivity monitoring and cached fallbacks. When the device loses connection, polling jobs are paused and previously cached chats/messages are displayed so users can still access conversation history. Upon reconnection, the application automatically resumes polling and synchronizes only the missing messages instead of reloading the entire conversation. Offline states are clearly reflected in the UI through banners and disabled message inputs, preventing invalid operations while maintaining a seamless user experience.
 
 ## Flutter
 
@@ -115,7 +115,8 @@ As an underlying piece supporting all strategies, every request that leaves the 
 
 ### Sprint 4
 
-*(pending)*
+- **Roomie**: Implemented lightweight in-memory local storage to support undo operations and offline recovery flows. Swipe decisions and pending actions are temporarily stored using local queues, enabling users to restore previous actions and retry failed requests without affecting UI responsiveness. The implementation was intentionally kept memory-based to reduce overhead and simplify concurrency handling during the sprint.
+- **Chat**: Implemented persistent local caching using SharedPreferences to store chat lists and message histories. Cached data is automatically loaded when the device is offline, allowing users to continue accessing conversations without network connectivity. Message caches are incrementally merged during polling to preserve conversation history while keeping synchronization efficient.
 
 ## Flutter
 
@@ -144,7 +145,8 @@ As an underlying piece supporting all strategies, every request that leaves the 
 
 ### Sprint 4
 
-*(pending)*
+- **Roomie**: Implemented coroutine-based concurrency using viewModelScope to keep all network operations off the UI thread. Separate coroutine flows handle roomie loading, swipe submissions, connectivity monitoring, and pending action recovery independently, ensuring a responsive interface. Additional synchronization guards prevent duplicate requests, concurrent swipe submissions, and overlapping retry processes.
+- **Chat**: Implemented concurrent polling and messaging workflows using Kotlin coroutines and dedicated background jobs. Chat synchronization, connectivity monitoring, and message sending run independently to avoid blocking the UI or delaying real-time updates. Single-job polling protection and concurrency flags were added to prevent duplicated polling loops and simultaneous message submissions.
 
 ## Flutter
 
@@ -169,7 +171,8 @@ As an underlying piece supporting all strategies, every request that leaves the 
 
 ### Sprint 4
 
-*(pending)*
+- **Roomie**: Implemented lightweight in-memory caching for the current roomie queue, swipe history, and failed actions. The cache supports optimistic UI updates, undo functionality, and automatic recovery after connectivity loss, while avoiding persistent disk storage to keep the feature simple and performant.
+- **Chat**: Implemented persistent caching for chat lists and message histories using SharedPreferences. Cached conversations are updated after every successful network fetch and reused as fallback data during offline scenarios. Incremental message merging was also implemented to efficiently maintain synchronized conversation history without reloading entire chats.
 
 ## Flutter
 
