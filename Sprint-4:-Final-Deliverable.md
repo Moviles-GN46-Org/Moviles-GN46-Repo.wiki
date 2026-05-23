@@ -205,16 +205,34 @@ After identifying the Map screen as the main performance bottleneck during profi
 
 ### Changes implemented
 1. LruCache-Based Bitmap Caching
+<img width="1517" height="684" alt="image" src="https://github.com/user-attachments/assets/214acbbd-1cfb-4788-ae18-4ad5ea673baf" />
+
+*Figure 11: MapMarkerFactory.kt changes*
+
 - Implemented `LruCache<String, Bitmap>(maxSize = 40)` inside `MapMarkerFactory.kt`.
 - Marker bitmaps are now cached and reused instead of being recreated every time the map updates.
 - Eliminated repeated layout inflation, canvas rendering, and shadow generation for identical markers.
 
 2. Incremental Marker Synchronization
+
+<img width="772" height="393" alt="image" src="https://github.com/user-attachments/assets/1ffd8028-f5ed-4c9d-9e33-24dbfbf71d3e" />
+
+<img width="689" height="179" alt="image" src="https://github.com/user-attachments/assets/82b66b35-d1ca-4d43-97b4-6c5facbeea24" />
+
+*Figure 11 & 12: MapRender.kt changes for apartment markers synchronization*
+
+
 - Replaced the previous full `overlays.clear()` refresh strategy with incremental synchronization using `Map<String, Marker>`.
 - Markers are now added only for newly visible apartments and removed only for apartments no longer present in the dataset.
 - Reduced unnecessary redraws and minimized GPU invalidations during panning and zooming.
 
 3. Optimized User Location Marker
+
+<img width="781" height="806" alt="image" src="https://github.com/user-attachments/assets/7382a94f-3dd3-494f-adce-d3f1084acdcc" />
+
+*Figure 13: MapRender.kt changes for user location marker recycling*
+
+
 - The user location marker is now reused instead of recreated.
 - Only the marker position and icon state are updated when location changes occur.
 
