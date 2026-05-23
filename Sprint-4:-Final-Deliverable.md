@@ -2,7 +2,11 @@
 
 # 0. Issues and Milestones Disclaimer
 
-All of our issues for the Sprint 4 milestone regarding tasks across both platforms, the backend, and the wiki, were managed [in this same repository](https://github.com/Moviles-GN46-Org/Moviles-GN46-Repo/milestones).
+### All of our issues for the Sprint 4 milestone regarding tasks across both platforms, the backend, and the wiki, were managed [in this same repository](https://github.com/Moviles-GN46-Org/Moviles-GN46-Repo/milestones).
+
+### [The flutter code repository](https://github.com/Moviles-GN46-Org/housing-app-flutter)
+
+### [The kotlin code repository](https://github.com/Moviles-GN46-Org/G46-Kotlin)
 
 # 1. Implemented Features
 
