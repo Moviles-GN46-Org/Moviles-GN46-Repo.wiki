@@ -68,7 +68,11 @@ The following table lists all business questions across all sprints. BQs for Spr
 | Sprint 4 | — | *(pending)* | Bryan Orjuela |
 | Sprint 4 | — | *(pending)* | Paul Paffen |
 
-# 4. Eventual Connectivity Strategies
+# 4. Micro-optimization Strategies
+
+*(pending)*
+
+# 5. Eventual Connectivity Strategies
 
 Below are the eventual connectivity strategies implemented in each platform, broken down by sprint.
 
@@ -100,7 +104,7 @@ As an underlying piece supporting all strategies, every request that leaves the 
 - **Property reviews - submission (David Almanza):** When a review POST fails due to a connectivity error (identified by `DioExceptionType.connectionError`, `connectionTimeout`, or `SocketException`), the action is serialized as an `OfflineAction` and persisted to a dedicated `flutter_cache_manager` store keyed `offlineActionQueue`. A manifest file tracks all pending action UUIDs. `OfflineQueueService` subscribes to `connectivity_plus` and flushes the queue on every online transition and on app startup. During replay: a 201 dequeues the action; a 409 ("You have already reviewed this property") also dequeues it, treating it as an "already done" signal; a persistent offline error aborts the current flush round; any other HTTP error increments an attempt counter and drops the action after 5 failures. The property detail screen immediately shows a "Review pending sync" pill, preventing duplicate submissions while the action is queued.
 - **Favorites - toggling (David Almanza):** Same `OfflineQueueService` queue. When a toggle fails due to connectivity, the optimistic UI state is preserved (not reverted) and the action is enqueued. A double-toggle while offline cancels itself out — the second enqueue call detects an existing pending toggle for the same property and removes it instead of adding a second entry, correctly modeling the net no-op.
 
-# 5. Local Storage Strategies
+# 6. Local Storage Strategies
 
 ## Kotlin
 
@@ -124,7 +128,7 @@ As an underlying piece supporting all strategies, every request that leaves the 
 
 *(pending)*
 
-# 6. Multi-Threading / Concurrency Strategies
+# 7. Multi-Threading / Concurrency Strategies
 
 ## Kotlin
 
@@ -150,7 +154,7 @@ As an underlying piece supporting all strategies, every request that leaves the 
 
 *(pending)*
 
-# 7. Caching Strategies
+# 8. Caching Strategies
 
 ## Kotlin
 
@@ -176,7 +180,7 @@ As an underlying piece supporting all strategies, every request that leaves the 
 - **Property reviews - submission (David Almanza):** When a review POST fails due to a connectivity error (identified by `DioExceptionType.connectionError`, `connectionTimeout`, or `SocketException`), the action is serialized as an `OfflineAction` and persisted to a dedicated `flutter_cache_manager` store keyed `offlineActionQueue`. A manifest file tracks all pending action UUIDs. `OfflineQueueService` subscribes to `connectivity_plus` and flushes the queue on every online transition and on app startup. During replay: a 201 dequeues the action; a 409 ("You have already reviewed this property") also dequeues it, treating it as an "already done" signal; a persistent offline error aborts the current flush round; any other HTTP error increments an attempt counter and drops the action after 5 failures. The property detail screen immediately shows a "Review pending sync" pill, preventing duplicate submissions while the action is queued.
 - **Favorites - toggling (David Almanza):** Same `OfflineQueueService` queue. When a toggle fails due to connectivity, the optimistic UI state is preserved (not reverted) and the action is enqueued. A double-toggle while offline cancels itself out. The second enqueue call detects an existing pending toggle for the same property and removes it instead of adding a second entry, correctly modeling the net no-op.
 
-# 8. Ethics Video
+# 9. Ethics Video
 
 [Here](https://youtu.be/p3gmFF9-a28) you can find a video in which, as a team, we discuss some ethical considerations related to our work during this fourth sprint.
 
