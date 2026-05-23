@@ -64,20 +64,20 @@ The following table lists all business questions across all sprints. BQs for Spr
 | Sprint 4 | Type 4 | In which months does the highest concentration of housing search occur? | María Alméciga |
 | Sprint 4 | Type 2 | What are the top-rated properties near an user? | David Almanza |
 | Sprint 4 | Type 4 | Which user preferences and profile features are most repeated or popular? | Juan David Camargo |
-| Sprint 4 | — | *(pending)* | Bryan Orjuela |
+| Sprint 4 | Type 1 | Which devices or OS versions experience the most crashes? | Bryan Orjuela |
 | Sprint 4 | Type 2 | What is the average response time of landlords to students inquiries? | Paul Paffen |
 
 # 4. Micro-optimization Strategies
 
 ## Kotlin
+
 To evaluate the runtime performance and stability of the application, several profiling scenarios were executed covering the main user flows of the platform. The analysis focused on memory consumption, CPU/GPU usage, thread activity, rendering smoothness, overdraw, and garbage collection behavior using Android Studio profiling tools.
 
 Overall, the application showed stable and efficient performance across most screens. Features such as pagination, caching, background processing, incremental synchronization, and offline support contributed to low resource consumption and responsive UI interactions. The only feature presenting significant performance issues during the initial evaluation was the Map screen, which showed high rendering and processing overhead under continuous interaction.
 
 All the evidence of the scenarios execution is [here](https://uniandes-my.sharepoint.com/:f:/g/personal/jd_camargop1_uniandes_edu_co/IgCj4SZ8sZXDTK4IWFZ1MTuWASA4_FiHxB4yaMcGIQHDPxE?e=wUBuNh)
 
-
-### Scenario 1 — Login
+### Scenario 1 - Login
 
 <img width="784" height="596" alt="click en mostrar contrasena" src="https://github.com/user-attachments/assets/a1c32376-d1e0-4cc1-8d64-e882140c9f0b" />
 
@@ -93,7 +93,7 @@ All the evidence of the scenarios execution is [here](https://uniandes-my.sharep
 #### Results
 The Login screen behaved very efficiently during profiling. CPU and memory usage remained low and stable while typing credentials and interacting with UI elements. Session persistence and token validation introduced minimal overhead, and no rendering or threading issues were observed. Minor memory retention after logout was detected due to cached session data, but it did not impact performance or stability.
 
-### Scenario 2 — Property Search
+### Scenario 2 - Property Search
 
 <img width="759" height="907" alt="varias veces paginado" src="https://github.com/user-attachments/assets/aea5ff64-def0-4420-bed1-22a5902e4538" />
 
@@ -108,7 +108,7 @@ The Login screen behaved very efficiently during profiling. CPU and memory usage
 #### Results
 The property search flow performed smoothly, with only small temporary CPU spikes during result loading and image fetching. Pagination significantly reduced memory pressure by limiting the number of loaded properties simultaneously. Cached pages improved navigation responsiveness and reduced unnecessary network requests. Memory usage increased slightly when browsing many pages consecutively due to image loading, but it remained controlled and expected.
 
-### Scenario 3 — Property Details and Favorites
+### Scenario 3 - Property Details and Favorites
 
 <img width="726" height="924" alt="detail 2" src="https://github.com/user-attachments/assets/3bb2d8d5-b533-4b24-a338-7c88fdba951e" />
 
@@ -122,7 +122,7 @@ The property search flow performed smoothly, with only small temporary CPU spike
 #### Results
 This scenario showed very stable performance. Opening multiple property details did not produce significant memory growth, and favorite actions generated almost no CPU overhead. Image reuse and background persistence mechanisms worked efficiently, maintaining smooth navigation and responsive interactions throughout the test.
 
-### Scenario 4 — Map
+### Scenario 4 - Map
 
 <img width="891" height="946" alt="mover el mapa" src="https://github.com/user-attachments/assets/037dad82-12c8-418c-8405-c1dfb70964eb" />
 
@@ -137,7 +137,7 @@ This scenario showed very stable performance. Opening multiple property details 
 #### Results
 The Map screen was identified as the primary performance bottleneck of the application. Continuous movement and zoom interactions generated high CPU usage, increased thread activity, and noticeable frame drops. GPU rendering bars frequently exceeded recommended thresholds, producing visible stuttering during navigation. Additional overdraw was caused by floating information cards rendered above the map. Despite these issues, some optimizations were already present, including parallel data requests and distance-based refresh thresholds to reduce unnecessary network calls.
 
-### Scenario 5 — Favorites
+### Scenario 5 - Favorites
 
 <img width="840" height="924" alt="poner y qutar varias veces fav" src="https://github.com/user-attachments/assets/932090e2-bd22-4812-93f5-897321c8e14d" />
 
@@ -152,7 +152,7 @@ The Map screen was identified as the primary performance bottleneck of the appli
 #### Results
 The Favorites feature maintained stable performance during repeated interactions. CPU consumption remained low, and navigation between screens was fluid. Background persistence allowed favorite updates to continue safely without blocking the UI. Minor activity spikes appeared when rapidly toggling favorites, but the impact was small and did not affect usability.
 
-### Scenario 6 — Notifications
+### Scenario 6 - Notifications
 
 <img width="786" height="956" alt="apertura notificacion" src="https://github.com/user-attachments/assets/2b6e22a8-a592-4e99-8d49-dfe6d4c11422" />
 
@@ -168,7 +168,7 @@ The Favorites feature maintained stable performance during repeated interactions
 #### Results
 The Notifications screen behaved consistently well during profiling. CPU usage stayed low and stable, memory usage remained controlled, and almost no garbage collection events were triggered. Notification processing occurred efficiently, and marking notifications as read introduced negligible performance overhead.
 
-### Scenario 7 — Chat
+### Scenario 7 - Chat
 
 <img width="878" height="987" alt="abrir un chat" src="https://github.com/user-attachments/assets/a5c41d45-e200-469e-9396-8138d6c5a53b" />
 
@@ -183,7 +183,7 @@ The Notifications screen behaved consistently well during profiling. CPU usage s
 #### Results
 The Chat feature demonstrated stable and lightweight performance. Memory usage remained controlled while navigating between conversations and sending messages. Incremental polling, which requests only new messages instead of entire conversations, significantly reduced processing overhead and network usage. Offline caching mechanisms also contributed to fast screen loading and smooth user interactions.
 
-### Scenario 8 — Roomie Discovery
+### Scenario 8 - Roomie Discovery
 
 <img width="740" height="916" alt="multiples swipes seguidos" src="https://github.com/user-attachments/assets/339cc1f7-a0a0-4ee3-890f-ae04a8354098" />
 
