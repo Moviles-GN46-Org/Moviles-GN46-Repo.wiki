@@ -178,5 +178,5 @@ The most natural monetization path, consistent with the implemented features, is
 
 # 8. Ethics Video
 
-[Here]() you can find a video in which, as a team, we discuss some ethical considerations related to our work during this fourth sprint.
+[Here](https://youtu.be/p3gmFF9-a28) you can find a video in which, as a team, we discuss some ethical considerations related to our work during this fourth sprint.
 
