@@ -70,7 +70,172 @@ The following table lists all business questions across all sprints. BQs for Spr
 # 4. Micro-optimization Strategies
 
 ## Kotlin
-Initially we 
+To evaluate the runtime performance and stability of the application, several profiling scenarios were executed covering the main user flows of the platform. The analysis focused on memory consumption, CPU/GPU usage, thread activity, rendering smoothness, overdraw, and garbage collection behavior using Android Studio profiling tools.
+
+Overall, the application showed stable and efficient performance across most screens. Features such as pagination, caching, background processing, incremental synchronization, and offline support contributed to low resource consumption and responsive UI interactions. The only feature presenting significant performance issues during the initial evaluation was the Map screen, which showed high rendering and processing overhead under continuous interaction.
+
+All the evidence of the scenarios execution is [here](https://uniandes-my.sharepoint.com/:f:/g/personal/jd_camargop1_uniandes_edu_co/IgCj4SZ8sZXDTK4IWFZ1MTuWASA4_FiHxB4yaMcGIQHDPxE?e=wUBuNh)
+
+
+### Scenario 1 — Login
+
+<img width="784" height="596" alt="click en mostrar contrasena" src="https://github.com/user-attachments/assets/a1c32376-d1e0-4cc1-8d64-e882140c9f0b" />
+
+*Figure 1: Click on "Show password"*
+
+#### Steps
+1. Open the app.  
+2. Enter email and password credentials.  
+3. Toggle password visibility and enable “Remember Me”.  
+4. Log in and then log out.  
+5. Close the app.  
+
+#### Results
+The Login screen behaved very efficiently during profiling. CPU and memory usage remained low and stable while typing credentials and interacting with UI elements. Session persistence and token validation introduced minimal overhead, and no rendering or threading issues were observed. Minor memory retention after logout was detected due to cached session data, but it did not impact performance or stability.
+
+### Scenario 2 — Property Search
+
+<img width="759" height="907" alt="varias veces paginado" src="https://github.com/user-attachments/assets/aea5ff64-def0-4420-bed1-22a5902e4538" />
+
+*Figure 2: Repeated pagination multiple times*
+
+#### Steps
+1. Open the home screen with the property list.  
+2. Apply different search filters.  
+3. Perform multiple searches and navigate between pages.  
+4. Close the app.  
+
+#### Results
+The property search flow performed smoothly, with only small temporary CPU spikes during result loading and image fetching. Pagination significantly reduced memory pressure by limiting the number of loaded properties simultaneously. Cached pages improved navigation responsiveness and reduced unnecessary network requests. Memory usage increased slightly when browsing many pages consecutively due to image loading, but it remained controlled and expected.
+
+### Scenario 3 — Property Details and Favorites
+
+<img width="726" height="924" alt="detail 2" src="https://github.com/user-attachments/assets/3bb2d8d5-b533-4b24-a338-7c88fdba951e" />
+
+*Figure 3: Different detail screen*
+
+#### Steps
+1. Open multiple property details consecutively.  
+2. Add and remove favorites repeatedly.  
+3. Close the app.  
+
+#### Results
+This scenario showed very stable performance. Opening multiple property details did not produce significant memory growth, and favorite actions generated almost no CPU overhead. Image reuse and background persistence mechanisms worked efficiently, maintaining smooth navigation and responsive interactions throughout the test.
+
+### Scenario 4 — Map
+
+<img width="891" height="946" alt="mover el mapa" src="https://github.com/user-attachments/assets/037dad82-12c8-418c-8405-c1dfb70964eb" />
+
+*Figure 4: Moving the map interaction*
+
+#### Steps
+1. Open the Map screen.  
+2. Move the map continuously and perform multiple zoom actions.  
+3. Open property details from map markers.  
+4. Close the app.  
+
+#### Results
+The Map screen was identified as the primary performance bottleneck of the application. Continuous movement and zoom interactions generated high CPU usage, increased thread activity, and noticeable frame drops. GPU rendering bars frequently exceeded recommended thresholds, producing visible stuttering during navigation. Additional overdraw was caused by floating information cards rendered above the map. Despite these issues, some optimizations were already present, including parallel data requests and distance-based refresh thresholds to reduce unnecessary network calls.
+
+### Scenario 5 — Favorites
+
+<img width="840" height="924" alt="poner y qutar varias veces fav" src="https://github.com/user-attachments/assets/932090e2-bd22-4812-93f5-897321c8e14d" />
+
+*Figure 5: Adding and removing favorites multiple times*
+
+#### Steps
+1. Add and remove favorites multiple times.  
+2. Navigate between pages and access the Favorites screen repeatedly.  
+3. Remove favorites directly from the Favorites screen.  
+4. Close the app.  
+
+#### Results
+The Favorites feature maintained stable performance during repeated interactions. CPU consumption remained low, and navigation between screens was fluid. Background persistence allowed favorite updates to continue safely without blocking the UI. Minor activity spikes appeared when rapidly toggling favorites, but the impact was small and did not affect usability.
+
+### Scenario 6 — Notifications
+
+<img width="786" height="956" alt="apertura notificacion" src="https://github.com/user-attachments/assets/2b6e22a8-a592-4e99-8d49-dfe6d4c11422" />
+
+*Figure 6: Opening notifications screen*
+
+#### Steps
+1. Open the Notifications screen.  
+2. Mark notifications as read.  
+3. Open notifications linked to property details.  
+4. Scroll through the notification list.  
+5. Close the app.  
+
+#### Results
+The Notifications screen behaved consistently well during profiling. CPU usage stayed low and stable, memory usage remained controlled, and almost no garbage collection events were triggered. Notification processing occurred efficiently, and marking notifications as read introduced negligible performance overhead.
+
+### Scenario 7 — Chat
+
+<img width="878" height="987" alt="abrir un chat" src="https://github.com/user-attachments/assets/a5c41d45-e200-469e-9396-8138d6c5a53b" />
+
+*Figure 7: Opening a chat window*
+
+#### Steps
+1. Open the chat list.  
+2. Open multiple conversations.  
+3. Send several messages.  
+4. Close the app.  
+
+#### Results
+The Chat feature demonstrated stable and lightweight performance. Memory usage remained controlled while navigating between conversations and sending messages. Incremental polling, which requests only new messages instead of entire conversations, significantly reduced processing overhead and network usage. Offline caching mechanisms also contributed to fast screen loading and smooth user interactions.
+
+### Scenario 8 — Roomie Discovery
+
+<img width="740" height="916" alt="multiples swipes seguidos" src="https://github.com/user-attachments/assets/339cc1f7-a0a0-4ee3-890f-ae04a8354098" />
+
+*Figure 8: Multiple consecutive swipes*
+
+#### Steps
+1. Open the Roomie screen.  
+2. Perform multiple Like and Pass actions.  
+3. Use the Undo action repeatedly while navigating through roomies.  
+4. Continue interacting until the queue refreshes or becomes empty.  
+5. Close the app.  
+
+#### Results
+The Roomie feature showed excellent runtime performance during profiling. GPU and memory usage remained stable throughout the entire scenario, with no abnormal spikes, frame drops, or excessive thread creation detected. Swipe actions, Undo operations, and queue refreshes were handled smoothly and consistently, demonstrating efficient state management and lightweight UI updates.
+
+---
+### Micro-optimizations implemented
+After identifying the Map screen as the main performance bottleneck during profiling, several targeted micro-optimizations were implemented to reduce rendering overhead, improve UI smoothness, and stabilize resource consumption during map interactions.
+
+### Changes implemented
+1. LruCache-Based Bitmap Caching
+- Implemented `LruCache<String, Bitmap>(maxSize = 40)` inside `MapMarkerFactory.kt`.
+- Marker bitmaps are now cached and reused instead of being recreated every time the map updates.
+- Eliminated repeated layout inflation, canvas rendering, and shadow generation for identical markers.
+
+2. Incremental Marker Synchronization
+- Replaced the previous full `overlays.clear()` refresh strategy with incremental synchronization using `Map<String, Marker>`.
+- Markers are now added only for newly visible apartments and removed only for apartments no longer present in the dataset.
+- Reduced unnecessary redraws and minimized GPU invalidations during panning and zooming.
+
+3. Optimized User Location Marker
+- The user location marker is now reused instead of recreated.
+- Only the marker position and icon state are updated when location changes occur.
+
+### Performance Impact
+
+<img width="279" height="592" alt="mover mapa varias veces" src="https://github.com/user-attachments/assets/8884e834-980d-4196-8ec7-faa33777198e" />
+
+*Figure 9: Moving the map multiple times*
+
+<img width="276" height="595" alt="aumentar y dismnuir zoom varias veces" src="https://github.com/user-attachments/assets/85d4af41-0a99-432d-8002-f343eacfcc34" />
+
+*Figure 10: Increasing and decreasing zoom multiple times*
+
+The optimizations produced a significant improvement in runtime behavior during profiling:
+
+- GPU usage decreased substantially after markers entered the cache.
+- GPU consumption became consistently low and stable during continuous map interactions.
+- RAM usage remained controlled without abnormal growth or memory spikes.
+- Marker rendering became smoother, especially when navigating through large datasets with many visible apartments.
+- Panning and zooming responsiveness improved noticeably due to reduced redraw operations and lower marker recreation frequency.
+
 
 # 5. Eventual Connectivity Strategies
 
