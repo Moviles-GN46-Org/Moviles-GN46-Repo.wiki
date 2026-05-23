@@ -154,7 +154,9 @@ As an underlying piece supporting all strategies, every request that leaves the 
 
 ### Sprint 4
 
-*(pending)*
+- **Background isolate for property distance filtering on Map screen:** Moving the CPU loop to an isolate, ideal to avoid UI jank on larger datasets.
+- **Background isolate for proximity matching on Main page monitoring:** Offloading findClosestFavorite, triggered from GPS updates in the Main Page View Model, to keep movement-triggered checks responsive under frequent position events.
+- **Isolate-based JSON parsing for list endpoints:** Parsing large property/review/notification payloads off the UI isolate, which is especially useful on low-end Android devices.
 
 # 8. Caching Strategies
 
