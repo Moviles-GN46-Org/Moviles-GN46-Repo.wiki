@@ -207,7 +207,7 @@ After identifying the Map screen as the main performance bottleneck during profi
 1. LruCache-Based Bitmap Caching
 <img width="1517" height="684" alt="image" src="https://github.com/user-attachments/assets/214acbbd-1cfb-4788-ae18-4ad5ea673baf" />
 
-*Figure 11: MapMarkerFactory.kt changes*
+*Figure 9: MapMarkerFactory.kt changes*
 
 - Implemented `LruCache<String, Bitmap>(maxSize = 40)` inside `MapMarkerFactory.kt`.
 - Marker bitmaps are now cached and reused instead of being recreated every time the map updates.
@@ -219,7 +219,7 @@ After identifying the Map screen as the main performance bottleneck during profi
 
 <img width="689" height="179" alt="image" src="https://github.com/user-attachments/assets/82b66b35-d1ca-4d43-97b4-6c5facbeea24" />
 
-*Figure 11 & 12: MapRender.kt changes for apartment markers synchronization*
+*Figures 10 & 11: MapRender.kt changes for apartment markers synchronization*
 
 
 - Replaced the previous full `overlays.clear()` refresh strategy with incremental synchronization using `Map<String, Marker>`.
@@ -230,7 +230,7 @@ After identifying the Map screen as the main performance bottleneck during profi
 
 <img width="781" height="806" alt="image" src="https://github.com/user-attachments/assets/7382a94f-3dd3-494f-adce-d3f1084acdcc" />
 
-*Figure 13: MapRender.kt changes for user location marker recycling*
+*Figure 12: MapRender.kt changes for user location marker recycling*
 
 
 - The user location marker is now reused instead of recreated.
@@ -240,11 +240,11 @@ After identifying the Map screen as the main performance bottleneck during profi
 
 <img width="279" height="592" alt="mover mapa varias veces" src="https://github.com/user-attachments/assets/8884e834-980d-4196-8ec7-faa33777198e" />
 
-*Figure 9: Moving the map multiple times*
+*Figure 13: Moving the map multiple times*
 
 <img width="276" height="595" alt="aumentar y dismnuir zoom varias veces" src="https://github.com/user-attachments/assets/85d4af41-0a99-432d-8002-f343eacfcc34" />
 
-*Figure 10: Increasing and decreasing zoom multiple times*
+*Figure 14: Increasing and decreasing zoom multiple times*
 
 The optimizations produced a significant improvement in runtime behavior during profiling:
 
@@ -254,6 +254,112 @@ The optimizations produced a significant improvement in runtime behavior during 
 - Marker rendering became smoother, especially when navigating through large datasets with many visible apartments.
 - Panning and zooming responsiveness improved noticeably due to reduced redraw operations and lower marker recreation frequency.
 
+## Flutter
+
+### Nested Scaffold removal and flattened widget tree
+
+To assess the rendering efficiency of the Home screen, targeted optimizations were implemented and evaluated using Flutter's Repaint Rainbow overlay. This tool highlights which widget subtrees are being repainted each frame by cycling through colors; fewer distinct color regions and slower color cycling indicate fewer and more localized repaints. The profiling specifically focused on the widget tree structure (removal of nested Scaffolds).
+
+#### Changes
+
+The HomeScreen previously used a nested Scaffold inside an outer Scaffold. This anti-pattern in Flutter causes the inner Scaffold to manage its own rendering surface and layout pass independently, leading to redundant repaints across unrelated widget subtrees whenever any state change occurred.
+The refactor replaced the nested structure with a single Scaffold driven by three boolean state flags evaluated at build time:
+
+- `showLoading`
+- `showError`
+- `showContent`
+
+The appBar is conditionally rendered (`showContent ? AppBar(...) : null`), and the body switches between loading, error, empty, and listing states. All existing behavior was preserved: notification badge, scanner navigation, search/filter controls, offline banner, filtered listing, infinite scroll spinner, and favorites snackbar.
+
+<img width="90%" height="auto" alt="Home screen changes 1" src="https://github.com/user-attachments/assets/819193d5-74a7-4b33-a9d8-c0c46d3e6399" />
+<img width="90%" height="auto" alt="Home screen changes 2" src="https://github.com/user-attachments/assets/268d0add-a599-4c2f-94d3-7751eac32aa9" />
+
+*Figure 15: Main changes in `home_screen.dart`*
+
+#### Results
+
+The app was tested before and after applying the proposed improvements. The steps were:
+
+1. Open the app and navigate to the Home screen.
+2. Observe the Repaint Rainbow overlay in a baseline state (no interaction).
+3. Apply the nested Scaffold removal and hot-restart.
+4. Observe the Repaint Rainbow overlay in the same baseline state.
+
+| Criteria | Before | After |
+| -- | -- | -- |
+| Repaint Rainbow colors visible | Multiple (yellow, orange, green, red) | Two (yellow and purple/blue) |
+| Repaint scope | Broad (cascading across unrelated subtrees) | Narrow (limited to sections with actual state changes) |
+| Root cause | Nested Scaffold creating an independent render surface | Eliminated. Single Scaffold with conditional sections |
+
+<img width="30%" height="auto" alt="overdrawing-before" src="https://github.com/user-attachments/assets/fba2a2c9-8ba8-4651-a003-9fb38b54d456" /> <img width="30%" height="auto" alt="overdrawing-after" src="https://github.com/user-attachments/assets/ae911ff6-1645-4665-9535-9cda90ced1f4" />
+
+*Figure 16: Screenshots of the app before and after the nested scaffold removal and flattened widget tree, with Flutter's repaint rainbow overlay*
+
+Before, the overlay showed a wide spectrum of colors across the screen simultaneously, meaning different widget subtrees were repainting at different rates and independently of each other. The inner Scaffold's rendering surface caused the app bar, filter chips, property cards, and the body content to all participate in separate repaint cycles even when only one section changed.
+
+After, the overlay collapsed to just two colors, confirming that repaints are now tightly scoped. The flattened single-Scaffold structure ensures that only the subtrees with actual state mutations get invalidated per frame. Stable widgets (cards that didn't change, the app bar when content is already loaded, filter chips with unchanged values) no longer participate in unnecessary repaint cycles.
+
+This is a meaningful rendering improvement for a screen with a scrollable list and multiple interactive filter controls, as it directly reduces per-frame GPU layer composition work during scroll and filter interactions.
+
+### Micro-optimizations in the search/filter pipeline
+
+The frames graph in Flutter DevTools was used to measure the impact of the search/filter micro-optimizations during active typing in the search bar, which is the highest-frequency interaction on the Home screen and the most sensitive to per-keystroke overhead.
+
+#### Changes
+
+Five targeted optimizations were applied to reduce redundant computation and unnecessary rebuild work in the home screen's search and filter flow:
+
+1. **Cached derived lists in the ViewModel:** Added cache and dirty-flag logic for sorted properties, filtered properties, and neighborhood suggestions. This prevents re-sorting and re-filtering on every getter call and every rebuild cycle. (File: `home_viewmodel.dart`)
+2. **No-op notification prevention:** Search and filter setters now early-return if the incoming value is identical to the current value, preventing redundant notifyListeners() calls that would otherwise trigger unnecessary frame work. (File: `home_viewmodel.dart`)
+3. **Single filtered list read per frame:** In the build method, filteredProperties is read once and reused for the empty-state check, itemCount, and itemBuilder indexing. This eliminates multiple expensive getter evaluations within a single frame. (File: `home_screen.dart`)
+4. **Narrowed rebuild scope for filter chips:** Filter dropdown widgets were switched from broad watch calls to select on their specific field value. Each chip now rebuilds only when its own filter value changes, not on any unrelated HomeViewModel update. (File: `home_screen.dart`)
+5. **Cached search suggestions:** The neighborhood extraction and sort in suggestionsBuilder was replaced with a ViewModel method serving a pre-cached suggestions list. This directly targets typing-time jank while the search suggestion overlay is open. (Files: `home_screen.dart`, `home_viewmodel.dart`)
+
+<img width="90%" height="auto" alt="Home VM changes 1" src="https://github.com/user-attachments/assets/baeed8bc-2802-43ed-a091-37737f8b94d6" />
+<img width="90%" height="auto" alt="Home VM changes 2" src="https://github.com/user-attachments/assets/aae88ad0-5a72-4835-93de-7cba0a3c2ba5" />
+<img width="90%" height="auto" alt="Home VM changes 3" src="https://github.com/user-attachments/assets/426f9bf2-11f0-410f-a3ea-aad06b5e1b5d" />
+<img width="90%" height="auto" alt="Home VM changes 4" src="https://github.com/user-attachments/assets/78f193e1-d31d-4dbc-be1c-df51d0a88ac1" />
+<img width="90%" height="auto" alt="Home VM changes 5" src="https://github.com/user-attachments/assets/d5d7858a-ceb9-4f8a-a6ab-72ef3e516157" />
+<img width="90%" height="auto" alt="Home VM changes 6" src="https://github.com/user-attachments/assets/dbbde892-fea0-43a5-95b4-17916213f1aa" />
+
+*Figure 17: Main changes in `home_viewmodel.dart`*
+
+<img width="90%" height="auto" alt="Home screen changes 1" src="https://github.com/user-attachments/assets/285a8896-14eb-474d-906f-39db0c34cc26" />
+<img width="90%" height="auto" alt="Home screen changes 2" src="https://github.com/user-attachments/assets/484e6af1-9446-49eb-a8e1-b9e1e6c632e5" />
+<img width="90%" height="auto" alt="Home screen changes 3" src="https://github.com/user-attachments/assets/ccfc0484-5176-44fa-a2af-131607525ae8" />
+<img width="90%" height="auto" alt="Home screen changes 4" src="https://github.com/user-attachments/assets/42304abe-ed3e-491f-8f7b-2760eb7214f6" />
+
+*Figure 18: Main changes in `home_screen.dart`*
+
+#### Results
+
+The app was tested before and after applying the proposed improvements. The steps were:
+
+1. Open the app and navigate to the Home screen.
+2. Open Flutter DevTools and navigate to the Performance tab with the frames graph visible.
+3. Begin typing a search query into the search bar at a steady pace.
+4. Observe the frame time bars and jank indicators in the graph during the typing interaction.
+5. Apply the changes and repeat steps 2-4 under identical conditions.
+
+| Criteria | Before | After |
+| -- | -- | -- |
+| Jank frames during typing | Frequent (multiple orange/red bars per second) | Rare, near absent |
+| Peak frame time | ~13-14ms (well above 8ms budget) | ~8ms or below |
+| Frame time consistency | Highly variable (large spikes between low frames) | Stable and uniform |
+| Average FPS | 116 FPS (with jank) | 115 FPS (smooth) |
+
+<img width="70%" height="auto" alt="Graph before" src="https://github.com/user-attachments/assets/dc2c088f-f6e5-4b08-b851-0df8031174f5" />
+<img width="70%" height="auto" alt="Graph after" src="https://github.com/user-attachments/assets/8906b5f8-d8a2-4295-95fd-61c47a92a6f4" />
+
+*Figure 19: Frame graph before and after the micro-optimizations in the search/filter pipeline*
+
+Performance was evaluated using the Flutter DevTools frames graph, focusing on the typing interaction in the search bar. The graph records UI thread frame time, Raster thread frame time, and flags slow frames (jank) as orange/red bars exceeding the 8ms budget.
+
+Before, the frames graph showed a pattern of repeated jank spikes throughout the typing session. Multiple frames reached 13ms or above (nearly double the 8ms budget for a 120hz display) appearing as tall orange bars throughout the graph. The jank was directly tied to the cost of re-running the unsorted/unfiltered getter pipeline and re-extracting neighborhood suggestions on every keystroke, which triggered broad `notifyListeners()` propagation and rebuilt widgets that had no dependency on the changing search value.
+
+After, the frames graph shows a consistently flat profile of short blue bars, all comfortably within the frame budget. The elimination of per-keystroke re-sorting and re-filtering, combined with the cached suggestions path and narrowed select rebuild scopes, reduced the per-frame workload during typing to a fraction of its previous cost. The average FPS figure (115 vs 116) is nearly identical, but the variance collapsed. The screen now delivers smooth, jank-free typing rather than a nominally high average masked by frequent stutters.
+
+This improvement is particularly significant on the Home screen because typing is a high-frequency interaction, since every character triggers a state change, and any per-keystroke overhead compounds directly into perceived input latency. The before/after frames graph provides direct evidence that the optimizations eliminated the jank at its source.
 
 # 5. Eventual Connectivity Strategies
 
