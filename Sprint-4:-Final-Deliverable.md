@@ -6,7 +6,25 @@ All of our issues for the Sprint 4 milestone regarding tasks across both platfor
 
 > [The Kotlin code repository](https://github.com/Moviles-GN46-Org/G46-Kotlin)
 
-# 1. Implemented Features
+# 1. Value Proposition
+
+CasAndes addresses a well-defined and high-friction problem: university students near large campuses (in this case, Universidad de Los Andes) face a housing search process that is fragmented across informal channels, opaque in terms of landlord trustworthiness, and entirely disconnected from the specific constraints of student life (proximity to campus, flexible lease terms, compatible roommates, strict budgets).
+
+The platform's value proposition is based on four main pillars:
+
+1. **Trust infrastructure.** Landlord identity verification and a review system anchored to real prior contact. A student can only review a property they have actually messaged the landlord about, meaning that every rating on the platform reflects a genuine interaction. This directly attacks the core fear that drives students away from informal channels: the risk of scams. The analytics pipeline adds a further trust signal to the team, because crash rates, session health, and feature adoption are instrumented and visible in the dashboard, allowing the team to respond to reliability issues before they erode user confidence.
+
+2. **Student-specific discovery.** The map view overlays average zone prices, supply density, and the user's GPS position simultaneously, none of which are available in general-purpose rental platforms. Combined with filters built around student criteria and in-app proximity alerts that fire when the user is near a saved property, the discovery experience is meaningfully differentiated from generic alternatives.
+
+3. **Operational resilience.** The offline-first design (cache-then-network for the main feed, local JWT validation for auth, and an offline action queue for reviews and favorites) means the app remains usable in the connectivity conditions common to a student's daily routine (lecture halls, transit, areas with poor signal). Actions taken offline are not lost; they are replayed transparently when connectivity returns. This is not a minor quality-of-life improvement: for a student who has fifteen minutes between classes to browse listings, an app that degrades gracefully under poor connectivity is meaningfully more useful than one that simply shows an error screen.
+
+4. **Data flywheel.** The analytics pipeline collects behavioral data (session duration, crash location, feature load times, search filter usage, zone demand, roommate search coordinates) that compounds in value over time. This data directly informs product decisions (which features to invest in, which zones to prioritize for landlord onboarding) and opens a future revenue path: landlords who can see data-backed evidence that their zone has high student demand have a clear incentive to pay for promoted listings or priority visibility. The business question instrumentation was designed with this in mind. Type 2 and type 4 questions in particular produce zone-level demand signals that are commercially valuable.
+
+## Revenue model
+
+The most natural monetization path, consistent with the implemented features, is a freemium model with a landlord-facing paid tier. Free access covers the full student experience. Landlords on the free tier can list properties and receive messages. A paid tier would unlock promoted placement in search results, access to zone-level demand analytics, and priority badge visibility. This model is coherent with the data already being collected (the platform already knows which zones have the most search volume and which landlords have the most verified reviews) and avoids monetizing the student side, which is important for adoption in a trust-sensitive market.
+
+# 2. Implemented Features
 
 The features in the app so far, including the ones implemented in sprints 2 and 3, and the ones defined to be implemented in the current sprint, are listed below.
 
@@ -27,7 +45,7 @@ The features in the app so far, including the ones implemented in sprints 2 and 
 - ...
 - ...
 
-# 2. Business Questions
+# 3. Business Questions
 
 The following table lists all business questions across all sprints. BQs for Sprint 4 are left blank pending definition for this sprint.
 
@@ -50,7 +68,7 @@ The following table lists all business questions across all sprints. BQs for Spr
 | Sprint 4 | — | *(pending)* | Bryan Orjuela |
 | Sprint 4 | — | *(pending)* | Paul Paffen |
 
-# 3. Eventual Connectivity Strategies
+# 4. Eventual Connectivity Strategies
 
 Below are the eventual connectivity strategies implemented in each platform, broken down by sprint.
 
@@ -82,7 +100,7 @@ As an underlying piece supporting all strategies, every request that leaves the 
 - **Property reviews - submission (David Almanza):** When a review POST fails due to a connectivity error (identified by `DioExceptionType.connectionError`, `connectionTimeout`, or `SocketException`), the action is serialized as an `OfflineAction` and persisted to a dedicated `flutter_cache_manager` store keyed `offlineActionQueue`. A manifest file tracks all pending action UUIDs. `OfflineQueueService` subscribes to `connectivity_plus` and flushes the queue on every online transition and on app startup. During replay: a 201 dequeues the action; a 409 ("You have already reviewed this property") also dequeues it, treating it as an "already done" signal; a persistent offline error aborts the current flush round; any other HTTP error increments an attempt counter and drops the action after 5 failures. The property detail screen immediately shows a "Review pending sync" pill, preventing duplicate submissions while the action is queued.
 - **Favorites - toggling (David Almanza):** Same `OfflineQueueService` queue. When a toggle fails due to connectivity, the optimistic UI state is preserved (not reverted) and the action is enqueued. A double-toggle while offline cancels itself out — the second enqueue call detects an existing pending toggle for the same property and removes it instead of adding a second entry, correctly modeling the net no-op.
 
-# 4. Local Storage Strategies
+# 5. Local Storage Strategies
 
 ## Kotlin
 
@@ -106,7 +124,7 @@ As an underlying piece supporting all strategies, every request that leaves the 
 
 *(pending)*
 
-# 5. Multi-Threading / Concurrency Strategies
+# 6. Multi-Threading / Concurrency Strategies
 
 ## Kotlin
 
@@ -132,7 +150,7 @@ As an underlying piece supporting all strategies, every request that leaves the 
 
 *(pending)*
 
-# 6. Caching Strategies
+# 7. Caching Strategies
 
 ## Kotlin
 
@@ -157,24 +175,6 @@ As an underlying piece supporting all strategies, every request that leaves the 
 
 - **Property reviews - submission (David Almanza):** When a review POST fails due to a connectivity error (identified by `DioExceptionType.connectionError`, `connectionTimeout`, or `SocketException`), the action is serialized as an `OfflineAction` and persisted to a dedicated `flutter_cache_manager` store keyed `offlineActionQueue`. A manifest file tracks all pending action UUIDs. `OfflineQueueService` subscribes to `connectivity_plus` and flushes the queue on every online transition and on app startup. During replay: a 201 dequeues the action; a 409 ("You have already reviewed this property") also dequeues it, treating it as an "already done" signal; a persistent offline error aborts the current flush round; any other HTTP error increments an attempt counter and drops the action after 5 failures. The property detail screen immediately shows a "Review pending sync" pill, preventing duplicate submissions while the action is queued.
 - **Favorites - toggling (David Almanza):** Same `OfflineQueueService` queue. When a toggle fails due to connectivity, the optimistic UI state is preserved (not reverted) and the action is enqueued. A double-toggle while offline cancels itself out. The second enqueue call detects an existing pending toggle for the same property and removes it instead of adding a second entry, correctly modeling the net no-op.
-
-# 7. Value Proposition
-
-CasAndes addresses a well-defined and high-friction problem: university students near large campuses (in this case, Universidad de Los Andes) face a housing search process that is fragmented across informal channels, opaque in terms of landlord trustworthiness, and entirely disconnected from the specific constraints of student life (proximity to campus, flexible lease terms, compatible roommates, strict budgets).
-
-The platform's value proposition is based on four main pillars:
-
-1. **Trust infrastructure.** Landlord identity verification and a review system anchored to real prior contact. A student can only review a property they have actually messaged the landlord about, meaning that every rating on the platform reflects a genuine interaction. This directly attacks the core fear that drives students away from informal channels: the risk of scams. The analytics pipeline adds a further trust signal to the team, because crash rates, session health, and feature adoption are instrumented and visible in the dashboard, allowing the team to respond to reliability issues before they erode user confidence.
-
-2. **Student-specific discovery.** The map view overlays average zone prices, supply density, and the user's GPS position simultaneously, none of which are available in general-purpose rental platforms. Combined with filters built around student criteria and in-app proximity alerts that fire when the user is near a saved property, the discovery experience is meaningfully differentiated from generic alternatives.
-
-3. **Operational resilience.** The offline-first design (cache-then-network for the main feed, local JWT validation for auth, and an offline action queue for reviews and favorites) means the app remains usable in the connectivity conditions common to a student's daily routine (lecture halls, transit, areas with poor signal). Actions taken offline are not lost; they are replayed transparently when connectivity returns. This is not a minor quality-of-life improvement: for a student who has fifteen minutes between classes to browse listings, an app that degrades gracefully under poor connectivity is meaningfully more useful than one that simply shows an error screen.
-
-4. **Data flywheel.** The analytics pipeline collects behavioral data (session duration, crash location, feature load times, search filter usage, zone demand, roommate search coordinates) that compounds in value over time. This data directly informs product decisions (which features to invest in, which zones to prioritize for landlord onboarding) and opens a future revenue path: landlords who can see data-backed evidence that their zone has high student demand have a clear incentive to pay for promoted listings or priority visibility. The business question instrumentation was designed with this in mind. Type 2 and type 4 questions in particular produce zone-level demand signals that are commercially valuable.
-
-## Revenue model
-
-The most natural monetization path, consistent with the implemented features, is a freemium model with a landlord-facing paid tier. Free access covers the full student experience. Landlords on the free tier can list properties and receive messages. A paid tier would unlock promoted placement in search results, access to zone-level demand analytics, and priority badge visibility. This model is coherent with the data already being collected (the platform already knows which zones have the most search volume and which landlords have the most verified reviews) and avoids monetizing the student side, which is important for adoption in a trust-sensitive market.
 
 # 8. Ethics Video
 
