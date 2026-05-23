@@ -115,7 +115,9 @@ As an underlying piece supporting all strategies, every request that leaves the 
 
 ### Sprint 4
 
-*(pending)*
+- **Property Detail Snapshot Cache (Isar + TTL):** Used in Property Detail screen to store full property payloads (photos, amenities, owner info) with per-record expiry for instant reopen and offline viewing.
+- **Recent Views + Resume Position (Hive):** Used in Home and Property Detail screens to persist recently viewed property IDs and scroll offsets so users can return exactly where they left off.
+- **Search/Filter Preset Store (Hive):** Used in Feed screen to save named filter sets and recent searches for consistent UX across sessions.
 
 ## Flutter
 
