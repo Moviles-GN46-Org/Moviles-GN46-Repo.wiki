@@ -62,7 +62,7 @@ The following table lists all business questions across all sprints. BQs for Spr
 | Sprint 3 | Type 2 | How many users are looking for roommates in a specific zone? | Bryan Orjuela |
 | Sprint 3 | Type 3 | How much time does it take to load the 3 most used features? | David Almanza |
 | Sprint 3 | Type 3 | Which filters are most used when searching for housing? | María Alméciga |
-| Sprint 4 | — | *(pending)* | María Alméciga |
+| Sprint 4 | Type 4 | In which months does the highest concentration of housing search occur? | María Alméciga |
 | Sprint 4 | Type 2 | What are the top-rated properties near an user? | David Almanza |
 | Sprint 4 | — | *(pending)* | Juan David Camargo |
 | Sprint 4 | — | *(pending)* | Bryan Orjuela |
